@@ -1,0 +1,20 @@
+{
+ "built": "2026-11-23 20:31 UTC",
+ "countries": 196,
+ "wikidata": 6039,
+ "colombia": "not read: HTTPError: HTTP Error 503: Service Unavailable",
+ "chicago": 14460,
+ "los_angeles": 1566,
+ "new_york": {
+  "placed": 8394,
+  "read": {
+   "https://data.cityofnewyork.us/resource/qgea-i56i.json": 8284,
+   "https://data.cityofnewyork.us/resource/5uac-w243.json": 204
+  }
+ },
+ "washington_post": 52119,
+ "case archive": {
+  "points": 76539,
+  "files": 5
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "sources": {
+  "Google My Maps": "not read (not well-formed (invalid token): line 17293, column 84)",
+  "OpenStreetMap tags": "not read (no Overpass instance answered (HTTP Error 502: Bad Gateway))",
+  "OpenStreetMap names": "1555 places"
+ },
+ "places": 1555,
+ "read": 1555,
+ "groups": {
+  "Other place named for Christmas trees": 1112,
+  "Place selling Christmas trees": 163,
+  "Christmas tree farm": 280
+ },
+ "date": "2026-11-23"
+}

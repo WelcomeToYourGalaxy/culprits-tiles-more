@@ -1,0 +1,3292 @@
+{
+ "version": "Version 3.1",
+ "layers": [
+  {
+   "name": "Crude_Oil_Refineries",
+   "label": "Crude Oil Refineries",
+   "kind": "point",
+   "count": 692,
+   "counts": {
+    "inside a protected area": 25,
+    "within 1 km": 89,
+    "within 10 km": 356,
+    "within 20 km": 82,
+    "further than 20 km": 140
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "NUM_STORAGE_TANKS",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/crude_oil_refineries_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1536
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2517
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 3587
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 4743
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 17998
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/crude_oil_refineries_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2186
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4297
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 9127
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 14119
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 57718
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/crude_oil_refineries_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 4039
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7675
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 21787
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 48418
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 198371
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/crude_oil_refineries_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2117
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3888
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 10309
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 15782
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 57177
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/crude_oil_refineries_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2510
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4740
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 11340
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 23679
+     },
+     {
+      "file": "oilgas/crude_oil_refineries_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 40082
+     }
+    ]
+   }
+  },
+  {
+   "name": "Equipment_and_Components",
+   "label": "Equipment and Components",
+   "kind": "point",
+   "count": 98047,
+   "counts": {
+    "inside a protected area": 16400,
+    "within 1 km": 3259,
+    "within 10 km": 43197,
+    "within 20 km": 17702,
+    "further than 20 km": 17489
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/equipment_and_components_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1627
+     },
+     {
+      "file": "oilgas/equipment_and_components_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2259
+     },
+     {
+      "file": "oilgas/equipment_and_components_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 5017
+     },
+     {
+      "file": "oilgas/equipment_and_components_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 10052
+     },
+     {
+      "file": "oilgas/equipment_and_components_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 290014
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/equipment_and_components_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1987
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3517
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7254
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 14979
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 141701
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/equipment_and_components_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2866
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7463
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 21351
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 50482
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 1072937
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/equipment_and_components_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2443
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 5116
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 12898
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 29010
+     },
+     {
+      "file": "oilgas/equipment_and_components_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 495397
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/equipment_and_components_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2161
+     },
+     {
+      "file": "oilgas/equipment_and_components_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4953
+     },
+     {
+      "file": "oilgas/equipment_and_components_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 14821
+     },
+     {
+      "file": "oilgas/equipment_and_components_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 38078
+     },
+     {
+      "file": "oilgas/equipment_and_components_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 293524
+     }
+    ]
+   }
+  },
+  {
+   "name": "Gathering_and_Processing",
+   "label": "Gathering and Processing",
+   "kind": "point",
+   "count": 10396,
+   "counts": {
+    "inside a protected area": 106,
+    "within 1 km": 211,
+    "within 10 km": 3274,
+    "within 20 km": 2876,
+    "further than 20 km": 3929
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_COMPR_UNITS",
+    "NUM_STORAGE_TANKS",
+    "SITE_HP",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/gathering_and_processing_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1903
+     },
+     {
+      "file": "oilgas/gathering_and_processing_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3276
+     },
+     {
+      "file": "oilgas/gathering_and_processing_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7113
+     },
+     {
+      "file": "oilgas/gathering_and_processing_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 9142
+     },
+     {
+      "file": "oilgas/gathering_and_processing_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 40227
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/gathering_and_processing_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2041
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3923
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7546
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 13605
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 88585
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/gathering_and_processing_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3637
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 9070
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 26280
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 51233
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 448419
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/gathering_and_processing_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3252
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 8399
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 22954
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 43518
+     },
+     {
+      "file": "oilgas/gathering_and_processing_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 389488
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/gathering_and_processing_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3600
+     },
+     {
+      "file": "oilgas/gathering_and_processing_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 9653
+     },
+     {
+      "file": "oilgas/gathering_and_processing_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 28774
+     },
+     {
+      "file": "oilgas/gathering_and_processing_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 54585
+     },
+     {
+      "file": "oilgas/gathering_and_processing_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 232627
+     }
+    ]
+   }
+  },
+  {
+   "name": "Injection_and_Disposal",
+   "label": "Injection and Disposal",
+   "kind": "point",
+   "count": 14207,
+   "counts": {
+    "inside a protected area": 647,
+    "within 1 km": 715,
+    "within 10 km": 5854,
+    "within 20 km": 2393,
+    "further than 20 km": 4598
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_STORAGE_TANKS",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/injection_and_disposal_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1610
+     },
+     {
+      "file": "oilgas/injection_and_disposal_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2805
+     },
+     {
+      "file": "oilgas/injection_and_disposal_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 5161
+     },
+     {
+      "file": "oilgas/injection_and_disposal_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 8648
+     },
+     {
+      "file": "oilgas/injection_and_disposal_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 60466
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/injection_and_disposal_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1898
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3396
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7455
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 14267
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 111491
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/injection_and_disposal_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2855
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7756
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 22797
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 54329
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 521561
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/injection_and_disposal_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2559
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 6038
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 15822
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 32285
+     },
+     {
+      "file": "oilgas/injection_and_disposal_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 295227
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/injection_and_disposal_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2367
+     },
+     {
+      "file": "oilgas/injection_and_disposal_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 5602
+     },
+     {
+      "file": "oilgas/injection_and_disposal_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 17077
+     },
+     {
+      "file": "oilgas/injection_and_disposal_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 34368
+     },
+     {
+      "file": "oilgas/injection_and_disposal_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 171761
+     }
+    ]
+   }
+  },
+  {
+   "name": "LNG_Facilities",
+   "label": "LNG Facilities",
+   "kind": "point",
+   "count": 547,
+   "counts": {
+    "inside a protected area": 45,
+    "within 1 km": 83,
+    "within 10 km": 223,
+    "within 20 km": 59,
+    "further than 20 km": 137
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_STORAGE_TANKS",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/lng_facilities_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1622
+     },
+     {
+      "file": "oilgas/lng_facilities_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2950
+     },
+     {
+      "file": "oilgas/lng_facilities_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 5109
+     },
+     {
+      "file": "oilgas/lng_facilities_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 6170
+     },
+     {
+      "file": "oilgas/lng_facilities_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 25122
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/lng_facilities_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1971
+     },
+     {
+      "file": "oilgas/lng_facilities_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3655
+     },
+     {
+      "file": "oilgas/lng_facilities_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7102
+     },
+     {
+      "file": "oilgas/lng_facilities_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 11194
+     },
+     {
+      "file": "oilgas/lng_facilities_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 54734
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/lng_facilities_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2610
+     },
+     {
+      "file": "oilgas/lng_facilities_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 5023
+     },
+     {
+      "file": "oilgas/lng_facilities_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 11426
+     },
+     {
+      "file": "oilgas/lng_facilities_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 19460
+     },
+     {
+      "file": "oilgas/lng_facilities_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 91407
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/lng_facilities_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1750
+     },
+     {
+      "file": "oilgas/lng_facilities_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3279
+     },
+     {
+      "file": "oilgas/lng_facilities_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 5914
+     },
+     {
+      "file": "oilgas/lng_facilities_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 8143
+     },
+     {
+      "file": "oilgas/lng_facilities_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 30631
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/lng_facilities_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2058
+     },
+     {
+      "file": "oilgas/lng_facilities_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3748
+     },
+     {
+      "file": "oilgas/lng_facilities_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 6904
+     },
+     {
+      "file": "oilgas/lng_facilities_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 10978
+     },
+     {
+      "file": "oilgas/lng_facilities_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 29214
+     }
+    ]
+   }
+  },
+  {
+   "name": "Natural_Gas_Compressor_Stations",
+   "label": "Natural Gas Compressor Stations",
+   "kind": "point",
+   "count": 12156,
+   "counts": {
+    "inside a protected area": 103,
+    "within 1 km": 309,
+    "within 10 km": 4167,
+    "within 20 km": 3392,
+    "further than 20 km": 4185
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_COMPR_UNITS",
+    "NUM_STORAGE_TANKS",
+    "SITE_HP",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/natural_gas_compressor_stations_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1759
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2919
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 6681
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 10217
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 57163
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2424
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4319
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 8105
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 21657
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 151621
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 4532
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 13476
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 35228
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 76251
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 712079
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3719
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 9786
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 28831
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 59759
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 522159
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/natural_gas_compressor_stations_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3591
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 9095
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 29987
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 62776
+     },
+     {
+      "file": "oilgas/natural_gas_compressor_stations_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 247407
+     }
+    ]
+   }
+  },
+  {
+   "name": "Natural_Gas_Flaring_Detections",
+   "label": "Natural Gas Flaring Detections",
+   "kind": "point",
+   "count": 27364,
+   "counts": {
+    "inside a protected area": 589,
+    "within 1 km": 477,
+    "within 10 km": 4401,
+    "within 20 km": 3855,
+    "further than 20 km": 18042
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "MMCF_2012",
+    "MMCF_2013",
+    "MMCF_2014",
+    "MMCF_2015",
+    "MMCF_2016",
+    "MMCF_2017",
+    "MMCF_2018",
+    "MMCF_2019",
+    "MMCF_2020",
+    "MMCF_2021",
+    "MMCF_2022",
+    "MMCF_2023",
+    "MMCF_2024",
+    "MMCF_2025",
+    "LATITUDE",
+    "LONGITUDE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/natural_gas_flaring_detections_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3460
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7794
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 19598
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 36261
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 220682
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3212
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7132
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 18883
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 33805
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 196410
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 7085
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 17743
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 50921
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 121509
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 1114678
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 6506
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 16507
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 45208
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 106609
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 1002992
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/natural_gas_flaring_detections_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 10918
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 33914
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 107544
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 282574
+     },
+     {
+      "file": "oilgas/natural_gas_flaring_detections_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 755927
+     }
+    ]
+   }
+  },
+  {
+   "name": "Offshore_Platforms",
+   "label": "Offshore Platforms",
+   "kind": "point",
+   "count": 3903,
+   "counts": {
+    "inside a protected area": 163,
+    "within 1 km": 32,
+    "within 10 km": 400,
+    "within 20 km": 741,
+    "further than 20 km": 2567
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/offshore_platforms_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1667
+     },
+     {
+      "file": "oilgas/offshore_platforms_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2551
+     },
+     {
+      "file": "oilgas/offshore_platforms_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 3899
+     },
+     {
+      "file": "oilgas/offshore_platforms_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 6079
+     },
+     {
+      "file": "oilgas/offshore_platforms_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 31837
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/offshore_platforms_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1435
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2107
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 2750
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 3871
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 15797
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/offshore_platforms_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2139
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4132
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 6568
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 11545
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 67490
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/offshore_platforms_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2232
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4635
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7703
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 14030
+     },
+     {
+      "file": "oilgas/offshore_platforms_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 90173
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/offshore_platforms_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2956
+     },
+     {
+      "file": "oilgas/offshore_platforms_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 8002
+     },
+     {
+      "file": "oilgas/offshore_platforms_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 17537
+     },
+     {
+      "file": "oilgas/offshore_platforms_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 34314
+     },
+     {
+      "file": "oilgas/offshore_platforms_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 98062
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_Basins",
+   "label": "Oil and Natural Gas Basins",
+   "kind": "shape",
+   "count": 709,
+   "counts": {
+    "inside a protected area": 614,
+    "within 1 km": 1,
+    "within 10 km": 21,
+    "within 20 km": 10,
+    "further than 20 km": 63
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "NAME",
+    "RESERVOIR_TYPE",
+    "OPERATOR",
+    "AREA_KM2"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_basins_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 44380322
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_basins_within_1_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 38113
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_basins_within_10_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 3316429
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_basins_within_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 481168
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_basins_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 2886357
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_Fields",
+   "label": "Oil and Natural Gas Fields",
+   "kind": "shape",
+   "count": 17742,
+   "counts": {
+    "inside a protected area": 2729,
+    "within 1 km": 894,
+    "within 10 km": 4907,
+    "within 20 km": 2904,
+    "further than 20 km": 6308
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "NAME",
+    "RESERVOIR_TYPE",
+    "OPERATOR",
+    "AREA_KM2"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_fields_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 6743864
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_fields_within_1_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 2112920
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_fields_within_10_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 6659858
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_fields_within_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 3971424
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_fields_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 4938301
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_License_Blocks",
+   "label": "Oil and Natural Gas License Blocks",
+   "kind": "shape",
+   "count": 2833,
+   "counts": {
+    "inside a protected area": 352,
+    "within 1 km": 58,
+    "within 10 km": 242,
+    "within 20 km": 181,
+    "further than 20 km": 2000
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "NAME",
+    "RESERVOIR_TYPE",
+    "OPERATOR",
+    "AREA_KM2"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_license_blocks_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 1586004
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_license_blocks_within_1_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 308665
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_license_blocks_within_10_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 962825
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_license_blocks_within_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 770784
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_license_blocks_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 2416275
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_Pipelines",
+   "label": "Oil and Natural Gas Pipelines",
+   "kind": "line",
+   "count": 1858109,
+   "counts": {
+    "inside a protected area": 30786,
+    "within 1 km": 59424,
+    "within 10 km": 642550,
+    "within 20 km": 480929,
+    "further than 20 km": 644420
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "PIPE_DIAMETER_MM",
+    "PIPE_LENGTH_KM",
+    "PIPE_MATERIAL",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_pipelines_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 33892406
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_pipelines_within_1_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 21987796
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_pipelines_within_10_km.pmtiles",
+      "from": 0,
+      "to": 8,
+      "bytes": 86780262
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_pipelines_within_20_km.pmtiles",
+      "from": 0,
+      "to": 9,
+      "bytes": 81896348
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_pipelines_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 98769564
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_Production",
+   "label": "Oil and Natural Gas Production",
+   "kind": "point",
+   "count": 870921,
+   "counts": {
+    "inside a protected area": 6290,
+    "within 1 km": 26718,
+    "within 10 km": 339593,
+    "within 20 km": 216533,
+    "further than 20 km": 281787
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OPERATOR",
+    "SPUD_DATE",
+    "COMP_DATE",
+    "DRILL_TYPE",
+    "OIL_BBL",
+    "GAS_MCF",
+    "WATER_BBL",
+    "CONDENSATE_BBL",
+    "PROD_DAYS",
+    "PROD_YEAR",
+    "ENTITY_TYPE",
+    "LATITUDE",
+    "LONGITUDE",
+    "REGION"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_production_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2727
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 6896
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 16035
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 43992
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 506998
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3235
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 10683
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 33079
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 100396
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 1875695
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3887
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 19384
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 106441
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 578342
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 19002487
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3504
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 17889
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 86561
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 434527
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 11958535
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_production_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3306
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 14790
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 85156
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 607161
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_production_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 5965912
+     }
+    ]
+   }
+  },
+  {
+   "name": "Oil_and_Natural_Gas_Wells",
+   "label": "Oil and Natural Gas Wells",
+   "kind": "point",
+   "count": 4537369,
+   "counts": {
+    "inside a protected area": 84717,
+    "within 1 km": 164934,
+    "within 10 km": 1672908,
+    "within 20 km": 1108001,
+    "further than 20 km": 1506809
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "DRILL_TYPE",
+    "SPUD_DATE",
+    "COMP_DATE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 9853
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 33503
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 109125
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 323614
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 5101676
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 9050
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 37996
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 145051
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 458978
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 10455499
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 13054
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 65883
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 405576
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 2334161
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 87505693
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 11709
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 56049
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 302315
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 1647389
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 58995199
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 14460
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 64130
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 350563
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 2113674
+     },
+     {
+      "file": "oilgas/oil_and_natural_gas_wells_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 40596909
+     }
+    ]
+   }
+  },
+  {
+   "name": "Petroleum_Terminals",
+   "label": "Petroleum Terminals",
+   "kind": "point",
+   "count": 3661,
+   "counts": {
+    "inside a protected area": 66,
+    "within 1 km": 358,
+    "within 10 km": 2083,
+    "within 20 km": 660,
+    "further than 20 km": 494
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_STORAGE_TANKS",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/petroleum_terminals_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1921
+     },
+     {
+      "file": "oilgas/petroleum_terminals_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 3986
+     },
+     {
+      "file": "oilgas/petroleum_terminals_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 7458
+     },
+     {
+      "file": "oilgas/petroleum_terminals_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 9595
+     },
+     {
+      "file": "oilgas/petroleum_terminals_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 38520
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/petroleum_terminals_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3086
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 6803
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 13205
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 28689
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 169945
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/petroleum_terminals_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 5583
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 13395
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 29974
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 70528
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 573635
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/petroleum_terminals_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3477
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7172
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 15967
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 34084
+     },
+     {
+      "file": "oilgas/petroleum_terminals_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 217171
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/petroleum_terminals_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3194
+     },
+     {
+      "file": "oilgas/petroleum_terminals_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 6407
+     },
+     {
+      "file": "oilgas/petroleum_terminals_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 15556
+     },
+     {
+      "file": "oilgas/petroleum_terminals_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 31831
+     },
+     {
+      "file": "oilgas/petroleum_terminals_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 90090
+     }
+    ]
+   }
+  },
+  {
+   "name": "Stations_Other",
+   "label": "Stations Other",
+   "kind": "point",
+   "count": 8468,
+   "counts": {
+    "inside a protected area": 124,
+    "within 1 km": 253,
+    "within 10 km": 3037,
+    "within 20 km": 2222,
+    "further than 20 km": 2832
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/stations_other_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 1753
+     },
+     {
+      "file": "oilgas/stations_other_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 2941
+     },
+     {
+      "file": "oilgas/stations_other_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 5581
+     },
+     {
+      "file": "oilgas/stations_other_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 8375
+     },
+     {
+      "file": "oilgas/stations_other_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 37039
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/stations_other_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2415
+     },
+     {
+      "file": "oilgas/stations_other_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4328
+     },
+     {
+      "file": "oilgas/stations_other_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 8337
+     },
+     {
+      "file": "oilgas/stations_other_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 18373
+     },
+     {
+      "file": "oilgas/stations_other_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 109424
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/stations_other_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 4246
+     },
+     {
+      "file": "oilgas/stations_other_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 12248
+     },
+     {
+      "file": "oilgas/stations_other_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 27575
+     },
+     {
+      "file": "oilgas/stations_other_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 56867
+     },
+     {
+      "file": "oilgas/stations_other_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 469064
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/stations_other_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3392
+     },
+     {
+      "file": "oilgas/stations_other_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 8387
+     },
+     {
+      "file": "oilgas/stations_other_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 20838
+     },
+     {
+      "file": "oilgas/stations_other_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 43606
+     },
+     {
+      "file": "oilgas/stations_other_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 326116
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/stations_other_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3161
+     },
+     {
+      "file": "oilgas/stations_other_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 7931
+     },
+     {
+      "file": "oilgas/stations_other_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 20112
+     },
+     {
+      "file": "oilgas/stations_other_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 38175
+     },
+     {
+      "file": "oilgas/stations_other_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 149173
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tank_Battery",
+   "label": "Tank Battery",
+   "kind": "point",
+   "count": 132219,
+   "counts": {
+    "inside a protected area": 1599,
+    "within 1 km": 2929,
+    "within 10 km": 40794,
+    "within 20 km": 36252,
+    "further than 20 km": 50645
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "ON_OFFSHORE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR",
+    "INSTALL_DATE",
+    "COMMODITY",
+    "LIQ_CAPACITY_BPD",
+    "LIQ_THROUGHPUT_BPD",
+    "GAS_CAPACITY_MMCFD",
+    "GAS_THROUGHPUT_MMCFD",
+    "NUM_STORAGE_TANKS",
+    "LATITUDE",
+    "LONGITUDE",
+    "ATTRIBUTE_SCORE",
+    "DATA_SOURCE_SCORE",
+    "UPDATE_FREQUENCY_SCORE",
+    "AGGREGATE_QUALITY_SCORE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "SRC_DATE",
+    "FAC_NAME",
+    "FAC_ID",
+    "FAC_TYPE",
+    "FAC_STATUS",
+    "OGIM_STATUS",
+    "OPERATOR"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/tank_battery_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2234
+     },
+     {
+      "file": "oilgas/tank_battery_inside_a_protected_area_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 4258
+     },
+     {
+      "file": "oilgas/tank_battery_inside_a_protected_area_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 9086
+     },
+     {
+      "file": "oilgas/tank_battery_inside_a_protected_area_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 17737
+     },
+     {
+      "file": "oilgas/tank_battery_inside_a_protected_area_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 150985
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/tank_battery_within_1_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 2648
+     },
+     {
+      "file": "oilgas/tank_battery_within_1_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 6392
+     },
+     {
+      "file": "oilgas/tank_battery_within_1_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 15550
+     },
+     {
+      "file": "oilgas/tank_battery_within_1_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 32464
+     },
+     {
+      "file": "oilgas/tank_battery_within_1_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 337996
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/tank_battery_within_10_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 4055
+     },
+     {
+      "file": "oilgas/tank_battery_within_10_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 12145
+     },
+     {
+      "file": "oilgas/tank_battery_within_10_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 52729
+     },
+     {
+      "file": "oilgas/tank_battery_within_10_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 183848
+     },
+     {
+      "file": "oilgas/tank_battery_within_10_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 2559485
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/tank_battery_within_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3248
+     },
+     {
+      "file": "oilgas/tank_battery_within_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 9537
+     },
+     {
+      "file": "oilgas/tank_battery_within_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 41628
+     },
+     {
+      "file": "oilgas/tank_battery_within_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 148399
+     },
+     {
+      "file": "oilgas/tank_battery_within_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 2215458
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/tank_battery_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 1,
+      "bytes": 3681
+     },
+     {
+      "file": "oilgas/tank_battery_further_than_20_km_z2.pmtiles",
+      "from": 2,
+      "to": 3,
+      "bytes": 12867
+     },
+     {
+      "file": "oilgas/tank_battery_further_than_20_km_z4.pmtiles",
+      "from": 4,
+      "to": 5,
+      "bytes": 54731
+     },
+     {
+      "file": "oilgas/tank_battery_further_than_20_km_z6.pmtiles",
+      "from": 6,
+      "to": 7,
+      "bytes": 186545
+     },
+     {
+      "file": "oilgas/tank_battery_further_than_20_km_z8.pmtiles",
+      "from": 8,
+      "to": 8,
+      "bytes": 1399674
+     }
+    ]
+   }
+  },
+  {
+   "name": "Data_Catalog",
+   "label": "Data Catalog",
+   "kind": "shape",
+   "count": 0,
+   "counts": {
+    "inside a protected area": 0,
+    "within 1 km": 0,
+    "within 10 km": 0,
+    "within 20 km": 0,
+    "further than 20 km": 0
+   },
+   "columns": [
+    "SRC_ID",
+    "SRC_URL",
+    "SRC_NAME",
+    "SRC_ALIAS",
+    "SRC_TYPE",
+    "SRC_YEAR",
+    "SRC_MNTH",
+    "PUB_PRIV",
+    "PROD_DATA",
+    "UPDATE_FREQ",
+    "LASTVISIT",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "NOTES",
+    "HAS_WELLS",
+    "HAS_PLATFORMS",
+    "HAS_COMPRESSORS",
+    "HAS_PROCESSING",
+    "HAS_REFINERIES",
+    "HAS_TERMINALS",
+    "HAS_LNG",
+    "HAS_INJ_DISP",
+    "HAS_TANKS",
+    "HAS_EQUIP_COMP",
+    "HAS_OTHER",
+    "HAS_PIPELINES",
+    "HAS_BASINS",
+    "HAS_FIELDS",
+    "HAS_BLOCKS",
+    "HAS_PRODUCTION",
+    "HAS_FLARES"
+   ],
+   "columns kept beyond 20 km": [
+    "COUNTRY",
+    "STATE_PROV"
+   ],
+   "sets": {}
+  },
+  {
+   "name": "ML_Oil_and_Natural_Gas_Well_Pads",
+   "label": "ML Oil and Natural Gas Well Pads",
+   "kind": "shape",
+   "count": 8992,
+   "counts": {
+    "inside a protected area": 420,
+    "within 1 km": 10,
+    "within 10 km": 74,
+    "within 20 km": 110,
+    "further than 20 km": 8378
+   },
+   "columns": [
+    "OGIM_ID",
+    "CATEGORY",
+    "REGION",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID",
+    "BBOX_SCORE_GOOGLE",
+    "VERIFIED_ML_GOOGLE",
+    "LATITUDE",
+    "LONGITUDE"
+   ],
+   "columns kept beyond 20 km": [
+    "OGIM_ID",
+    "CATEGORY",
+    "COUNTRY",
+    "STATE_PROV",
+    "SRC_REF_ID"
+   ],
+   "sets": {
+    "inside a protected area": [
+     {
+      "file": "oilgas/ml_oil_and_natural_gas_well_pads_inside_a_protected_area.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 168926
+     }
+    ],
+    "within 1 km": [
+     {
+      "file": "oilgas/ml_oil_and_natural_gas_well_pads_within_1_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 10854
+     }
+    ],
+    "within 10 km": [
+     {
+      "file": "oilgas/ml_oil_and_natural_gas_well_pads_within_10_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 58959
+     }
+    ],
+    "within 20 km": [
+     {
+      "file": "oilgas/ml_oil_and_natural_gas_well_pads_within_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 49387
+     }
+    ],
+    "further than 20 km": [
+     {
+      "file": "oilgas/ml_oil_and_natural_gas_well_pads_further_than_20_km.pmtiles",
+      "from": 0,
+      "to": 10,
+      "bytes": 568859
+     }
+    ]
+   }
+  }
+ ],
+ "source": "OGIM Version 3.1 (Environmental Defense Fund), Zenodo record 7466758, CC BY 4.0",
+ "wdpa": "WDPA_WDOECM_Nov2026_Public_all_shp.zip",
+ "bands": [
+  "inside a protected area",
+  "within 1 km",
+  "within 10 km",
+  "within 20 km",
+  "further than 20 km"
+ ],
+ "detail": 8,
+ "made": "2026-11-28",
+ "complete": true
+}
