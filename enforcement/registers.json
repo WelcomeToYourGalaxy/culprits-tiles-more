@@ -1,7 +1,7 @@
 {
  "ea_enforcement": {
-  "rows": 7697,
-  "placed": 7080,
+  "rows": 7696,
+  "placed": 7079,
   "no_postcode_in_address": 497,
   "postcode_not_found": 120,
   "licence": "Open Government Licence v3.0 (the download's own licence file)"
@@ -16,7 +16,7 @@
   "licence": "US government work (public domain)"
  },
  "at": 0,
- "when": "2026-11-29",
+ "when": "2026-11-30",
  "errors": {
   "canada_offenders": "No module named 'openpyxl'"
  }
