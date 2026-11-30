@@ -1,8 +1,8 @@
 {
- "read": "2026-11-23",
- "features": 3750,
- "wikidata": 971,
- "lists": 34437,
+ "read": "2026-11-30",
+ "features": 3753,
+ "wikidata": 974,
+ "lists": 34489,
  "compiled": 61,
  "by_tier_and_branch": {
   "Admitted by the person, or by the side that paid or ran them | company": 13,
@@ -15,7 +15,7 @@
   "Charged or alleged, not proven | ruling and running": 2,
   "Convicted, or found by a court | company": 6,
   "Convicted, or found by a court | courts": 13,
-  "Convicted, or found by a court | lawmaking": 125,
+  "Convicted, or found by a court | lawmaking": 126,
   "Convicted, or found by a court | other office": 41,
   "Convicted, or found by a court | ruling and running": 147,
   "Documented ties, funding, or laws written for them | lawmaking": 3,
@@ -25,11 +25,11 @@
   "Held office and worked for a spy service or secret police (Wikidata) | courts": 26,
   "Held office and worked for a spy service or secret police (Wikidata) | lawmaking": 220,
   "Held office and worked for a spy service or secret police (Wikidata) | other office": 173,
-  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 301,
+  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 303,
   "Named in opened secret-police or spy-service files | company": 2,
   "Named in opened secret-police or spy-service files | courts": 14,
-  "Named in opened secret-police or spy-service files | lawmaking": 276,
-  "Named in opened secret-police or spy-service files | no office recorded": 1124,
+  "Named in opened secret-police or spy-service files | lawmaking": 275,
+  "Named in opened secret-police or spy-service files | no office recorded": 1125,
   "Named in opened secret-police or spy-service files | other office": 173,
   "Named in opened secret-police or spy-service files | ruling and running": 468,
   "Settled bribery charges with a regulator (often without admitting or denying) | company": 229
@@ -2814,8 +2814,8 @@
    "Q141735366 Q141735366",
    "Q141756898 Q141756898",
    "Q141818056 Q141818056",
-   "Q141833266 Q141833266",
    "Q141855029 Q141855029",
+   "Q141881764 Q141881764",
    "Q1419115 Q1419115",
    "Q141915780 Q141915780",
    "Q141915782 Q141915782",
@@ -3289,6 +3289,7 @@
    "Q4803891 Q4803891",
    "Q4848030 Q4848030",
    "Q48744636 Q48744636",
+   "Q48745766 Q48745766",
    "Q48748131 Q48748131",
    "Q48750550 Q48750550",
    "Q48754505 Q48754505",
@@ -3562,6 +3563,7 @@
    "Q11699481 Pipián",
    "Q117435562 key informant",
    "Q11777035 Neurocutaneous melanosis",
+   "Q1183900 Delator",
    "Q118869598 informant",
    "Q122155080 mole",
    "Q123260569 Gestapo agent",
@@ -4071,8 +4073,8 @@
    "Q107212145 Salumeria",
    "Q1072166 tea house"
   ],
-  "a. office holders who served a spy service": 761,
-  "b. office holders convicted": 234,
+  "a. office holders who served a spy service": 764,
+  "b. office holders convicted": 235,
   "crimes matched": [
    "Espionage Act of 1917",
    "bribery",
@@ -4108,7 +4110,7 @@
   ],
   "colombia items": 29,
   "colombia_wiki features": 24,
-  "country names": 1246,
+  "country names": 1247,
   "sec cases": 266,
   "sec points": 326,
   "sec_fcpa features": 326,
@@ -4136,11 +4138,10 @@
    "Kategorie:Spolupracovníci Státní bezpečnosti": 226
   },
   "sk categories": {
-   "Kategória:Agenti ŠtB": 41,
-   "Kategória:Vedomí spolupracovníci ŠtB": 1
+   "Kategória:Agenti ŠtB": 41
   },
   "pl categories": {
-   "Kategoria:Tajni współpracownicy Służby Bezpieczeństwa PRL": 246,
+   "Kategoria:Tajni współpracownicy Służby Bezpieczeństwa PRL": 247,
    "Kategoria:Tajni współpracownicy organów bezpieczeństwa Polski Ludowej": 66
   },
   "de categories": {
@@ -4159,6 +4160,7 @@
    "Категория:Народни представители, сътрудници на Държавна сигурност": 14,
    "Категория:Сътрудници на Държавна сигурност": 206,
    "Категория:Сътрудници на Първо главно управление на ДС": 0,
+   "Категория:Сътрудници на Трето управление на ДС": 0,
    "Категория:Сътрудници на Управлението за държавна сигурност (Северна Македония)": 32,
    "Категория:Сътрудници на Шесто главно управление на ДС": 0,
    "Категория:Членове на Атака, сътрудници на Държавна сигурност": 0,
@@ -4187,13 +4189,13 @@
   "stb drawn": 116,
   "stb features": 116,
   "development bank debarment lists": [
+   "afdb_sanctions: African Development Bank Debarred Entities",
    "ebrd_ineligible: EBRD Ineligible Entities",
    "worldbank_debarred: WorldBank Debarred Providers",
-   "afdb_sanctions: African Development Bank Debarred Entities",
    "gb_fcdo_sanctions: UK FCDO Sanctions List"
   ],
-  "debarment points": 11013,
-  "mdb_debarments features": 11013,
+  "debarment points": 11056,
+  "mdb_debarments features": 11056,
   "fara columns": [
    "Foreign Principal Termination Date",
    "Foreign Principal",
@@ -4208,7 +4210,7 @@
    "State",
    "Zip"
   ],
-  "fara rows": 17795,
+  "fara rows": 17804,
   "fara countries not matched": [
    "01/10/1947",
    "04/20/1993",
@@ -4296,7 +4298,7 @@
    "YUGOSLAVIA",
    "ZAIRE"
   ],
-  "fara features": 17795,
+  "fara features": 17804,
   "probes": {
    "ipn_catalogue_entry_86435.html": {
     "url": "https://katalog.bip.ipn.gov.pl/informacje/86435",
@@ -4328,16 +4330,16 @@
    }
   },
   "compiled names matched to Wikidata": 13,
-  "cases moved to a truer place": 1585,
-  "organisations placed at their address": 3281,
+  "cases moved to a truer place": 1587,
+  "organisations placed at their address": 3293,
   "addresses still to look up (next runs)": 0,
   "moved to rows of their own (round cap1w)": {
-   "fara": 17795,
-   "uk_sanctions": 6994,
-   "debarments": 4019,
+   "fara": 17804,
+   "uk_sanctions": 6999,
+   "debarments": 4057,
    "ipn_watched": 2911
   },
-  "countries with cases": 116
+  "countries with cases": 118
  },
  "errors": [
   "c: HTTPError: HTTP Error 504: Gateway Timeout"
