@@ -1,9 +1,9 @@
 {
  "layer": "homicides",
- "places": 76539,
+ "places": 76547,
  "detail_from": 8,
  "groups": {
-  "Chicago": 14460,
+  "Chicago": 14468,
   "Los Angeles": 1566,
   "New York City": 8394,
   "50 US cities (The Washington Post)": 52119
@@ -13,32 +13,32 @@
    "file": "homicide_cases.pmtiles",
    "from": 0,
    "to": 1,
-   "bytes": 2982
+   "bytes": 2984
   },
   {
    "file": "homicide_cases_z2.pmtiles",
    "from": 2,
    "to": 3,
-   "bytes": 5231
+   "bytes": 5232
   },
   {
    "file": "homicide_cases_z4.pmtiles",
    "from": 4,
    "to": 5,
-   "bytes": 15774
+   "bytes": 15772
   },
   {
    "file": "homicide_cases_z6.pmtiles",
    "from": 6,
    "to": 7,
-   "bytes": 86192
+   "bytes": 86190
   },
   {
    "file": "homicide_cases_z8.pmtiles",
    "from": 8,
    "to": 8,
-   "bytes": 2463017
+   "bytes": 2463366
   }
  ],
- "date": "2026-11-23"
+ "date": "2026-11-30"
 }
