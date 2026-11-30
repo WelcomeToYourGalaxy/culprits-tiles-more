@@ -48,33 +48,33 @@
    "file": "giga_points.pmtiles",
    "from": 0,
    "to": 1,
-   "bytes": 81027
+   "bytes": 81050
   },
   {
    "file": "giga_points_z2.pmtiles",
    "from": 2,
    "to": 3,
-   "bytes": 507656
+   "bytes": 507882
   },
   {
    "file": "giga_points_z4.pmtiles",
    "from": 4,
    "to": 5,
-   "bytes": 3244335
+   "bytes": 3244326
   },
   {
    "file": "giga_points_z6.pmtiles",
    "from": 6,
    "to": 7,
-   "bytes": 10722123
+   "bytes": 10722169
   },
   {
    "file": "giga_points_z8.pmtiles",
    "from": 8,
    "to": 8,
-   "bytes": 24861401
+   "bytes": 24861824
   }
  ],
- "date": "2026-11-23",
- "seconds": 395
+ "date": "2026-11-30",
+ "seconds": 413
 }
