@@ -1,5 +1,5 @@
 {
- "date": "2026-11-23",
+ "date": "2026-11-30",
  "products": {
   "Q141985498": "Q141985498",
   "Q1736906": "cat food",
@@ -49,8 +49,8 @@
  "kinds": {
   "Q136305047": "pet food brand"
  },
- "items": 78,
- "placed": 64,
+ "items": 80,
+ "placed": 66,
  "not_placed": [
   "Alpo",
   "Beneful",
