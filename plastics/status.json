@@ -8,8 +8,8 @@
  },
  "eu_prtr": {
   "ok": false,
-  "error": "HTTP Error 403: Forbidden",
-  "tried": "2026-11-30"
+  "error": "HTTP Error 503: Service Temporarily Unavailable",
+  "tried": "2026-12-02"
  },
  "ct_crack": {
   "ok": true,
