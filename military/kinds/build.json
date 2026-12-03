@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02 05:26 UTC",
+ "built": "2026-12-03 10:43 UTC",
  "by_source_and_kind": {
   "Wikidata": {
    "forts": 84160,
@@ -12,10 +12,10 @@
    "nuclear": 73
   },
   "OpenStreetMap": {
-   "air": 2430,
-   "bases": 21823,
-   "naval": 507,
-   "ranges": 8626,
+   "air": 2467,
+   "bases": 21832,
+   "naval": 509,
+   "ranges": 8885,
    "nuclear": 2806
   },
   "US Department of Defense register (MIRTA)": {
@@ -28,12 +28,12 @@
  },
  "files": {
   "nuclear": 2879,
-  "air": 5711,
-  "naval": 1150,
-  "ranges": 9096,
+  "air": 5748,
+  "naval": 1152,
+  "ranges": 9355,
   "schools": 956,
   "forts": 84160,
-  "bases": 32742,
+  "bases": 32751,
   "other": 803
  },
  "rules": {
