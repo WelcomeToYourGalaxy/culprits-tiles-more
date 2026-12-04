@@ -1,7 +1,7 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "7869d308541de7407086b685435969159a2b7f52",
+ "from": "50ea580780bc8e890d90bbcbf640e93447f69ba6",
  "row": "skytruth_voc",
  "feed": "vessels_of_concern",
  "alerts_with_position": 12,
