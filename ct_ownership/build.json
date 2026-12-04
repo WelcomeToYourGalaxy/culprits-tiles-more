@@ -1,5 +1,5 @@
 {
- "read": "2026-12-03",
+ "read": "2026-12-04",
  "source": "Climate TRACE (CC BY 4.0): ownership tables of 7 October 2026 and its sector emissions packages (CO2e, 100-year)",
  "tables": {
   "entities.csv": "the copy here (HTTPError from Climate TRACE's storage)",
