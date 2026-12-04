@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03 11:46 UTC",
+ "built": "2026-12-04 18:11 UTC",
  "bundles": [
   {
    "file": "tiles/points_bundle_1.pmtiles",
@@ -22,7 +22,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 9,
-   "bytes": 34530687
+   "bytes": 34530688
   },
   {
    "file": "tiles/points_bundle_3.pmtiles",
@@ -33,7 +33,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 12,
-   "bytes": 68159976
+   "bytes": 68159978
   },
   {
    "file": "tiles/points_bundle_4.pmtiles",
@@ -46,7 +46,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 12,
-   "bytes": 65903795
+   "bytes": 65903794
   },
   {
    "file": "tiles/points_bundle_5.pmtiles",
@@ -87,7 +87,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 12,
-   "bytes": 61618757
+   "bytes": 61631064
   }
  ],
  "left_out": [
@@ -223,7 +223,7 @@
   "wastewater_n_septic": "51e5b0d83b425b7c3958f35b08346d94dd410cf3482977668d85422cbc72035d",
   "wastewater_n_open": "749682f4696b0a20f4d1dd0922595767a3943e0e7793ba5315f4f24ccd92f1a9",
   "hydrowaste": "49e91e490b50243e36819def0dd13faf42387680d50c58d76c264e1f944ba6d0",
-  "slavery_sites": "7ba69bf9e93685525525c0aeb6d50d20e9364539d88276ffe87f0d02ebd73e87",
+  "slavery_sites": "1239e7ef4335a3e4330122ad1bd18dad1a39dfadcd253ef4daf46526963740cd",
   "slavery_ports": "7aa07b69d8334838d58cd2623575c7e5b4323d4168685a48d0d7ab8f4fa868c8",
   "slavery_fishing": "dc5df79a01281f3855462df4e943e13a41e71b62f62b8d156153931086f2a80c",
   "exec_ministry": "aca1d0012be96748d1bd0903d4d97c3adf2ad74b0ef50e9129304d56ee906f48",
@@ -246,15 +246,15 @@
   "slavery_determinations": "55a1140ea60f3c7a8ccf19ae778c973a1b793908a2be92670194c3ac8ccbffce",
   "slavery_enforcement": "c86314a8a9deeee9411b99994d7304d971b2b5b419130e79bfc47fa5ec709c46",
   "remains_findings": "b15ea08a9a9e055304647dcaf03f9dc6390fc51f071c52861401b60e498b0ec0",
-  "skytruth_voc": "6a6c2c6f81480188bbbc9b4ece1c7c9950b4a4c8eff8d45113ba1c4e2c495747",
-  "skytruth_posts": "82aa182afefa74c8265c052e79d95eba6b47bd9fd27dcf4277b1e845e7270f14",
-  "skytruth_marine_incidents": "6aad995a82769623e32db931e9852bd08397c7ca15bffeff136288f65be164f5",
-  "skytruth_pa_permits": "38631981a3adc812fc5f4d7367f98310cc22c5bb16d51e1e1b765af98926dd61",
-  "skytruth_pa_spud": "d260b6b8e89965210508e55740d5708f5faa512d1ffb80428f9afbb77c243100",
-  "skytruth_pa_violations": "63bd121937ad7e55d33e07fb1d13d804b7fe7ef081dfac758adb263b395c5e29",
-  "skytruth_well_permits": "16ed8ba1c7e05ffbe4c6e502a64b6eed9c3f8c8cc81adddb409d314af8de7ea0",
-  "skytruth_fracfocus": "02855ebe4cb3fbc5ff6effb51c3188e6aa51b01a57aa7e91e69891dab29ed436",
-  "skytruth_tests": "101cf970e157ee549a915e7293a79e2b3f83ed856d82bf653c1b17845e62210c",
-  "skytruth_quakes": "7f25eb9764ffc88ab58148d98f51ce93e216eb2abc273df09ed7c153b5eee8fb"
+  "skytruth_voc": "8c892e32179ae633b1b0ef644dc6588147a90885288a59fe28b91635b36233a3",
+  "skytruth_posts": "c6d2ff51bde505839446d30ec5b7e32c94f91b6cb02058e9e5fcfdf9bb48b0d8",
+  "skytruth_marine_incidents": "4cb904cf97f3f70f137238f75d80c1ff4887d9872de1781ff09591ba3ab6a24f",
+  "skytruth_pa_permits": "77bfa6312aab09a4181aa87884792fc16d5e737e81d559a49c16289bc123bfa9",
+  "skytruth_pa_spud": "0342c38bbad5f604ced30d4c906b89a30684e00f2bebc1520984e4433324970b",
+  "skytruth_pa_violations": "f5dd91d239f4aa14b9d9831c9c58410d7149b29d537e33e7cd65f85ab719ebed",
+  "skytruth_well_permits": "db108485f0f05ffb2a36d01c5041dfaf69f6594687f1816b2218574602adda04",
+  "skytruth_fracfocus": "5a15dd199792cd1d8a9369f36e8a8afb6bb57736d4340645b3f63ca777cc6083",
+  "skytruth_tests": "782d193f410fe792e267770dc8b483729b71ed1566b4b7923128cdf31de5d66c",
+  "skytruth_quakes": "213a1dc9b4187ab01a6e5e7c1f8c755b7407e408f83ccd34b47a8e5a33718d96"
  }
 }
