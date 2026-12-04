@@ -1,16 +1,16 @@
 {
- "read": "2026-12-03",
+ "read": "2026-12-04",
  "certificate check skipped": true,
- "next number": 52001,
+ "next number": 98201,
  "highest entry": 164215,
  "finished": null,
  "counts": {
   "no answer": 144,
-  "records show no collaboration": 332091,
-  "missing": 100844,
-  "archive": 6515,
-  "alleged": 1060,
-  "court": 146
+  "records show no collaboration": 372429,
+  "missing": 105585,
+  "archive": 7437,
+  "alleged": 1241,
+  "court": 164
  },
  "drawn": 3366
 }
