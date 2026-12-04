@@ -9,7 +9,7 @@
  "eu_prtr": {
   "ok": false,
   "error": "HTTP Error 503: Service Temporarily Unavailable",
-  "tried": "2026-12-03"
+  "tried": "2026-12-04"
  },
  "ct_crack": {
   "ok": true,
