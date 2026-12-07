@@ -1,8 +1,8 @@
 {
- "read": "2026-11-30",
- "features": 3753,
- "wikidata": 974,
- "lists": 34489,
+ "read": "2026-12-07",
+ "features": 3760,
+ "wikidata": 979,
+ "lists": 34515,
  "compiled": 61,
  "by_tier_and_branch": {
   "Admitted by the person, or by the side that paid or ran them | company": 13,
@@ -21,15 +21,15 @@
   "Documented ties, funding, or laws written for them | lawmaking": 3,
   "Documented ties, funding, or laws written for them | no office recorded": 3,
   "Found by an official inquiry | lawmaking": 2,
-  "Held office and worked for a spy service or secret police (Wikidata) | company": 21,
-  "Held office and worked for a spy service or secret police (Wikidata) | courts": 26,
-  "Held office and worked for a spy service or secret police (Wikidata) | lawmaking": 220,
-  "Held office and worked for a spy service or secret police (Wikidata) | other office": 173,
-  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 303,
+  "Held office and worked for a spy service or secret police (Wikidata) | company": 20,
+  "Held office and worked for a spy service or secret police (Wikidata) | courts": 27,
+  "Held office and worked for a spy service or secret police (Wikidata) | lawmaking": 221,
+  "Held office and worked for a spy service or secret police (Wikidata) | other office": 175,
+  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 305,
   "Named in opened secret-police or spy-service files | company": 2,
   "Named in opened secret-police or spy-service files | courts": 14,
-  "Named in opened secret-police or spy-service files | lawmaking": 275,
-  "Named in opened secret-police or spy-service files | no office recorded": 1125,
+  "Named in opened secret-police or spy-service files | lawmaking": 276,
+  "Named in opened secret-police or spy-service files | no office recorded": 1126,
   "Named in opened secret-police or spy-service files | other office": 173,
   "Named in opened secret-police or spy-service files | ruling and running": 468,
   "Settled bribery charges with a regulator (often without admitting or denying) | company": 229
@@ -444,6 +444,7 @@
    "Q11536173 Q11536173",
    "Q115378684 Q115378684",
    "Q11547981 Q11547981",
+   "Q11548999 Q11548999",
    "Q11549108 Q11549108",
    "Q11549282 Q11549282",
    "Q11549527 Q11549527",
@@ -623,7 +624,6 @@
    "Q1233943 Q1233943",
    "Q12340106 Q12340106",
    "Q12343509 Q12343509",
-   "Q12348143 Q12348143",
    "Q12358190 Q12358190",
    "Q12363438 Q12363438",
    "Q12368850 Q12368850",
@@ -2644,7 +2644,6 @@
    "Q133282342 Q133282342",
    "Q133444512 Q133444512",
    "Q133459119 Q133459119",
-   "Q133460789 Q133460789",
    "Q1335076 Q1335076",
    "Q1335641 Q1335641",
    "Q13371776 Q13371776",
@@ -2815,6 +2814,7 @@
    "Q141756898 Q141756898",
    "Q141818056 Q141818056",
    "Q141855029 Q141855029",
+   "Q141865404 Q141865404",
    "Q141881764 Q141881764",
    "Q1419115 Q1419115",
    "Q141915780 Q141915780",
@@ -2826,6 +2826,11 @@
    "Q142111097 Q142111097",
    "Q142243518 Q142243518",
    "Q142250667 Q142250667",
+   "Q142366097 Q142366097",
+   "Q142381748 Q142381748",
+   "Q142383673 Q142383673",
+   "Q142394357 Q142394357",
+   "Q142394735 Q142394735",
    "Q14318888 Q14318888",
    "Q144145 Q144145",
    "Q14435371 Q14435371",
@@ -3129,6 +3134,7 @@
    "Q2584555 Q2584555",
    "Q2590059 Q2590059",
    "Q2591685 Q2591685",
+   "Q25917851 Q25917851",
    "Q2596219 Q2596219",
    "Q2610694 Q2610694",
    "Q26137724 Q26137724",
@@ -4073,7 +4079,7 @@
    "Q107212145 Salumeria",
    "Q1072166 tea house"
   ],
-  "a. office holders who served a spy service": 764,
+  "a. office holders who served a spy service": 769,
   "b. office holders convicted": 235,
   "crimes matched": [
    "Espionage Act of 1917",
@@ -4110,7 +4116,7 @@
   ],
   "colombia items": 29,
   "colombia_wiki features": 24,
-  "country names": 1247,
+  "country names": 1246,
   "sec cases": 266,
   "sec points": 326,
   "sec_fcpa features": 326,
@@ -4138,14 +4144,15 @@
    "Kategorie:Spolupracovníci Státní bezpečnosti": 226
   },
   "sk categories": {
-   "Kategória:Agenti ŠtB": 41
+   "Kategória:Agenti ŠtB": 41,
+   "Kategória:Vedomí spolupracovníci ŠtB": 1
   },
   "pl categories": {
    "Kategoria:Tajni współpracownicy Służby Bezpieczeństwa PRL": 247,
    "Kategoria:Tajni współpracownicy organów bezpieczeństwa Polski Ludowej": 66
   },
   "de categories": {
-   "Kategorie:Inoffizieller Mitarbeiter des Ministeriums für Staatssicherheit": 454
+   "Kategorie:Inoffizieller Mitarbeiter des Ministeriums für Staatssicherheit": 455
   },
   "ro categories": {
    "Categorie:Colaboratori ai Securității": 77,
@@ -4183,19 +4190,19 @@
   "hr categories": {},
   "sl categories": {},
   "sr categories": {},
-  "secret_police_categories features": 1421,
-  "ipn drawn": 3363,
-  "ipn features": 3363,
+  "secret_police_categories features": 1423,
+  "ipn drawn": 3366,
+  "ipn features": 3366,
   "stb drawn": 116,
   "stb features": 116,
   "development bank debarment lists": [
-   "afdb_sanctions: African Development Bank Debarred Entities",
-   "ebrd_ineligible: EBRD Ineligible Entities",
+   "gb_fcdo_sanctions: UK FCDO Sanctions List",
    "worldbank_debarred: WorldBank Debarred Providers",
-   "gb_fcdo_sanctions: UK FCDO Sanctions List"
+   "ebrd_ineligible: EBRD Ineligible Entities",
+   "afdb_sanctions: African Development Bank Debarred Entities"
   ],
-  "debarment points": 11056,
-  "mdb_debarments features": 11056,
+  "debarment points": 11075,
+  "mdb_debarments features": 11075,
   "fara columns": [
    "Foreign Principal Termination Date",
    "Foreign Principal",
@@ -4210,7 +4217,7 @@
    "State",
    "Zip"
   ],
-  "fara rows": 17804,
+  "fara rows": 17806,
   "fara countries not matched": [
    "01/10/1947",
    "04/20/1993",
@@ -4298,7 +4305,7 @@
    "YUGOSLAVIA",
    "ZAIRE"
   ],
-  "fara features": 17804,
+  "fara features": 17806,
   "probes": {
    "ipn_catalogue_entry_86435.html": {
     "url": "https://katalog.bip.ipn.gov.pl/informacje/86435",
@@ -4330,14 +4337,14 @@
    }
   },
   "compiled names matched to Wikidata": 13,
-  "cases moved to a truer place": 1587,
+  "cases moved to a truer place": 1592,
   "organisations placed at their address": 3293,
   "addresses still to look up (next runs)": 0,
   "moved to rows of their own (round cap1w)": {
-   "fara": 17804,
-   "uk_sanctions": 6999,
-   "debarments": 4057,
-   "ipn_watched": 2911
+   "fara": 17806,
+   "uk_sanctions": 7016,
+   "debarments": 4059,
+   "ipn_watched": 2914
   },
   "countries with cases": 118
  },
