@@ -1,0 +1,15 @@
+{
+ "sources": {
+  "Google My Maps": "not read (not well-formed (invalid token): line 17293, column 84)",
+  "OpenStreetMap tags": "1572 places",
+  "OpenStreetMap names": "1509 places"
+ },
+ "places": 3081,
+ "read": 3081,
+ "groups": {
+  "Place selling Christmas trees": 483,
+  "Christmas tree farm": 1466,
+  "Other place named for Christmas trees": 1132
+ },
+ "date": "2026-11-30"
+}

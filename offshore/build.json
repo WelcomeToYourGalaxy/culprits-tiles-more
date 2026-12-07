@@ -1,0 +1,101 @@
+{
+ "read": "2026-12-06",
+ "platforms": 3388,
+ "kinds": {
+  "gas": 57,
+  "oil": 1082,
+  "not stated": 1812,
+  "oil and gas": 429,
+  "wind": 8
+ },
+ "slices_not_answered": [
+  {
+   "slice": "-90,120,-60,150",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-60,-150,-30,-120",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-60,-120,-30,-90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-60,0,-30,30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-60,120,-30,150",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,-120,0,-90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,-60,0,-30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,30,0,60",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,60,0,90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "0,-180,30,-150",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "0,-120,30,-90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "0,120,30,150",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "30,0,60,30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "30,90,60,120",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "30,150,60,180",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,-120,90,-90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,-60,90,-30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,0,90,30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,30,90,60",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,60,90,90",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,120,90,150",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,150,90,180",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "built": "2026-11-30 21:52 UTC",
+ "countries": 196,
+ "wikidata": "not read: HTTPError: HTTP Error 502: Bad Gateway",
+ "colombia": {
+  "towns": 1108,
+  "records read": 346287,
+  "homicides not placed (town code not in DANE's list)": 0
+ },
+ "chicago": 14468,
+ "los_angeles": 1566,
+ "new_york": {
+  "placed": 8394,
+  "read": {
+   "https://data.cityofnewyork.us/resource/qgea-i56i.json": 8284,
+   "https://data.cityofnewyork.us/resource/5uac-w243.json": 204
+  }
+ },
+ "washington_post": 52119,
+ "case archive": {
+  "points": 76547,
+  "files": 5
+ }
+}

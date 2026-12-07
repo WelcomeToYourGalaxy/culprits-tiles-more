@@ -1,0 +1,23 @@
+{
+ "ea_enforcement": {
+  "rows": 7696,
+  "placed": 7079,
+  "no_postcode_in_address": 497,
+  "postcode_not_found": 120,
+  "licence": "Open Government Licence v3.0 (the download's own licence file)"
+ },
+ "epa_cases": {
+  "cases": 137365,
+  "points": 190887,
+  "cases_placed": 127311,
+  "no_facility_named": 1003,
+  "no_zip_found": 9051,
+  "zip_centres": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip",
+  "licence": "US government work (public domain)"
+ },
+ "at": 0,
+ "when": "2026-12-06",
+ "errors": {
+  "canada_offenders": "No module named 'openpyxl'"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "run": "2026-12-06 18:29 UTC",
+ "parts": {
+  "news": true,
+  "alliances": true,
+  "test_sites": true,
+  "attacks": true,
+  "sites": false,
+  "units": true,
+  "minefields": false,
+  "osm_military": false,
+  "mirta": true,
+  "ucdp": true
+ }
+}
