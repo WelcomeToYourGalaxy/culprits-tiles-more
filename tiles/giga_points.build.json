@@ -1,12 +1,12 @@
 {
  "layer": "schools",
- "schools": 2336677,
+ "schools": 2265812,
  "detail_from": 8,
  "fields": {
-  "id": 2336677,
-  "coverage_type": 2336677,
-  "coverage_status": 2336677,
-  "connectivity_status": 2336677
+  "id": 2265812,
+  "coverage_type": 2265812,
+  "coverage_status": 2265812,
+  "connectivity_status": 2265812
  },
  "id_field": "id",
  "squares": [
@@ -41,40 +41,114 @@
  ],
  "from": "https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z={z}&x={x}&y={y}.mvt",
  "read_at_zoom": 7,
- "squares_failed": [],
- "squares_failed_count": 0,
+ "squares_failed": [
+  "7/14/37: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=14&y=37.mvt: HTTP Error 429: Too Many Requests",
+  "7/15/36: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=15&y=36.mvt: HTTP Error 429: Too Many Requests",
+  "7/8/62: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=8&y=62.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/56: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=56.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/57: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=57.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/58: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=58.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/59: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=59.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/60: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=60.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/61: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=61.mvt: HTTP Error 429: Too Many Requests",
+  "7/9/62: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=9&y=62.mvt: HTTP Error 429: Too Many Requests",
+  "7/10/57: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=10&y=57.mvt: HTTP Error 429: Too Many Requests",
+  "7/10/58: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=10&y=58.mvt: HTTP Error 429: Too Many Requests",
+  "7/25/58: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=25&y=58.mvt: HTTP Error 429: Too Many Requests",
+  "7/25/59: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=25&y=59.mvt: HTTP Error 429: Too Many Requests",
+  "7/25/62: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=25&y=62.mvt: HTTP Error 429: Too Many Requests",
+  "7/26/61: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=26&y=61.mvt: HTTP Error 429: Too Many Requests",
+  "7/26/63: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=26&y=63.mvt: HTTP Error 429: Too Many Requests",
+  "7/27/58: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=27&y=58.mvt: HTTP Error 429: Too Many Requests",
+  "7/27/61: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=27&y=61.mvt: HTTP Error 429: Too Many Requests",
+  "7/28/56: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=28&y=56.mvt: HTTP Error 429: Too Many Requests",
+  "7/28/57: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=28&y=57.mvt: HTTP Error 429: Too Many Requests",
+  "7/28/58: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=28&y=58.mvt: HTTP Error 429: Too Many Requests",
+  "7/43/29: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=43&y=29.mvt: HTTP Error 429: Too Many Requests",
+  "7/44/27: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=44&y=27.mvt: HTTP Error 429: Too Many Requests",
+  "7/44/28: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=44&y=28.mvt: HTTP Error 429: Too Many Requests",
+  "7/44/30: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=44&y=30.mvt: HTTP Error 429: Too Many Requests",
+  "7/45/24: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=45&y=24.mvt: HTTP Error 429: Too Many Requests",
+  "7/45/27: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=45&y=27.mvt: HTTP Error 429: Too Many Requests",
+  "7/45/29: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=45&y=29.mvt: HTTP Error 429: Too Many Requests",
+  "7/45/30: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=45&y=30.mvt: HTTP Error 429: Too Many Requests",
+  "7/45/31: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=45&y=31.mvt: HTTP Error 429: Too Many Requests",
+  "7/46/24: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=46&y=24.mvt: HTTP Error 429: Too Many Requests",
+  "7/62/27: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=62&y=27.mvt: HTTP Error 429: Too Many Requests",
+  "7/62/30: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=62&y=30.mvt: HTTP Error 429: Too Many Requests",
+  "7/63/25: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=63&y=25.mvt: HTTP Error 429: Too Many Requests",
+  "7/63/26: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=63&y=26.mvt: HTTP Error 429: Too Many Requests",
+  "7/63/27: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=63&y=27.mvt: HTTP Error 429: Too Many Requests",
+  "7/71/69: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=71&y=69.mvt: HTTP Error 429: Too Many Requests",
+  "7/64/72: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=64&y=72.mvt: HTTP Error 429: Too Many Requests",
+  "7/64/74: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=64&y=74.mvt: HTTP Error 429: Too Many Requests",
+  "7/64/77: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=64&y=77.mvt: HTTP Error 429: Too Many Requests",
+  "7/65/72: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=65&y=72.mvt: HTTP Error 429: Too Many Requests",
+  "7/65/73: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=65&y=73.mvt: HTTP Error 429: Too Many Requests",
+  "7/65/74: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=65&y=74.mvt: HTTP Error 429: Too Many Requests",
+  "7/65/75: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=65&y=75.mvt: HTTP Error 429: Too Many Requests",
+  "7/81/69: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=81&y=69.mvt: HTTP Error 429: Too Many Requests",
+  "7/81/70: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=81&y=70.mvt: HTTP Error 429: Too Many Requests",
+  "7/82/64: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=82&y=64.mvt: HTTP Error 429: Too Many Requests",
+  "7/82/67: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=82&y=67.mvt: HTTP Error 429: Too Many Requests",
+  "7/82/69: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=82&y=69.mvt: HTTP Error 429: Too Many Requests",
+  "7/82/71: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=82&y=71.mvt: HTTP Error 429: Too Many Requests",
+  "7/83/64: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=83&y=64.mvt: HTTP Error 429: Too Many Requests",
+  "7/83/69: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=83&y=69.mvt: HTTP Error 429: Too Many Requests",
+  "7/83/70: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=83&y=70.mvt: HTTP Error 429: Too Many Requests",
+  "7/108/24: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=108&y=24.mvt: HTTP Error 429: Too Many Requests",
+  "7/108/27: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=108&y=27.mvt: HTTP Error 429: Too Many Requests",
+  "7/108/28: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=108&y=28.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/24: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=24.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/25: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=25.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/26: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=26.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/28: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=28.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/30: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=30.mvt: HTTP Error 429: Too Many Requests",
+  "7/109/31: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=109&y=31.mvt: HTTP Error 429: Too Many Requests",
+  "7/118/74: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=118&y=74.mvt: HTTP Error 429: Too Many Requests",
+  "7/118/75: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=118&y=75.mvt: HTTP Error 429: Too Many Requests",
+  "7/118/77: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=118&y=77.mvt: HTTP Error 429: Too Many Requests",
+  "7/119/72: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=119&y=72.mvt: HTTP Error 429: Too Many Requests",
+  "7/119/73: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=119&y=73.mvt: HTTP Error 429: Too Many Requests",
+  "7/119/75: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=119&y=75.mvt: HTTP Error 429: Too Many Requests",
+  "7/122/75: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=122&y=75.mvt: HTTP Error 429: Too Many Requests",
+  "7/122/77: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=122&y=77.mvt: HTTP Error 429: Too Many Requests",
+  "7/123/72: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=123&y=72.mvt: HTTP Error 429: Too Many Requests",
+  "7/123/73: https://uni-ooi-giga-backend-hjekcuagasashucv.a03.azurefd.net/api/locations/schools/tiles/?z=7&x=123&y=73.mvt: HTTP Error 429: Too Many Requests"
+ ],
+ "squares_failed_count": 73,
  "parts": [
   {
    "file": "giga_points.pmtiles",
    "from": 0,
    "to": 1,
-   "bytes": 81050
+   "bytes": 80708
   },
   {
    "file": "giga_points_z2.pmtiles",
    "from": 2,
    "to": 3,
-   "bytes": 507882
+   "bytes": 504828
   },
   {
    "file": "giga_points_z4.pmtiles",
    "from": 4,
    "to": 5,
-   "bytes": 3244326
+   "bytes": 3214141
   },
   {
    "file": "giga_points_z6.pmtiles",
    "from": 6,
    "to": 7,
-   "bytes": 10722169
+   "bytes": 10549911
   },
   {
    "file": "giga_points_z8.pmtiles",
    "from": 8,
    "to": 8,
-   "bytes": 24861824
+   "bytes": 24177628
   }
  ],
- "date": "2026-11-30",
- "seconds": 413
+ "date": "2026-12-07",
+ "seconds": 1083
 }
