@@ -2479,39 +2479,6 @@
    }
   },
   {
-   "lei": "213800S315WMUDQIMN35",
-   "legal_name": "CHINAAMC RMB MONEY MARKET ETF",
-   "status": "ACTIVE",
-   "legal_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
-     "37/F, BANK OF CHINA, TOWER 1 GARDEN ROAD"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "CENTRAL",
-    "region": null,
-    "country": "HK",
-    "postalCode": null
-   },
-   "headquarters_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
-     "37/F, BANK OF CHINA, TOWER 1 GARDEN ROAD"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "CENTRAL",
-    "region": null,
-    "country": "HK",
-    "postalCode": null
-   }
-  },
-  {
    "lei": "213800VJPVJB728QT718",
    "legal_name": "CHINAAMC GLOBAL INVESTMENT GRADE BOND FUND",
    "status": "ACTIVE",
@@ -2547,6 +2514,39 @@
   {
    "lei": "549300N3UPYGPSMPU669",
    "legal_name": "CHINAAMC HONG KONG BANKS ETF",
+   "status": "INACTIVE",
+   "legal_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
+     "37/F, BANK OF CHINA TOWER 1 GARDEN ROAD"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "CENTRAL",
+    "region": null,
+    "country": "HK",
+    "postalCode": null
+   },
+   "headquarters_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
+     "37/F, BANK OF CHINA TOWER 1 GARDEN ROAD"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "CENTRAL",
+    "region": null,
+    "country": "HK",
+    "postalCode": null
+   }
+  },
+  {
+   "lei": "549300MK81N4HRTEHO84",
+   "legal_name": "CHINAAMC MSCI ASIA PACIFIC REAL ESTATE ETF",
    "status": "INACTIVE",
    "legal_address": {
     "language": "en",
@@ -4229,8 +4229,8 @@
    }
   },
   {
-   "lei": "6367007ISLF5V6ZEJP88",
-   "legal_name": "Bourso Europe",
+   "lei": "636700P3Y9I9KCGUWH64",
+   "legal_name": "Bourso France",
    "status": "ACTIVE",
    "legal_address": {
     "language": "fr",
@@ -4262,8 +4262,8 @@
    }
   },
   {
-   "lei": "636700P3Y9I9KCGUWH64",
-   "legal_name": "Bourso France",
+   "lei": "6367007ISLF5V6ZEJP88",
+   "legal_name": "Bourso Europe",
    "status": "ACTIVE",
    "legal_address": {
     "language": "fr",
@@ -6021,6 +6021,39 @@
  ],
  "Intesa Sanpaolo": [
   {
+   "lei": "213800ALUI5LNBGGXM45",
+   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA ACCUMULO",
+   "status": "INACTIVE",
+   "legal_address": {
+    "language": null,
+    "addressLines": [
+     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
+     "VIALE STELVIO 55/57"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "MILANO",
+    "region": null,
+    "country": "IT",
+    "postalCode": "20159"
+   },
+   "headquarters_address": {
+    "language": null,
+    "addressLines": [
+     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
+     "VIALE STELVIO 55/57"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "MILANO",
+    "region": null,
+    "country": "IT",
+    "postalCode": "20159"
+   }
+  },
+  {
    "lei": "213800HVQMZIPOGSN251",
    "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA CRESCITA",
    "status": "INACTIVE",
@@ -6056,39 +6089,6 @@
   {
    "lei": "2138007AN6K7FAAWVY22",
    "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA CAPITALE",
-   "status": "INACTIVE",
-   "legal_address": {
-    "language": null,
-    "addressLines": [
-     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
-     "VIALE STELVIO 55/57"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "MILANO",
-    "region": null,
-    "country": "IT",
-    "postalCode": "20159"
-   },
-   "headquarters_address": {
-    "language": null,
-    "addressLines": [
-     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
-     "VIALE STELVIO 55/57"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "MILANO",
-    "region": null,
-    "country": "IT",
-    "postalCode": "20159"
-   }
-  },
-  {
-   "lei": "213800ALUI5LNBGGXM45",
-   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA ACCUMULO",
    "status": "INACTIVE",
    "legal_address": {
     "language": null,
@@ -6675,6 +6675,37 @@
  ],
  "UBS Group AG": [
   {
+   "lei": "391200OIBC3HX7Z32U69",
+   "legal_name": "HSIF Group Life High Yield",
+   "status": "ACTIVE",
+   "legal_address": {
+    "language": "de",
+    "addressLines": [
+     "Aeschenvorstadt 1"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "Basel",
+    "region": null,
+    "country": "CH",
+    "postalCode": "4051"
+   },
+   "headquarters_address": {
+    "language": "de",
+    "addressLines": [
+     "Aeschenvorstadt 1"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": "c/o UBS Fund Management (Switzerland) AG",
+    "city": "Basel",
+    "region": null,
+    "country": "CH",
+    "postalCode": "4051"
+   }
+  },
+  {
    "lei": "506700Q800G1L95S7805",
    "legal_name": "UBS Group Funding (Switzerland) AG",
    "status": "INACTIVE",
@@ -7024,41 +7055,8 @@
    }
   },
   {
-   "lei": "213800PHORTTEXG59989",
-   "legal_name": "RBS HOLDINGS USA INC.",
-   "status": "ACTIVE",
-   "legal_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O CORPORATION SERVICE COMPANY",
-     "251 LITTLE FALLS DRIVE"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "WILMINGTON",
-    "region": "US-DE",
-    "country": "US",
-    "postalCode": "19808"
-   },
-   "headquarters_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O NATWEST GROUP PLC",
-     "600 WASHINGTON BOULEVARD"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "STAMFORD",
-    "region": "US-CT",
-    "country": "US",
-    "postalCode": "06901"
-   }
-  },
-  {
-   "lei": "213800LFIK7QRGP8UY79",
-   "legal_name": "RBS COMMERCIAL FUNDING INC.",
+   "lei": "213800GPB7NYZQPOAT64",
+   "legal_name": "RBS FINANCIAL PRODUCTS INC.",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
@@ -7123,8 +7121,41 @@
    }
   },
   {
-   "lei": "213800GPB7NYZQPOAT64",
-   "legal_name": "RBS FINANCIAL PRODUCTS INC.",
+   "lei": "213800LFIK7QRGP8UY79",
+   "legal_name": "RBS COMMERCIAL FUNDING INC.",
+   "status": "ACTIVE",
+   "legal_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O CORPORATION SERVICE COMPANY",
+     "251 LITTLE FALLS DRIVE"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "WILMINGTON",
+    "region": "US-DE",
+    "country": "US",
+    "postalCode": "19808"
+   },
+   "headquarters_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O NATWEST GROUP PLC",
+     "600 WASHINGTON BOULEVARD"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "STAMFORD",
+    "region": "US-CT",
+    "country": "US",
+    "postalCode": "06901"
+   }
+  },
+  {
+   "lei": "213800PHORTTEXG59989",
+   "legal_name": "RBS HOLDINGS USA INC.",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
