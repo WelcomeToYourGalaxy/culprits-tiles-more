@@ -1,11 +1,11 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "87d2685e9196eb334ab66597a8d33248e98f8592",
+ "from": "6ab02c1685e3815670a5f687f0a4e66565bef9ae",
  "row": "skytruth_pa_permits",
  "feed": "feed_4",
  "alerts_with_position": 32994,
  "no_position": 0,
- "bytes": 14353732,
+ "bytes": 14358672,
  "boxes": "skytruth/feed_4"
 }
