@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T19:15:37Z",
+ "built": "2026-12-09T21:45:44Z",
  "failed": {},
  "moon_objects": {
   "rows": 71,
@@ -160,10 +160,10 @@
   "not found in the names": []
  },
  "rovers": {
-  "M20/Layers/json/M20_waypoints.json": 709,
-  "M20/Layers/json/M20_traverse.json": 560,
-  "MSL/Layers/json/MSL_waypoints.json": 1394,
-  "MSL/Layers/json/MSL_traverse.json": 1321
+  "M20/Layers/json/M20_waypoints.json": 711,
+  "M20/Layers/json/M20_traverse.json": 561,
+  "MSL/Layers/json/MSL_waypoints.json": 1395,
+  "MSL/Layers/json/MSL_traverse.json": 1322
  },
  "globe_pictures": {
   "moon": "128 of 128 squares",
