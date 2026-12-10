@@ -9,7 +9,7 @@
  "eu_prtr": {
   "ok": false,
   "error": "HTTP Error 503: Service Temporarily Unavailable",
-  "tried": "2026-12-08"
+  "tried": "2026-12-10"
  },
  "ct_crack": {
   "ok": true,
@@ -25,7 +25,7 @@
   "plants": 811,
   "vinyl_chloride": 12,
   "error": "Expecting value: line 1 column 1 (char 0)",
-  "tried": "2026-12-08"
+  "tried": "2026-12-10"
  },
  "wikidata": {
   "ok": true,
