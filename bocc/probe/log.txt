@@ -1,7 +1,7 @@
 report: 72 pages, 100 tables
 site data: https://www.bankingonclimatechaos.org/#data-panel -> 00__ (97,415 bytes)
 site data: https://www.bankingonclimatechaos.org/#fulldata-panel -> 01__ (97,415 bytes)
-site data: https://api.w.org/ -> 02__ (191,738 bytes)
+site data: https://api.w.org/ -> 02__ (181,404 bytes)
 site data: https://cdn.jsdelivr.net/npm/leaflet-label@0.2.1-0/dist/leaflet.label.min.js -> 03__npm_leaflet-label_0.2.1-0_dist_leaflet.label.min.js (8,628 bytes)
 site data: https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js -> 04__ajax_libs_ScrollMagic_2.0.8_ScrollMagic.min.js (17,388 bytes)
 site data: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css -> 05__ajax_libs_animate.css_4.1.1_animate.min.css (71,750 bytes)
@@ -38,7 +38,7 @@ site data: https://www.bankingonclimatechaos.org/wp-includes/js/jquery/jquery-mi
 site data: https://www.bankingonclimatechaos.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1 -> 36__wp-includes_js_jquery_jquery.min.js (87,553 bytes)
 site data: https://www.bankingonclimatechaos.org/wp-includes/js/wp-emoji-loader.min.js -> 37__wp-includes_js_wp-emoji-loader.min.js (2,977 bytes)
 site data: https://www.bankingonclimatechaos.org/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5 -> 38__wp-includes_js_wp-emoji-release.min.js (22,752 bytes)
-site data: https://www.bankingonclimatechaos.org/wp-json/ -> 39__wp-json_ (313,726 bytes)
+site data: https://www.bankingonclimatechaos.org/wp-json/ -> 39__wp-json_ (328,524 bytes)
 site data: https://www.bankingonclimatechaos.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.bankingonclimatechaos.org%2F -> 40__wp-json_oembed_1.0_embed (2,311 bytes)
 site data: https://www.bankingonclimatechaos.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.bankingonclimatechaos.org%2F&#038;format=xml -> 41__wp-json_oembed_1.0_embed (2,311 bytes)
 site data: https://www.bankingonclimatechaos.org/wp-json/wp/v2/pages/381 -> 42__wp-json_wp_v2_pages_381 (5,763 bytes)
