@@ -1,11 +1,11 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "155c24dbec088f2dd1f7abc2ff81b1eee21633c0",
+ "from": "14587f92e1fa4056c353b9b05d359f6542c2bf95",
  "row": "skytruth_marine_incidents",
  "feed": "feed_3",
  "alerts_with_position": 156,
  "no_position": 0,
- "bytes": 178472,
+ "bytes": 178473,
  "boxes": "skytruth/feed_3"
 }
