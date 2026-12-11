@@ -1,11 +1,11 @@
 {
- "run": "2026-12-09 23:47 UTC",
+ "run": "2026-12-11 01:32 UTC",
  "parts": {
   "news": true,
   "alliances": true,
   "test_sites": true,
   "attacks": true,
-  "sites": true,
+  "sites": false,
   "units": true,
   "minefields": false,
   "osm_military": false,
