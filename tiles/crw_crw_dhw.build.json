@@ -1,0 +1,8 @@
+{
+ "from": "https://www.star.nesdis.noaa.gov/pub/sod/mecb/crw/data/5km/v3.1_op/nc/v1.0/daily/dhw/2026/ct5km_dhw_v3.1_20261211.nc",
+ "day": "2026-12-11",
+ "to_zoom": 6,
+ "squares": 1874,
+ "bytes": 2965026,
+ "how": "max"
+}

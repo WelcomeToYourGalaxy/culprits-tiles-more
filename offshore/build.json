@@ -1,0 +1,45 @@
+{
+ "read": "2026-12-13",
+ "platforms": 5519,
+ "kinds": {
+  "gas": 129,
+  "oil": 1134,
+  "not stated": 3208,
+  "oil and gas": 1014,
+  "wind": 34
+ },
+ "slices_not_answered": [
+  {
+   "slice": "-90,-60,-60,-30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-90,150,-60,180",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,-60,0,-30",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "-30,90,0,120",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "0,-90,30,-60",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "30,-30,60,0",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "30,150,60,180",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "slice": "60,-30,90,0",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  }
+ ]
+}
