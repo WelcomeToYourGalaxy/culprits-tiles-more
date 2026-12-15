@@ -1,0 +1,141 @@
+{
+ "type": "FeatureCollection",
+ "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+ "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+ "week": "2026-11-23",
+ "total": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 23, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+ "unplaced": [
+  "In Mayport, Fla.",
+  "Carrier Strike Group 10",
+  "Carrier Strike Group 9",
+  "Carrier Strike Group 5"
+ ],
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138,
+     36
+    ]
+   },
+   "properties": {
+    "name": "In Japan",
+    "said": "USS Tripoli (LHA-7) is in port in Sasebo, Japan.\n\nUSS Anchorage (LPD-23), assigned to the Makin Island Amphibious Ready Group, is in Naval Support Activity Yokosuka, Japan.",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8,
+     1.3
+    ]
+   },
+   "properties": {
+    "name": "In Singapore",
+    "said": "Amphibious assault ship USS Makin Island (LHD-8) and USS John Murtha (LPD-26) were spotted Friday transiting the Strait of Johor, according to ship spotters . The two ships are now in port in Singapore.\n\nThe Makin Island Amphibious Ready Group includes Makin Island, USS Anchorage (LPD-23), USS John P. Murtha (LPD-26) and the embarked 13th Marine Expeditionary Unit.",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18,
+     35
+    ]
+   },
+   "properties": {
+    "name": "In the Mediterranean Sea",
+    "said": "The independently deployed guided-missile destroyers operating in the Mediterranean Sea include:",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.5,
+     20
+    ]
+   },
+   "properties": {
+    "name": "In the Red Sea",
+    "said": "There are two guided-missile destroyers operating in the Red Sea:",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     63,
+     15
+    ]
+   },
+   "properties": {
+    "name": "In the Arabian Sea",
+    "said": "The George H.W. Bush Carrier Strike Group is operating in the Arabian Sea in support of U.S. operations in the Middle East.",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75,
+     -10
+    ]
+   },
+   "properties": {
+    "name": "In the Indian Ocean",
+    "said": "Aircraft carrier USS George Washington (CVN-73), along with embarked Carrier Air Wing (CVW) 5 has departed the U.S. 5th Fleet area of responsibility and is now operating in U.S. 7th Fleet. The carrier hosted the U.S. ambassador to India on Friday.",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70,
+     32
+    ]
+   },
+   "properties": {
+    "name": "In the Western Atlantic",
+    "said": "Amphibious assault ship USS Kearsarge (LHD-3) departed last Monday and returned Saturday to Norfolk, Va., according to ship spotters.\n\nIn addition to these major formations, not shown are others serving in submarines, individual surface ships, aircraft squadrons, SEALs, Special Purpose Marine Air-Ground Task Forces, Seabees, EOD Mobile Units and more throughout the globe.",
+    "week": "2026-11-23",
+    "article": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  }
+ ]
+}
