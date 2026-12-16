@@ -879,8 +879,8 @@
    }
   },
   {
-   "lei": "549300LPCSNGNB6ZNN91",
-   "legal_name": "Allspring Money Market Fund",
+   "lei": "549300QW98O00HJ00K93",
+   "legal_name": "Allspring Pennsylvania Tax-Free Fund",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
@@ -1179,8 +1179,8 @@
    }
   },
   {
-   "lei": "213800Y9PAZTWQCYVS21",
-   "legal_name": "BARCLAYS FUNDS - BARCLAYS EQUITY ASIA",
+   "lei": "213800LNBAJFZBEP1196",
+   "legal_name": "BARCLAYS FUNDS - BARCLAYS TARGET RETURN 2014",
    "status": "INACTIVE",
    "legal_address": {
     "language": null,
@@ -1211,8 +1211,8 @@
    }
   },
   {
-   "lei": "213800LNBAJFZBEP1196",
-   "legal_name": "BARCLAYS FUNDS - BARCLAYS TARGET RETURN 2014",
+   "lei": "213800Y9PAZTWQCYVS21",
+   "legal_name": "BARCLAYS FUNDS - BARCLAYS EQUITY ASIA",
    "status": "INACTIVE",
    "legal_address": {
     "language": null,
@@ -3208,6 +3208,39 @@
    }
   },
   {
+   "lei": "213800UVQRQC2HOEPK06",
+   "legal_name": "HSBC PI HOLDINGS (MAURITIUS) LIMITED",
+   "status": "ACTIVE",
+   "legal_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O HSBC BANK (MAURITIUS) LIMITED",
+     "6TH FLOOR, HSBC CENTRE"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "EBENE",
+    "region": "MU-PW",
+    "country": "MU",
+    "postalCode": "72201"
+   },
+   "headquarters_address": {
+    "language": "en",
+    "addressLines": [
+     "C/O HSBC HOLDINGS PLC",
+     "8 CANADA SQUARE"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "LONDON",
+    "region": "GB-LND",
+    "country": "GB",
+    "postalCode": "E14 5HQ"
+   }
+  },
+  {
    "lei": "213800R9W4BDUVGI6O12",
    "legal_name": "HSBC INVESTMENT FUNDS (HONG KONG) LIMITED",
    "status": "ACTIVE",
@@ -3257,39 +3290,6 @@
     "region": null,
     "country": "JE",
     "postalCode": "JE1 1GT"
-   },
-   "headquarters_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O HSBC HOLDINGS PLC",
-     "8 CANADA SQUARE"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "LONDON",
-    "region": "GB-LND",
-    "country": "GB",
-    "postalCode": "E14 5HQ"
-   }
-  },
-  {
-   "lei": "213800UVQRQC2HOEPK06",
-   "legal_name": "HSBC PI HOLDINGS (MAURITIUS) LIMITED",
-   "status": "ACTIVE",
-   "legal_address": {
-    "language": "en",
-    "addressLines": [
-     "C/O HSBC BANK (MAURITIUS) LIMITED",
-     "6TH FLOOR, HSBC CENTRE"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "EBENE",
-    "region": "MU-PW",
-    "country": "MU",
-    "postalCode": "72201"
    },
    "headquarters_address": {
     "language": "en",
@@ -4229,8 +4229,8 @@
    }
   },
   {
-   "lei": "6367007ISLF5V6ZEJP88",
-   "legal_name": "Bourso Europe",
+   "lei": "636700P3Y9I9KCGUWH64",
+   "legal_name": "Bourso France",
    "status": "ACTIVE",
    "legal_address": {
     "language": "fr",
@@ -4262,8 +4262,8 @@
    }
   },
   {
-   "lei": "636700P3Y9I9KCGUWH64",
-   "legal_name": "Bourso France",
+   "lei": "6367007ISLF5V6ZEJP88",
+   "legal_name": "Bourso Europe",
    "status": "ACTIVE",
    "legal_address": {
     "language": "fr",
@@ -5270,37 +5270,6 @@
    }
   },
   {
-   "lei": "894500MD4AQ96RDND980",
-   "legal_name": "Shanghai Pudong Development Bank Co. Ltd., London Branch",
-   "status": "ACTIVE",
-   "legal_address": {
-    "language": "en",
-    "addressLines": [
-     "19th Floor, 1 Angel Court"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "London",
-    "region": null,
-    "country": "GB",
-    "postalCode": "EC2R 7HJ"
-   },
-   "headquarters_address": {
-    "language": "en",
-    "addressLines": [
-     "12 Zhongshan Dong Yi Road"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "Shanghai",
-    "region": null,
-    "country": "CN",
-    "postalCode": "200002"
-   }
-  },
-  {
    "lei": "655600C1031051000024",
    "legal_name": "上海浦东发展银行股份有限公司成都分行",
    "status": "ACTIVE",
@@ -5329,6 +5298,37 @@
     "region": "CN-SC",
     "country": "CN",
     "postalCode": "610051"
+   }
+  },
+  {
+   "lei": "894500MD4AQ96RDND980",
+   "legal_name": "Shanghai Pudong Development Bank Co. Ltd., London Branch",
+   "status": "ACTIVE",
+   "legal_address": {
+    "language": "en",
+    "addressLines": [
+     "19th Floor, 1 Angel Court"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "London",
+    "region": "GB-LND",
+    "country": "GB",
+    "postalCode": "EC2R 7HJ"
+   },
+   "headquarters_address": {
+    "language": "en",
+    "addressLines": [
+     "12 Zhongshan Dong Yi Road"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "Shanghai",
+    "region": "CN-SH",
+    "country": "CN",
+    "postalCode": "200002"
    }
   },
   {
@@ -6021,8 +6021,8 @@
  ],
  "Intesa Sanpaolo": [
   {
-   "lei": "213800Z8RDOERZACSL18",
-   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA REDDITO",
+   "lei": "213800SUKVY8V67W2Y36",
+   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA DINAMICO",
    "status": "INACTIVE",
    "legal_address": {
     "language": null,
@@ -6087,6 +6087,39 @@
    }
   },
   {
+   "lei": "213800ALUI5LNBGGXM45",
+   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA ACCUMULO",
+   "status": "INACTIVE",
+   "legal_address": {
+    "language": null,
+    "addressLines": [
+     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
+     "VIALE STELVIO 55/57"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "MILANO",
+    "region": null,
+    "country": "IT",
+    "postalCode": "20159"
+   },
+   "headquarters_address": {
+    "language": null,
+    "addressLines": [
+     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
+     "VIALE STELVIO 55/57"
+    ],
+    "addressNumber": null,
+    "addressNumberWithinBuilding": null,
+    "mailRouting": null,
+    "city": "MILANO",
+    "region": null,
+    "country": "IT",
+    "postalCode": "20159"
+   }
+  },
+  {
    "lei": "213800HVQMZIPOGSN251",
    "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA CRESCITA",
    "status": "INACTIVE",
@@ -6120,41 +6153,8 @@
    }
   },
   {
-   "lei": "213800SUKVY8V67W2Y36",
-   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA DINAMICO",
-   "status": "INACTIVE",
-   "legal_address": {
-    "language": null,
-    "addressLines": [
-     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
-     "VIALE STELVIO 55/57"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "MILANO",
-    "region": null,
-    "country": "IT",
-    "postalCode": "20159"
-   },
-   "headquarters_address": {
-    "language": null,
-    "addressLines": [
-     "C/O INTESA SANPAOLO PREVIDENZA SIM S.P.A",
-     "VIALE STELVIO 55/57"
-    ],
-    "addressNumber": null,
-    "addressNumberWithinBuilding": null,
-    "mailRouting": null,
-    "city": "MILANO",
-    "region": null,
-    "country": "IT",
-    "postalCode": "20159"
-   }
-  },
-  {
-   "lei": "213800ALUI5LNBGGXM45",
-   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA ACCUMULO",
+   "lei": "213800Z8RDOERZACSL18",
+   "legal_name": "INTESA MIAPREVIDENZA - FONDO PENSIONE APERTO - PIANO PREVIDENZA REDDITO",
    "status": "INACTIVE",
    "legal_address": {
     "language": null,
@@ -7088,8 +7088,8 @@
    }
   },
   {
-   "lei": "213800GPB7NYZQPOAT64",
-   "legal_name": "RBS FINANCIAL PRODUCTS INC.",
+   "lei": "213800PHORTTEXG59989",
+   "legal_name": "RBS HOLDINGS USA INC.",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
@@ -7154,8 +7154,8 @@
    }
   },
   {
-   "lei": "213800PHORTTEXG59989",
-   "legal_name": "RBS HOLDINGS USA INC.",
+   "lei": "213800GPB7NYZQPOAT64",
+   "legal_name": "RBS FINANCIAL PRODUCTS INC.",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
@@ -7756,8 +7756,8 @@
    }
   },
   {
-   "lei": "213800L6AFRWDKEU5W12",
-   "legal_name": "HOUSING GROWTH PARTNERSHIP MANAGER LIMITED",
+   "lei": "213800RN8G8WGY7GS835",
+   "legal_name": "HOUSING GROWTH PARTNERSHIP LIMITED",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
@@ -7789,8 +7789,8 @@
    }
   },
   {
-   "lei": "213800RN8G8WGY7GS835",
-   "legal_name": "HOUSING GROWTH PARTNERSHIP LIMITED",
+   "lei": "213800L6AFRWDKEU5W12",
+   "legal_name": "HOUSING GROWTH PARTNERSHIP MANAGER LIMITED",
    "status": "ACTIVE",
    "legal_address": {
     "language": "en",
