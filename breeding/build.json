@@ -1,11 +1,11 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "zoos": {
   "places": 11094,
   "kinds": {
-   "zoo": 5272,
+   "zoo": 5271,
    "petting zoo": 2136,
-   "aquarium": 1767,
+   "aquarium": 1768,
    "wildlife park": 644,
    "enclosure": 531,
    "aviary": 282,
@@ -391,6 +391,6 @@
    "breeding turtle;dove": 1,
    "breeding koala": 1
   },
-  "kept_from": "2026-12-13"
+  "kept_from": "2026-12-15"
  }
 }
