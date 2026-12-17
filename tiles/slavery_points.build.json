@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16 21:11 UTC",
+ "built": "2026-12-17 17:04 UTC",
  "rows": {
   "slavery_ports": {
    "file": "slavery_points_ports.pmtiles",
@@ -41,7 +41,7 @@
   },
   "slavery_determinations": {
    "file": "slavery_points_determinations.pmtiles",
-   "records": 296,
+   "records": 295,
    "placed": 18,
    "figures_read": {}
   }
