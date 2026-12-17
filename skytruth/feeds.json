@@ -114,8 +114,8 @@
  "9": {
   "what": "Pennsylvania permit violations",
   "file": "feed_9",
-  "alerts": 17258,
-  "new_today": 0,
+  "alerts": 17259,
+  "new_today": 1,
   "no_position": 0,
   "requests": 1,
   "oldest": "2012-05-02",
