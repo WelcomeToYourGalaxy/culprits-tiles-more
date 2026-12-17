@@ -1,6 +1,6 @@
 {
- "source": "Mines: Maus et al. 2022 and OpenStreetMap (Zenodo 7307210, ODbL); protected areas: WDPA_WDOECM_Nov2026_Public_all_shp.zip",
- "wdpa": "WDPA_WDOECM_Nov2026_Public_all_shp.zip",
+ "source": "Mines: Maus et al. 2022 and OpenStreetMap (Zenodo 7307210, ODbL); protected areas: WDPA_WDOECM_Dec2026_Public_all_shp.zip",
+ "wdpa": "WDPA_WDOECM_Dec2026_Public_all_shp.zip",
  "layer": "mines",
  "detail": 8,
  "bands": [
@@ -11,11 +11,11 @@
   "further than 20 km"
  ],
  "counts": {
-  "inside a protected area": 30531,
-  "within 1 km": 25253,
-  "within 10 km": 63626,
-  "within 20 km": 19758,
-  "further than 20 km": 53416
+  "inside a protected area": 28154,
+  "within 1 km": 25507,
+  "within 10 km": 65780,
+  "within 20 km": 19715,
+  "further than 20 km": 53428
  },
  "total": 192584,
  "sets": {
@@ -24,31 +24,31 @@
     "file": "extraction/mines_inside_a_protected_area.pmtiles",
     "from": 0,
     "to": 1,
-    "bytes": 20195
+    "bytes": 20230
    },
    {
     "file": "extraction/mines_inside_a_protected_area_z2.pmtiles",
     "from": 2,
     "to": 3,
-    "bytes": 62452
+    "bytes": 61764
    },
    {
     "file": "extraction/mines_inside_a_protected_area_z4.pmtiles",
     "from": 4,
     "to": 5,
-    "bytes": 179119
+    "bytes": 169601
    },
    {
     "file": "extraction/mines_inside_a_protected_area_z6.pmtiles",
     "from": 6,
     "to": 7,
-    "bytes": 433282
+    "bytes": 413943
    },
    {
     "file": "extraction/mines_inside_a_protected_area_z8.pmtiles",
     "from": 8,
     "to": 8,
-    "bytes": 1545232
+    "bytes": 1468760
    }
   ],
   "within 1 km": [
@@ -56,31 +56,31 @@
     "file": "extraction/mines_within_1_km.pmtiles",
     "from": 0,
     "to": 1,
-    "bytes": 19608
+    "bytes": 19622
    },
    {
     "file": "extraction/mines_within_1_km_z2.pmtiles",
     "from": 2,
     "to": 3,
-    "bytes": 70195
+    "bytes": 70323
    },
    {
     "file": "extraction/mines_within_1_km_z4.pmtiles",
     "from": 4,
     "to": 5,
-    "bytes": 196071
+    "bytes": 197578
    },
    {
     "file": "extraction/mines_within_1_km_z6.pmtiles",
     "from": 6,
     "to": 7,
-    "bytes": 422625
+    "bytes": 425573
    },
    {
     "file": "extraction/mines_within_1_km_z8.pmtiles",
     "from": 8,
     "to": 8,
-    "bytes": 1959014
+    "bytes": 1967321
    }
   ],
   "within 10 km": [
@@ -88,31 +88,31 @@
     "file": "extraction/mines_within_10_km.pmtiles",
     "from": 0,
     "to": 1,
-    "bytes": 31028
+    "bytes": 31192
    },
    {
     "file": "extraction/mines_within_10_km_z2.pmtiles",
     "from": 2,
     "to": 3,
-    "bytes": 124877
+    "bytes": 125796
    },
    {
     "file": "extraction/mines_within_10_km_z4.pmtiles",
     "from": 4,
     "to": 5,
-    "bytes": 389599
+    "bytes": 399578
    },
    {
     "file": "extraction/mines_within_10_km_z6.pmtiles",
     "from": 6,
     "to": 7,
-    "bytes": 835788
+    "bytes": 855147
    },
    {
     "file": "extraction/mines_within_10_km_z8.pmtiles",
     "from": 8,
     "to": 8,
-    "bytes": 3993111
+    "bytes": 4091261
    }
   ],
   "within 20 km": [
@@ -120,31 +120,31 @@
     "file": "extraction/mines_within_20_km.pmtiles",
     "from": 0,
     "to": 1,
-    "bytes": 23020
+    "bytes": 22943
    },
    {
     "file": "extraction/mines_within_20_km_z2.pmtiles",
     "from": 2,
     "to": 3,
-    "bytes": 65299
+    "bytes": 65305
    },
    {
     "file": "extraction/mines_within_20_km_z4.pmtiles",
     "from": 4,
     "to": 5,
-    "bytes": 154370
+    "bytes": 154428
    },
    {
     "file": "extraction/mines_within_20_km_z6.pmtiles",
     "from": 6,
     "to": 7,
-    "bytes": 404611
+    "bytes": 403161
    },
    {
     "file": "extraction/mines_within_20_km_z8.pmtiles",
     "from": 8,
     "to": 8,
-    "bytes": 1610374
+    "bytes": 1603550
    }
   ],
   "further than 20 km": [
@@ -152,33 +152,33 @@
     "file": "extraction/mines_further_than_20_km.pmtiles",
     "from": 0,
     "to": 1,
-    "bytes": 30903
+    "bytes": 30929
    },
    {
     "file": "extraction/mines_further_than_20_km_z2.pmtiles",
     "from": 2,
     "to": 3,
-    "bytes": 100253
+    "bytes": 100265
    },
    {
     "file": "extraction/mines_further_than_20_km_z4.pmtiles",
     "from": 4,
     "to": 5,
-    "bytes": 276534
+    "bytes": 276551
    },
    {
     "file": "extraction/mines_further_than_20_km_z6.pmtiles",
     "from": 6,
     "to": 7,
-    "bytes": 702182
+    "bytes": 702025
    },
    {
     "file": "extraction/mines_further_than_20_km_z8.pmtiles",
     "from": 8,
     "to": 8,
-    "bytes": 1620586
+    "bytes": 1618755
    }
   ]
  },
- "made": "2026-11-16"
+ "made": "2026-12-17"
 }

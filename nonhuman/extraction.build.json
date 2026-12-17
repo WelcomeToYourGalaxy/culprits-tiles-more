@@ -1,20 +1,20 @@
 {
  "mines": 192584,
  "counts": {
-  "inside a protected area": 30531,
-  "within 1 km": 25253,
-  "within 10 km": 63626,
-  "within 20 km": 19758,
-  "further than 20 km": 53416
+  "inside a protected area": 28154,
+  "within 1 km": 25507,
+  "within 10 km": 65780,
+  "within 20 km": 19715,
+  "further than 20 km": 53428
  },
- "wdpa": "WDPA_WDOECM_Nov2026_Public_all_shp.zip",
+ "wdpa": "WDPA_WDOECM_Dec2026_Public_all_shp.zip",
  "wdpa layers read": [
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-polygons.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
    "layer": null,
    "geometry": "Polygon",
-   "rows": 169322,
-   "kept": 164238,
+   "rows": 163997,
+   "kept": 158661,
    "as": "poly",
    "columns": {
     "pa_id": "SITE_ID",
@@ -24,11 +24,11 @@
    }
   },
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-points.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
    "layer": null,
    "geometry": "MultiPoint",
-   "rows": 2629,
-   "kept": 2430,
+   "rows": 2378,
+   "kept": 2179,
    "as": "point",
    "columns": {
     "pa_id": "SITE_ID",
@@ -38,11 +38,11 @@
    }
   },
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-polygons.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
    "layer": null,
    "geometry": "Polygon",
-   "rows": 169322,
-   "kept": 164515,
+   "rows": 163997,
+   "kept": 159277,
    "as": "poly",
    "columns": {
     "pa_id": "SITE_ID",
@@ -52,11 +52,11 @@
    }
   },
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-points.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
    "layer": null,
    "geometry": "MultiPoint",
-   "rows": 2629,
-   "kept": 2514,
+   "rows": 2378,
+   "kept": 2204,
    "as": "point",
    "columns": {
     "pa_id": "SITE_ID",
@@ -66,11 +66,11 @@
    }
   },
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-polygons.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
    "layer": null,
    "geometry": "Polygon",
-   "rows": 169322,
-   "kept": 154839,
+   "rows": 163995,
+   "kept": 149679,
    "as": "poly",
    "columns": {
     "pa_id": "SITE_ID",
@@ -80,11 +80,11 @@
    }
   },
   {
-   "file": "WDPA_WDOECM_Nov2026_Public_all_shp-points.shp",
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
    "layer": null,
    "geometry": "MultiPoint",
-   "rows": 2628,
-   "kept": 2196,
+   "rows": 2377,
+   "kept": 2003,
    "as": "point",
    "columns": {
     "pa_id": "SITE_ID",
@@ -101,5 +101,5 @@
   "area",
   "geometry"
  ],
- "made": "2026-11-16T19:57:55Z"
+ "made": "2026-12-17T16:01:17Z"
 }
