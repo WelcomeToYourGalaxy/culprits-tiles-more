@@ -1,0 +1,47 @@
+{
+ "read": "2026-12-14",
+ "features": 102,
+ "by_company": {
+  "The Coca-Cola Company": {
+   "Wikidata": 27,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Nestlé": {
+   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Unilever": {
+   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "PepsiCo": {
+   "Wikidata": 20,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Mondelēz International": {
+   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Mars, Inc.": {
+   "Wikidata": 13,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Procter & Gamble": {
+   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Danone": {
+   "Wikidata": 20,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "Altria": {
+   "Wikidata": 3,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  },
+  "British American Tobacco": {
+   "Wikidata": 19,
+   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+  }
+ },
+ "audit": "https://brandaudit.breakfreefromplastic.org/brand-audit-2023/"
+}
