@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 02:14 UTC",
+ "built": "2026-12-21 19:41 UTC",
  "bundles": [
   {
    "file": "tiles/points_bundle_1.pmtiles",
@@ -12,7 +12,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 8,
-   "bytes": 55518450
+   "bytes": 55518451
   },
   {
    "file": "tiles/points_bundle_2.pmtiles",
@@ -29,37 +29,37 @@
    "url": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/tiles/points_bundle_3.pmtiles",
    "rows": [
     "slavery_sites",
-    "epa_tri_sites"
+    "jud_courts",
+    "legal_courthouse"
    ],
    "minzoom": 0,
    "maxzoom": 12,
-   "bytes": 68159977
+   "bytes": 79081896
   },
   {
    "file": "tiles/points_bundle_4.pmtiles",
    "url": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/tiles/points_bundle_4.pmtiles",
    "rows": [
-    "jud_courts",
-    "legal_courthouse",
     "skytruth_pa_permits",
-    "exec_prison"
-   ],
-   "minzoom": 0,
-   "maxzoom": 12,
-   "bytes": 65910520
-  },
-  {
-   "file": "tiles/points_bundle_5.pmtiles",
-   "url": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/tiles/points_bundle_5.pmtiles",
-   "rows": [
+    "exec_prison",
     "jud_prisons",
     "legal_prison",
     "skytruth_pa_spud",
     "skytruth_pa_violations",
     "slavery_ports",
+    "epa_tri_sites",
     "skytruth_fracfocus",
     "skytruth_quakes",
-    "slavery_fishing",
+    "slavery_fishing"
+   ],
+   "minzoom": 0,
+   "maxzoom": 12,
+   "bytes": 74282588
+  },
+  {
+   "file": "tiles/points_bundle_5.pmtiles",
+   "url": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/tiles/points_bundle_5.pmtiles",
+   "rows": [
     "legal_publicdefender",
     "slavery_enforcement",
     "exec_diplomatic",
@@ -87,7 +87,7 @@
    ],
    "minzoom": 0,
    "maxzoom": 12,
-   "bytes": 61645085
+   "bytes": 13362214
   }
  ],
  "left_out": [
@@ -214,17 +214,17 @@
  ],
  "members": {
   "carbon_bombs": "31b964601fa4b726cee3340ca6051c3df861eb8671f7d1813033d7d7f7f9725d",
-  "carbon_majors": "3173a0fc11a8a99a6dbb8ca84ec429dff0c488d972e6aced5998e98d57efdd30",
+  "carbon_majors": "30cba2b61ec4075ab76d0f77aaf274a135632ac2c22f56a7fed65fa22ccc7533",
   "fertilizer_facilities": "e876725a0b1895348ceff0661f898811a902891fb96a1a98b7b0d658ce41fa99",
   "soy_organizations": "5b057c5153ec9fa98a7aa4850994a9698862fd9a4fd9fa4ce10dba410ed6cb8b",
-  "epa_tri_sites": "5c04f7a55345932a5d2dcf4905ac30727a3eebbb97bbc316bf791f23daa3bc71",
+  "epa_tri_sites": "d0b5a114bffec698351c268456365b40d879d9fe6b5db7458ef2b82fe513c90f",
   "wastewater_n_tot": "8830907b86a8f1b28a26db9aa76144ee38ef200e93e803b65999d10419f53fb4",
   "wastewater_n_treated": "09c2e824067179f1cc542f8cfb27001757a876b7017eba5698353a2f7d395a76",
   "wastewater_n_septic": "51e5b0d83b425b7c3958f35b08346d94dd410cf3482977668d85422cbc72035d",
   "wastewater_n_open": "749682f4696b0a20f4d1dd0922595767a3943e0e7793ba5315f4f24ccd92f1a9",
   "hydrowaste": "49e91e490b50243e36819def0dd13faf42387680d50c58d76c264e1f944ba6d0",
   "slavery_sites": "6d6f919123b9ae08c67c2a7bce2ece0cb0e4fb5264bfb731775f1446e3d8950c",
-  "slavery_ports": "366994f70133a50043086edacbd61792663a11e3859e4d6bc7400ff60ce04f7c",
+  "slavery_ports": "c7d317e0f511de57b8672c2c43e29b9713b8c5e8d3ba413327a749c8cbe2314f",
   "slavery_fishing": "dc5df79a01281f3855462df4e943e13a41e71b62f62b8d156153931086f2a80c",
   "exec_ministry": "aca1d0012be96748d1bd0903d4d97c3adf2ad74b0ef50e9129304d56ee906f48",
   "exec_diplomatic": "42c71ebb5f5d9fb983f6d3c05f82692fe70fbb34b2f7127a3c09760fde3d63fd",
