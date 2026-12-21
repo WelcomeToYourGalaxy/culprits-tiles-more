@@ -1,14 +1,14 @@
 {
- "read": "2026-12-07",
- "features": 3760,
- "wikidata": 979,
- "lists": 34515,
+ "read": "2026-12-21",
+ "features": 3777,
+ "wikidata": 982,
+ "lists": 34461,
  "compiled": 61,
  "by_tier_and_branch": {
   "Admitted by the person, or by the side that paid or ran them | company": 13,
   "Admitted by the person, or by the side that paid or ran them | lawmaking": 2,
   "Admitted by the person, or by the side that paid or ran them | ruling and running": 1,
-  "Charged or alleged, not proven | company": 343,
+  "Charged or alleged, not proven | company": 345,
   "Charged or alleged, not proven | courts": 1,
   "Charged or alleged, not proven | lawmaking": 14,
   "Charged or alleged, not proven | no office recorded": 7,
@@ -23,16 +23,16 @@
   "Found by an official inquiry | lawmaking": 2,
   "Held office and worked for a spy service or secret police (Wikidata) | company": 20,
   "Held office and worked for a spy service or secret police (Wikidata) | courts": 27,
-  "Held office and worked for a spy service or secret police (Wikidata) | lawmaking": 221,
-  "Held office and worked for a spy service or secret police (Wikidata) | other office": 175,
-  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 305,
+  "Held office and worked for a spy service or secret police (Wikidata) | lawmaking": 222,
+  "Held office and worked for a spy service or secret police (Wikidata) | other office": 176,
+  "Held office and worked for a spy service or secret police (Wikidata) | ruling and running": 306,
   "Named in opened secret-police or spy-service files | company": 2,
   "Named in opened secret-police or spy-service files | courts": 14,
-  "Named in opened secret-police or spy-service files | lawmaking": 276,
-  "Named in opened secret-police or spy-service files | no office recorded": 1126,
-  "Named in opened secret-police or spy-service files | other office": 173,
+  "Named in opened secret-police or spy-service files | lawmaking": 277,
+  "Named in opened secret-police or spy-service files | no office recorded": 1124,
+  "Named in opened secret-police or spy-service files | other office": 175,
   "Named in opened secret-police or spy-service files | ruling and running": 468,
-  "Settled bribery charges with a regulator (often without admitting or denying) | company": 229
+  "Settled bribery charges with a regulator (often without admitting or denying) | company": 240
  },
  "found": {
   "kinds dropped as not spying": [
@@ -90,6 +90,7 @@
    "Q19001348 cervix blue nevus",
    "Q2006470 blue nevus",
    "Q2006476 nevus cell nevi",
+   "Q2053690 nevus of Ota",
    "Q3707568 Q3707568",
    "Q377568 melanocytic nevus",
    "Q429739 Q429739",
@@ -101,6 +102,7 @@
    "Q5558484 giant pigmented nevus",
    "Q5691863 almocadem",
    "Q63226348 melanoma in congenital melanocytic nevus",
+   "Q7005037 Nevus of Ito",
    "Q7193410 Pigmented hairy epidermal nevus syndrome",
    "Q7193412 pigmented spindle cell nevus",
    "Q7254958 Pseudomelanoma",
@@ -167,7 +169,6 @@
    "Q10554101 Q10554101",
    "Q105631781 Q105631781",
    "Q10566341 Q10566341",
-   "Q105674884 Q105674884",
    "Q10568938 Q10568938",
    "Q10572373 Q10572373",
    "Q105753617 Q105753617",
@@ -473,6 +474,7 @@
    "Q11610624 Q11610624",
    "Q11612668 Q11612668",
    "Q11612855 Q11612855",
+   "Q11613106 Q11613106",
    "Q11613884 Q11613884",
    "Q11615993 Q11615993",
    "Q11630036 Q11630036",
@@ -2692,7 +2694,6 @@
    "Q136117858 Q136117858",
    "Q136148413 Q136148413",
    "Q136238974 Q136238974",
-   "Q136260143 Q136260143",
    "Q136351723 Q136351723",
    "Q13636181 Q13636181",
    "Q136376741 Q136376741",
@@ -2824,13 +2825,20 @@
    "Q142076330 Q142076330",
    "Q142109687 Q142109687",
    "Q142111097 Q142111097",
+   "Q142182531 Q142182531",
    "Q142243518 Q142243518",
    "Q142250667 Q142250667",
+   "Q142354863 Q142354863",
    "Q142366097 Q142366097",
    "Q142381748 Q142381748",
    "Q142383673 Q142383673",
+   "Q142386681 Q142386681",
    "Q142394357 Q142394357",
    "Q142394735 Q142394735",
+   "Q142463662 Q142463662",
+   "Q142574352 Q142574352",
+   "Q142842644 Q142842644",
+   "Q142843619 Q142843619",
    "Q14318888 Q14318888",
    "Q144145 Q144145",
    "Q14435371 Q14435371",
@@ -2881,6 +2889,7 @@
    "Q16039351 Q16039351",
    "Q16072910 Q16072910",
    "Q16130833 Q16130833",
+   "Q16141105 Q16141105",
    "Q1617937 Q1617937",
    "Q16181358 Q16181358",
    "Q16295381 Q16295381",
@@ -3023,6 +3032,7 @@
    "Q21036393 Q21036393",
    "Q21042882 Q21042882",
    "Q2104611 Q2104611",
+   "Q21080882 Q21080882",
    "Q21087519 Q21087519",
    "Q2108913 Q2108913",
    "Q212462 Q212462",
@@ -3083,7 +3093,6 @@
    "Q23925100 Q23925100",
    "Q2396004 Q2396004",
    "Q2397364 Q2397364",
-   "Q2398978 Q2398978",
    "Q24003284 Q24003284",
    "Q2401632 Q2401632",
    "Q2401725 Q2401725",
@@ -3109,6 +3118,7 @@
    "Q25392564 Q25392564",
    "Q25420198 Q25420198",
    "Q25422443 Q25422443",
+   "Q25423777 Q25423777",
    "Q2544904 Q2544904",
    "Q25456942 Q25456942",
    "Q25457527 Q25457527",
@@ -3249,6 +3259,7 @@
    "Q3537883 Q3537883",
    "Q3551372 Q3551372",
    "Q3577647 Q3577647",
+   "Q3579669 Q3579669",
    "Q358546 Q358546",
    "Q3592620 Q3592620",
    "Q3614107 Q3614107",
@@ -3350,6 +3361,7 @@
    "Q58229230 Q58229230",
    "Q5839272 Q5839272",
    "Q5879438 Q5879438",
+   "Q5889503 Homeland Learning Centre",
    "Q59284933 Q59284933",
    "Q59767783 Q59767783",
    "Q59770654 Q59770654",
@@ -3557,6 +3569,7 @@
    "Q105044610 FSB agent",
    "Q105695126 director of intelligence agency",
    "Q1058375 double agent",
+   "Q1072716 Mongolian spot",
    "Q108761356 Q108761356",
    "Q109628468 Director of the National Intelligence Service of South Korea",
    "Q113976295 Auguste Fallet",
@@ -3624,6 +3637,7 @@
    "Q20039629 North Korean agents",
    "Q2006470 blue nevus",
    "Q2006476 nevus cell nevi",
+   "Q2053690 nevus of Ota",
    "Q207968 guacamole",
    "Q2340985 00 Agent",
    "Q23884977 industrial spy",
@@ -3661,6 +3675,7 @@
    "Q5976600 Lin Kuei",
    "Q63226348 melanoma in congenital melanocytic nevus",
    "Q65248378 rappa",
+   "Q7005037 Nevus of Ito",
    "Q7193410 Pigmented hairy epidermal nevus syndrome",
    "Q7193412 pigmented spindle cell nevus",
    "Q7254958 Pseudomelanoma",
@@ -3902,7 +3917,7 @@
    "Q105631781 Q105631781",
    "Q105646117 coal company",
    "Q10566341 Q10566341",
-   "Q105674884 Q105674884",
+   "Q105674884 Technical upper secondary school",
    "Q10568199 Life company",
    "Q105686546 bindery",
    "Q105688853 United Kingdom Societas",
@@ -4079,7 +4094,7 @@
    "Q107212145 Salumeria",
    "Q1072166 tea house"
   ],
-  "a. office holders who served a spy service": 769,
+  "a. office holders who served a spy service": 771,
   "b. office holders convicted": 235,
   "crimes matched": [
    "Espionage Act of 1917",
@@ -4116,10 +4131,10 @@
   ],
   "colombia items": 29,
   "colombia_wiki features": 24,
-  "country names": 1246,
+  "country names": 1247,
   "sec cases": 266,
-  "sec points": 326,
-  "sec_fcpa features": 326,
+  "sec points": 339,
+  "sec_fcpa features": 339,
   "doj index": "HTTPError: HTTP Error 404: Not Found",
   "doj year pages from the index": 0,
   "doj years not read": [
@@ -4155,7 +4170,7 @@
    "Kategorie:Inoffizieller Mitarbeiter des Ministeriums für Staatssicherheit": 455
   },
   "ro categories": {
-   "Categorie:Colaboratori ai Securității": 77,
+   "Categorie:Colaboratori ai Securității": 78,
    "Categorie:Parlamentari colaboratori ai Securității": 0
   },
   "bg categories": {
@@ -4181,28 +4196,26 @@
    "Kategória:Kettős ügynökök": 15
   },
   "sq categories": {},
-  "ru categories": {
-   "Категория:Вымышленные агенты КГБ": 10
-  },
+  "ru categories": {},
   "uk categories": {
    "Категорія:Вигадані агенти КДБ": 4
   },
   "hr categories": {},
   "sl categories": {},
   "sr categories": {},
-  "secret_police_categories features": 1423,
+  "secret_police_categories features": 1424,
   "ipn drawn": 3366,
   "ipn features": 3366,
   "stb drawn": 116,
   "stb features": 116,
   "development bank debarment lists": [
-   "gb_fcdo_sanctions: UK FCDO Sanctions List",
-   "worldbank_debarred: WorldBank Debarred Providers",
    "ebrd_ineligible: EBRD Ineligible Entities",
-   "afdb_sanctions: African Development Bank Debarred Entities"
+   "afdb_sanctions: African Development Bank Debarred Entities",
+   "worldbank_debarred: WorldBank Debarred Providers",
+   "gb_fcdo_sanctions: UK FCDO Sanctions List"
   ],
-  "debarment points": 11075,
-  "mdb_debarments features": 11075,
+  "debarment points": 10991,
+  "mdb_debarments features": 10991,
   "fara columns": [
    "Foreign Principal Termination Date",
    "Foreign Principal",
@@ -4217,7 +4230,7 @@
    "State",
    "Zip"
   ],
-  "fara rows": 17806,
+  "fara rows": 17822,
   "fara countries not matched": [
    "01/10/1947",
    "04/20/1993",
@@ -4242,7 +4255,6 @@
    "CENTRAL AND SOUTHERN LINE ISLANDS",
    "CEYLON (SRI LANKA)",
    "CHANNEL ISLANDS",
-   "CHINA",
    "CISKEI",
    "COMORO  ISLANDS",
    "CONGO, DEMOCRATIC REPUBLIC OF THE",
@@ -4260,13 +4272,12 @@
    "GREENLAND",
    "GUADELOUPE & MARTINIQUE",
    "GUERNSEY",
-   "HONG KONG",
    "INTERNATIONAL",
+   "IRELAND",
    "ISLE OF MAN",
    "KOREA, NORTH",
    "KOREA, SOUTH",
    "KOSOVA",
-   "MACAU",
    "MONTSERRAT",
    "MUSCAT",
    "MYANMAR (BURMA)",
@@ -4305,29 +4316,31 @@
    "YUGOSLAVIA",
    "ZAIRE"
   ],
-  "fara features": 17806,
+  "fara features": 17822,
   "probes": {
    "ipn_catalogue_entry_86435.html": {
     "url": "https://katalog.bip.ipn.gov.pl/informacje/86435",
-    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    "final": "https://katalog.bip.ipn.gov.pl/informacje/86435",
+    "status": 200,
+    "bytes": 18288
    },
    "abs_records_search.html": {
     "url": "https://www.abscr.cz/jmenne-evidence/vyhledavani-evidencni-zaznamy/",
     "final": "https://www.abscr.cz/jmenne-evidence/vyhledavani-evidencni-zaznamy/",
     "status": 200,
-    "bytes": 38524
+    "bytes": 106612
    },
    "abs_protocols.html": {
     "url": "https://www.abscr.cz/jmenne-evidence/protokoly/",
     "final": "https://www.abscr.cz/jmenne-evidence/protokoly/",
     "status": 200,
-    "bytes": 46398
+    "bytes": 112670
    },
    "abs_records_help.html": {
     "url": "https://www.abscr.cz/jmenne-evidence/evidencni-zaznamy-a-archivni-pomucky-vysvetlivky-zkratky/",
     "final": "https://www.abscr.cz/jmenne-evidence/evidencni-zaznamy-a-archivni-pomucky-vysvetlivky-zkratky/",
     "status": 200,
-    "bytes": 33216
+    "bytes": 101225
    },
    "upn_sample_search.html": {
     "url": "https://www.upn.gov.sk/projekty/regpro/vysledky-vyhladavania/?kraj=&priezvisko=Novak&meno=&krycie_meno=&datum_narodenia=&kategoria=A",
@@ -4337,18 +4350,18 @@
    }
   },
   "compiled names matched to Wikidata": 13,
-  "cases moved to a truer place": 1592,
-  "organisations placed at their address": 3293,
+  "cases moved to a truer place": 1595,
+  "organisations placed at their address": 3295,
   "addresses still to look up (next runs)": 0,
   "moved to rows of their own (round cap1w)": {
-   "fara": 17806,
-   "uk_sanctions": 7016,
-   "debarments": 4059,
+   "fara": 17822,
+   "uk_sanctions": 7021,
+   "debarments": 3970,
    "ipn_watched": 2914
   },
-  "countries with cases": 118
+  "countries with cases": 119
  },
  "errors": [
-  "c: HTTPError: HTTP Error 504: Gateway Timeout"
+  "c: HTTPError: HTTP Error 500: Internal Server Error"
  ]
 }
