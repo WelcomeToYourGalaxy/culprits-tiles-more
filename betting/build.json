@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "kinds": {
   "Q664702": "bookmaker",
   "Q7366867": "sportsbook",
@@ -62,8 +62,8 @@
   "Q55605291": "betting on horse racing",
   "Q117445087": "nelegální hazardní hry"
  },
- "items": 373,
- "placed": 313,
+ "items": 377,
+ "placed": 315,
  "not_placed": [
   "10bet South Africa",
   "10bet.com",
@@ -72,11 +72,13 @@
   "888slot",
   "8MBets",
   "Americas Cardroom",
+  "Bet304",
   "Betsafe",
   "Casino LiveBet",
   "Circa Sports",
   "Colossus Bets",
   "Dance Bet",
+  "DanceBet",
   "DanceBet VIP",
   "Development Lotteries Board",
   "Dicey",
