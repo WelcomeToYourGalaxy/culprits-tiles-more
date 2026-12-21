@@ -1,15 +1,15 @@
 {
- "read": "2026-12-14",
+ "read": "2026-12-21",
  "source": "Surveillance Watch (surveillancewatch.io), through its public API",
  "endpoints": {
-  "entities": 1012,
-  "entity-types": 15,
+  "entities": 1037,
+  "entity-types": 16,
   "countries": 244,
   "cities": 5930,
-  "funders": 1194,
+  "funders": 1198,
   "financial-markets": 24
  },
- "entities placed": 1007,
+ "entities placed": 1032,
  "not placed": [
   "Catwatchful",
   "ClayRat",
@@ -17,7 +17,7 @@
   "ProSpy",
   "Sturnus"
  ],
- "links": 4186,
+ "links": 4242,
  "entity fields seen": [
   "_status",
   "affiliations",
