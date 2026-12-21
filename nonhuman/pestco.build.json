@@ -32,9 +32,9 @@
    "item": null
   }
  },
- "owned, first step": 68,
+ "owned, first step": 69,
  "owned, second step": 36,
- "placed": 99,
+ "placed": 100,
  "no place on Wikidata (not drawn)": [
   {
    "name": "UPL (company)",
@@ -178,5 +178,5 @@
   }
  ],
  "failed": false,
- "made": "2026-12-14T00:40:49Z"
+ "made": "2026-12-21T18:56:00Z"
 }
