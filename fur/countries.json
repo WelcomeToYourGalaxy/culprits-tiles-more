@@ -61,7 +61,7 @@
  },
  "AUT": {
   "name": "Austria",
-  "status": "Banned",
+  "status": "Banned (2005)",
   "year": 2026
  },
  "AZE": {
@@ -96,7 +96,7 @@
  },
  "BEL": {
   "name": "Belgium",
-  "status": "Banned",
+  "status": "Banned (2023)",
   "year": 2026
  },
  "BLZ": {
@@ -131,7 +131,7 @@
  },
  "BIH": {
   "name": "Bosnia and Herzegovina",
-  "status": "Banned but not yet in effect",
+  "status": "Banned but not yet in effect (2028)",
   "year": 2026
  },
  "BWA": {
@@ -161,7 +161,7 @@
  },
  "BGR": {
   "name": "Bulgaria",
-  "status": "Banned",
+  "status": "Banned (2025)",
   "year": 2026
  },
  "BFA": {
@@ -186,7 +186,7 @@
  },
  "CAN": {
   "name": "Canada",
-  "status": "Partially banned",
+  "status": "Partially banned (2023)",
   "year": 2026
  },
  "CPV": {
@@ -261,7 +261,7 @@
  },
  "HRV": {
   "name": "Croatia",
-  "status": "Banned",
+  "status": "Banned (2017)",
   "year": 2026
  },
  "CUB": {
@@ -281,7 +281,7 @@
  },
  "CZE": {
   "name": "Czechia",
-  "status": "Banned",
+  "status": "Banned (2019)",
   "year": 2026
  },
  "COD": {
@@ -341,7 +341,7 @@
  },
  "EST": {
   "name": "Estonia",
-  "status": "Banned",
+  "status": "Banned (2026)",
   "year": 2026
  },
  "SWZ": {
@@ -376,7 +376,7 @@
  },
  "FRA": {
   "name": "France",
-  "status": "Banned",
+  "status": "Banned (2021)",
   "year": 2026
  },
  "GUF": {
@@ -411,7 +411,7 @@
  },
  "DEU": {
   "name": "Germany",
-  "status": "Phased out due to stricter regulations",
+  "status": "Phased out due to stricter regulations (2022)",
   "year": 2026
  },
  "GHA": {
@@ -456,7 +456,7 @@
  },
  "GGY": {
   "name": "Guernsey",
-  "status": "Banned",
+  "status": "Banned (2024)",
   "year": 2026
  },
  "GIN": {
@@ -496,7 +496,7 @@
  },
  "HUN": {
   "name": "Hungary",
-  "status": "Partially banned",
+  "status": "Partially banned (2020)",
   "year": 2026
  },
  "ISL": {
@@ -526,7 +526,7 @@
  },
  "IRL": {
   "name": "Ireland",
-  "status": "Banned",
+  "status": "Banned (2022)",
   "year": 2026
  },
  "IMN": {
@@ -541,7 +541,7 @@
  },
  "ITA": {
   "name": "Italy",
-  "status": "Banned",
+  "status": "Banned (2022)",
   "year": 2026
  },
  "JAM": {
@@ -596,7 +596,7 @@
  },
  "LVA": {
   "name": "Latvia",
-  "status": "Banned but not yet in effect",
+  "status": "Banned but not yet in effect (2028)",
   "year": 2026
  },
  "LBN": {
@@ -626,12 +626,12 @@
  },
  "LTU": {
   "name": "Lithuania",
-  "status": "Banned but not yet in effect",
+  "status": "Banned but not yet in effect (2027)",
   "year": 2026
  },
  "LUX": {
   "name": "Luxembourg",
-  "status": "Banned",
+  "status": "Banned (2018)",
   "year": 2026
  },
  "MAC": {
@@ -666,7 +666,7 @@
  },
  "MLT": {
   "name": "Malta",
-  "status": "Banned",
+  "status": "Banned (2022)",
   "year": 2026
  },
  "MHL": {
@@ -761,7 +761,7 @@
  },
  "NLD": {
   "name": "Netherlands",
-  "status": "Banned",
+  "status": "Banned (2021)",
   "year": 2026
  },
  "ANT": {
@@ -811,7 +811,7 @@
  },
  "MKD": {
   "name": "North Macedonia",
-  "status": "Banned",
+  "status": "Banned (2014)",
   "year": 2026
  },
  "MNP": {
@@ -821,7 +821,7 @@
  },
  "NOR": {
   "name": "Norway",
-  "status": "Banned",
+  "status": "Banned (2025)",
   "year": 2026
  },
  "OMN": {
@@ -876,7 +876,7 @@
  },
  "POL": {
   "name": "Poland",
-  "status": "Banned",
+  "status": "Banned but not yet in effect (2033)",
   "year": 2026
  },
  "PRT": {
@@ -901,7 +901,7 @@
  },
  "ROU": {
   "name": "Romania",
-  "status": "Banned but not yet in effect",
+  "status": "Banned but not yet in effect (2027)",
   "year": 2026
  },
  "RUS": {
@@ -976,7 +976,7 @@
  },
  "SRB": {
   "name": "Serbia",
-  "status": "Banned",
+  "status": "Banned (2019)",
   "year": 2026
  },
  "SYC": {
@@ -1001,12 +1001,12 @@
  },
  "SVK": {
   "name": "Slovakia",
-  "status": "Banned",
+  "status": "Banned (2025)",
   "year": 2026
  },
  "SVN": {
   "name": "Slovenia",
-  "status": "Banned",
+  "status": "Banned (2015)",
   "year": 2026
  },
  "SLB": {
@@ -1156,7 +1156,7 @@
  },
  "GBR": {
   "name": "United Kingdom",
-  "status": "Banned",
+  "status": "Banned (2003)",
   "year": 2026
  },
  "USA": {
