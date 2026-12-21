@@ -1,46 +1,46 @@
 {
- "read": "2026-12-14",
- "features": 102,
+ "read": "2026-12-21",
+ "features": 197,
  "by_company": {
   "The Coca-Cola Company": {
    "Wikidata": 27,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Nestlé": {
-   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "Wikidata": 35,
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Unilever": {
-   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "Wikidata": 43,
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "PepsiCo": {
    "Wikidata": 20,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Mondelēz International": {
-   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "Wikidata": 21,
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Mars, Inc.": {
    "Wikidata": 13,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Procter & Gamble": {
-   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "Wikidata": 15,
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Danone": {
    "Wikidata": 20,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "Altria": {
    "Wikidata": 3,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   },
   "British American Tobacco": {
-   "Wikidata": 19,
-   "OpenStreetMap": "did not answer (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+   "Wikidata": "did not answer (HTTPError: HTTP Error 500: Internal Server Error)",
+   "OpenStreetMap": "did not answer (HTTPError: HTTP Error 406: Not Acceptable)"
   }
  },
  "audit": "https://brandaudit.breakfreefromplastic.org/brand-audit-2023/"
