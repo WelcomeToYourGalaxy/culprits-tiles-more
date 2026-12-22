@@ -1,11 +1,11 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "4fb893979df698a81363664a854f8131e53d74dd",
+ "from": "c1867fe622096b9acd4a290461fcc7da03cba68d",
  "row": "skytruth_voc",
  "feed": "vessels_of_concern",
  "alerts_with_position": 12,
  "no_position": 0,
- "bytes": 20359,
+ "bytes": 20358,
  "boxes": "skytruth/vessels_of_concern"
 }
