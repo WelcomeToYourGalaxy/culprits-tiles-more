@@ -280,7 +280,7 @@ https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/ima
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/images/bocc2026/BOCC26_DirtyDozen.mp4
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/images/bocc2026/BOCC26_Years.mp4
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/images/bocc2026/BOCC_2026_cover--scaled.jpg
-https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/images/shawna-headshot_square.jpg
+https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/images/cjh-sized.jpg
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/js/bocc-2026-charts.js?v=3
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/js/bocc-2026-maps.js
 https://www.bankingonclimatechaos.org/wp-content/themes/bocc-2021/inc/assets/js/bootstrap.min.js?ver=7.1.5
@@ -442,4 +442,4 @@ https://www.wy4cj.org/
 https://www.x.com/questforgdf
 https://www.ycfalliance.com/
 https://yoast.com/wordpress/plugins/seo/
-mailto:shawna@ran.org
+mailto:christopher@ran.org
