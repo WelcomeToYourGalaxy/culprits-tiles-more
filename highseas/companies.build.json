@@ -92,20 +92,20 @@
   "REU",
   "TUV"
  ],
- "points": 194,
- "vessels on the map": 702,
+ "points": 1412,
+ "vessels on the map": 2150,
  "vessels with no address": 1065,
- "vessels whose address was not found (yet)": 1817,
- "addresses looked up": 140,
- "addresses found": 129,
- "addresses still to look up": 1348,
+ "vessels whose address was not found (yet)": 369,
+ "addresses looked up": 1488,
+ "addresses found": 1235,
+ "addresses still to look up": 0,
  "how closely placed": {
-  "street address": 24,
-  "district": 45,
-  "town": 48,
-  "postcode area": 1,
-  "county or province": 11
+  "street address": 218,
+  "district": 451,
+  "town": 441,
+  "postcode area": 2,
+  "county or province": 123
  },
  "failed": false,
- "made": "2026-12-24T06:55:15Z"
+ "made": "2026-12-24T08:25:19Z"
 }
