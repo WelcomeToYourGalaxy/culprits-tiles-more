@@ -1,0 +1,10 @@
+{
+ "records read": {
+  "DI_ILL_IN": 42,
+  "DI_ILL_OUT": 35
+ },
+ "countries": 10,
+ "not placed": [],
+ "failed": false,
+ "made": "2026-12-24T04:52:03Z"
+}
