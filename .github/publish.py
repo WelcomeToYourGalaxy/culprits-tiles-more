@@ -105,7 +105,8 @@ def ensure_pages(repo, branch):
 def repo_kb(repo):
     if DRY:
         return 0
-    return (api("GET", f"/repos/{ORG}/{repo}") or {}).get("size", 0)
+    # A shard repo not made yet has no history (it is made by sync, next).
+    return (api("GET", f"/repos/{ORG}/{repo}", ok404=True) or {}).get("size", 0)
 
 
 # ---- the data ----------------------------------------------------------------
