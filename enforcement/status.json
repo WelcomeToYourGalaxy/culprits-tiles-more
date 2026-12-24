@@ -1,0 +1,66 @@
+{
+ "probes": {
+  "canada_offenders_registry": [
+   217565
+  ],
+  "england_ea_prosecutions": [
+   5508,
+   5508
+  ],
+  "england_ea_enforcement": [
+   314794
+  ],
+  "us_epa_echo_downloads": [
+   100115
+  ],
+  "peru_oefa_sanctioned": [
+   "HTTP Error 404: Not Found"
+  ],
+  "us_epa_echo_cases": [
+   2000000
+  ],
+  "chile_sma_sanctions": [
+   3964,
+   3979
+  ],
+  "mexico_profepa": [
+   "HTTP Error 403: Forbidden",
+   "HTTP Error 403: Forbidden"
+  ],
+  "colombia_sanctions": [
+   18305,
+   129
+  ],
+  "ireland_epa": [
+   "HTTP Error 403: Forbidden"
+  ],
+  "scotland_sepa_enforcement": [
+   "HTTP Error 404: Not Found"
+  ],
+  "australia_nsw_epa": [
+   "HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  ],
+  "iuu_vessel_list": [
+   69724
+  ]
+ },
+ "at": 1797773238.5787368,
+ "when": "2026-12-20",
+ "ibama_embargos": {
+  "rows": 113878,
+  "placed": 91852,
+  "no_position": 22026,
+  "from": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.csv"
+ },
+ "ibama_infractions": {
+  "rows": 16262,
+  "placed": 16117,
+  "no_position": 145,
+  "from": "https://dadosabertos.ibama.gov.br/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
+  "coordinates": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/coordenada/coordenada.json"
+ },
+ "errors": {
+  "ibama_embargos": "no embargo file answered: https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.csv: <urlopen error [Errno -5] No address associated with hostname> | https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.json: <urlopen error [Errn",
+  "ibama_infractions": "<urlopen error [Errno -5] No address associated with hostname>"
+ }
+}

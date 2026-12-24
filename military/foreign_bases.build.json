@@ -1,0 +1,38 @@
+{
+ "active": {
+  "bases": 1232,
+  "given no place (left out of the map, none dropped otherwise)": 0,
+  "by country running them": {
+   "United States": 861,
+   "Turkiye": 131,
+   "United Kingdom": 118,
+   "Russia": 35,
+   "India": 19,
+   "Israel": 14,
+   "United Arab Emirates": 12,
+   "Singapore": 11,
+   "France": 7,
+   "China": 6,
+   "Canada": 4,
+   "Netherlands": 4,
+   "Australia": 2,
+   "Italy": 2,
+   "Saudi Arabia": 2,
+   "Bangladesh": 1,
+   "Japan": 1,
+   "Pakistan": 1,
+   "Iran": 1
+  }
+ },
+ "closed": {
+  "bases": 2289,
+  "given no place (left out of the map, none dropped otherwise)": 1,
+  "by country running them": {
+   "United States": 1777,
+   "United Kingdom": 313,
+   "Russia": 199
+  }
+ },
+ "failed": false,
+ "made": "2026-12-24T04:52:57Z"
+}

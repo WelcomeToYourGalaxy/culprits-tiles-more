@@ -1,0 +1,111 @@
+{
+ "vessels in the table": 3584,
+ "companies named": 1295,
+ "vessels with no company found": 1019,
+ "hours fishing on the high seas, all vessels": 6881246,
+ "share of those hours by the 100 largest companies": 0.352,
+ "ten largest": [
+  [
+   "Sajo Group",
+   [
+    "KOR"
+   ],
+   41,
+   160008
+  ],
+  [
+   "China National Agricultural Development Group Co., Ltd",
+   [
+    "CHN"
+   ],
+   59,
+   126199
+  ],
+  [
+   "Dalian Ocean Fishing Co., LTD",
+   [
+    "CHN"
+   ],
+   25,
+   112842
+  ],
+  [
+   "Zhoushan Ningtai Ocean Fisheries Co., Ltd",
+   [
+    "CHN"
+   ],
+   37,
+   83410
+  ],
+  [
+   "Wanxiang Sannong Group Co., Ltd.",
+   [
+    "CHN"
+   ],
+   25,
+   81374
+  ],
+  [
+   "Dongwon Enterprise Co., Ltd.",
+   [
+    "KOR"
+   ],
+   23,
+   76770
+  ],
+  [
+   "Qingdao Furui Fisheries Co., LTD",
+   [
+    "CHN"
+   ],
+   12,
+   64408
+  ],
+  [
+   "Pacific Fishing & Supply Inc",
+   [
+    "USA"
+   ],
+   27,
+   51835
+  ],
+  [
+   "Ping Tai Rong Ocean Fishery Group Co., Ltd.",
+   [
+    "CHN"
+   ],
+   17,
+   50258
+  ],
+  [
+   "CAPPMA China Aquatic Products Processing & Marketing Association",
+   [
+    "CHN"
+   ],
+   35,
+   46884
+  ]
+ ],
+ "countries": 77,
+ "not placed": [
+  "CXR",
+  "REU",
+  "TUV"
+ ],
+ "points": 1412,
+ "vessels on the map": 2150,
+ "vessels with no address": 1065,
+ "vessels whose address was not found (yet)": 369,
+ "addresses looked up": 1488,
+ "addresses found": 1235,
+ "addresses still to look up": 0,
+ "how closely placed": {
+  "street address": 218,
+  "district": 451,
+  "town": 441,
+  "postcode area": 2,
+  "county or province": 123
+ },
+ "failed": false,
+ "made": "2026-12-24T08:25:19Z"
+}
