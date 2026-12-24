@@ -1,14 +1,14 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "zoos": {
-  "places": 11099,
+  "places": 11104,
   "kinds": {
-   "zoo": 5269,
+   "zoo": 5270,
    "petting zoo": 2140,
    "aquarium": 1770,
-   "wildlife park": 646,
+   "wildlife park": 648,
    "enclosure": 530,
-   "aviary": 282,
+   "aviary": 284,
    "safari park": 120,
    "birds": 90,
    "butterfly": 76,
@@ -52,7 +52,7 @@
   "named_like_aquariums": 882
  },
  "failed": [
-  "breeding: no Overpass instance answered (Expecting value: line 1 column 1 (char 0))"
+  "breeding: no Overpass instance answered (HTTP Error 504: Gateway Time-out)"
  ],
  "breeding": {
   "places": 8837,
@@ -391,6 +391,6 @@
    "breeding turtle;dove": 1,
    "breeding koala": 1
   },
-  "kept_from": "2026-12-22"
+  "kept_from": "2026-12-23"
  }
 }
