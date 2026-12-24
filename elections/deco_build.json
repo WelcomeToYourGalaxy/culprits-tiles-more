@@ -1,0 +1,9 @@
+{
+ "built": "2026-12-24T08:51:47+00:00",
+ "built_unix": 1798102307,
+ "source": "https://ucdp.uu.se/downloads/deco/DECO_v.1.0.csv",
+ "version": "1.0",
+ "events": 4227,
+ "events_without_coordinates": 6,
+ "deaths_best_estimate": 23730
+}
