@@ -13,8 +13,10 @@ index, rating and index type for each election. Every gcb_ and pei_ column
 QoG carries is kept, every year, with QoG's own label for it.
 
 QoG's server refused the first tries (24 December), from here and from
-GitHub alike, so this runs daily and tries the newest releases first, then
-older ones; until one answers it writes nothing and the rows say not built.
+GitHub alike (GitHub's machines get "could not connect"), so this runs daily
+and tries the newest releases first, then older ones; until one answers it
+writes nothing and the rows say not built. A copy downloaded by hand in a
+browser works too: python3 scripts/qog_gcb_pei.py --file <path to the CSV>.
 
 Writes police/gcb.json, elections/pei.json ({ISO3: {...}}) and
 police/qog_build.json.
@@ -146,7 +148,16 @@ def main():
     if not due():
         print("QoG GCB and PEI: built recently, nothing to do.")
         return
-    rel, url = fetch()
+    # QoG refuses connections from GitHub's machines. A copy downloaded by
+    # hand in a browser can be read instead:
+    #   python3 scripts/qog_gcb_pei.py --file ~/Downloads/qog_std_ts_jan26.csv
+    if "--file" in sys.argv:
+        src = pathlib.Path(sys.argv[sys.argv.index("--file") + 1]).expanduser()
+        import shutil
+        shutil.copyfile(src, "/tmp/qog.csv")
+        rel, url = src.stem.replace("qog_std_ts_", ""), f"downloaded by hand: {src.name}"
+    else:
+        rel, url = fetch()
     if not rel:
         STAMP.parent.mkdir(exist_ok=True)
         STAMP.write_text(json.dumps({"ok": False, "tried": datetime.now(timezone.utc).isoformat(timespec="seconds"),
