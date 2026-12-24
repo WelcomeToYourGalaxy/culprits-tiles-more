@@ -84,7 +84,12 @@ def ensure_repo(repo):
         return
     if api("GET", f"/repos/{ORG}/{repo}", ok404=True) is None:
         log(f"making {repo}")
-        api("POST", f"/orgs/{ORG}/repos", {"name": repo, "private": False, "has_issues": False, "has_wiki": False, "has_projects": False,
+        # WelcomeToYourGalaxy is a personal account, not an organization: a
+        # personal account makes its repos through /user/repos (as the token's
+        # owner), an organization through /orgs/{ORG}/repos.
+        owner = (api("GET", f"/repos/{ORG}/{HOME_REPO}") or {}).get("owner", {})
+        where = "/user/repos" if owner.get("type") == "User" else f"/orgs/{ORG}/repos"
+        api("POST", where, {"name": repo, "private": False, "has_issues": False, "has_wiki": False, "has_projects": False,
                                           "description": "Map data for the Culprits atlas and the Welcome to Your Galaxy maps, published by culprits-tiles-more (do not edit by hand)."})
         time.sleep(5)
 
