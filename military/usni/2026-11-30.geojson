@@ -1,0 +1,123 @@
+{
+ "type": "FeatureCollection",
+ "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+ "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+ "week": "2026-11-30",
+ "total": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+ "unplaced": [
+  "Carrier Strike Group 5",
+  "In Mayport, Fla.",
+  "Carrier Strike Group 10",
+  "Carrier Strike Group 9"
+ ],
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138,
+     36
+    ]
+   },
+   "properties": {
+    "name": "In Japan",
+    "said": "USS Tripoli (LHA-7) is in port in Sasebo, Japan.\n\nUSS Anchorage (LPD-23), assigned to the Makin Island Amphibious Ready Group, is in Naval Support Activity Yokosuka, Japan.",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114,
+     12
+    ]
+   },
+   "properties": {
+    "name": "In the South China Sea",
+    "said": "Aircraft carrier USS George Washington (CVN-73), along with embarked Carrier Air Wing (CVW) 5, is in the South China Sea. The carrier transited eastbound in the Singapore Strait on Sunday.",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18,
+     35
+    ]
+   },
+   "properties": {
+    "name": "In the Mediterranean Sea",
+    "said": "One independently deployed guided-missile destroyer is operating in the Mediterranean Sea:",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.5,
+     20
+    ]
+   },
+   "properties": {
+    "name": "In the Red Sea",
+    "said": "There are two guided-missile destroyers operating in the Red Sea:",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     63,
+     15
+    ]
+   },
+   "properties": {
+    "name": "In the Arabian Sea",
+    "said": "The George H.W. Bush Carrier Strike Group is operating in the Arabian Sea in support of U.S. operations in the Middle East.",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75,
+     -10
+    ]
+   },
+   "properties": {
+    "name": "In the Indian Ocean",
+    "said": "Amphibious assault ship USS Makin Island (LHD-8) and USS John P. Murtha (LPD-26) departed Tuesday from Singapore, according to ship spotters .\n\nThe Makin Island Amphibious Ready Group includes Makin Island, John P. Mutha, USS Anchorage (LPD-23) and the embarked 13th Marine Expeditionary Unit.\n\nAlso operating in the region are:\n\nIn addition to these major formations, not shown are others serving in submarines, individual surface ships, aircraft squadrons, SEALs, Special Purpose Marine Air-Ground Task Forces, Seabees, EOD Mobile Units and more throughout the globe.",
+    "week": "2026-11-30",
+    "article": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "position": "the middle of the area USNI names; USNI gives no coordinates"
+   }
+  }
+ ]
+}

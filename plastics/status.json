@@ -1,0 +1,37 @@
+{
+ "us_tri": {
+  "ok": true,
+  "at": 1797780611.488165,
+  "when": "2026-12-20",
+  "plants": 336,
+  "vinyl_chloride": 38
+ },
+ "eu_prtr": {
+  "ok": false,
+  "error": "HTTP Error 503: Service Temporarily Unavailable",
+  "tried": "2026-12-23"
+ },
+ "ct_crack": {
+  "ok": true,
+  "at": 1797780659.2017434,
+  "when": "2026-12-20",
+  "plants": 241,
+  "vinyl_chloride": 0
+ },
+ "osm": {
+  "ok": false,
+  "at": 1795811321.2832847,
+  "when": "2026-11-27",
+  "plants": 811,
+  "vinyl_chloride": 12,
+  "error": "Expecting value: line 1 column 1 (char 0)",
+  "tried": "2026-12-23"
+ },
+ "wikidata": {
+  "ok": true,
+  "at": 1797780701.3661757,
+  "when": "2026-12-20",
+  "plants": 44,
+  "vinyl_chloride": 6
+ }
+}

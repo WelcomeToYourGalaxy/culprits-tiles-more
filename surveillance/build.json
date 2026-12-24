@@ -1,0 +1,50 @@
+{
+ "read": "2026-12-21",
+ "source": "Surveillance Watch (surveillancewatch.io), through its public API",
+ "endpoints": {
+  "entities": 1037,
+  "entity-types": 16,
+  "countries": 244,
+  "cities": 5930,
+  "funders": 1198,
+  "financial-markets": 24
+ },
+ "entities placed": 1032,
+ "not placed": [
+  "Catwatchful",
+  "ClayRat",
+  "Landfall",
+  "ProSpy",
+  "Sturnus"
+ ],
+ "links": 4242,
+ "entity fields seen": [
+  "_status",
+  "affiliations",
+  "affiliationsList",
+  "createdAt",
+  "description",
+  "domains",
+  "funders",
+  "harmIndex",
+  "harmIndexDescriptionOverride",
+  "hasDirectTargets",
+  "headquarters",
+  "headquartersCity",
+  "id",
+  "isNavigableCollection",
+  "marketInfo",
+  "name",
+  "otherData",
+  "path",
+  "providingTo",
+  "slug",
+  "slugToggle",
+  "sources",
+  "subsidiaries",
+  "surveilling",
+  "types",
+  "updatedAt"
+ ],
+ "surveilling, first entity, as given": "[]"
+}

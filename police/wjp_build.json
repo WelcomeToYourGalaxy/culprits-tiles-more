@@ -1,0 +1,10 @@
+{
+ "built": "2026-12-24 06:45 UTC",
+ "found": true,
+ "file": "https://worldjusticeproject.org/rule-of-law-index/downloads/2026_wjp_rule_of_law_index_HISTORICAL_DATA_FILE.xlsx",
+ "sheet": "Historical Data",
+ "column": "2.3 Government officials in the police and the military do not use public office for private gain",
+ "countries": 143,
+ "lower_than_2015": 51,
+ "with_2015_and_later": 101
+}
