@@ -192,9 +192,12 @@ def main():
                 lines.append(f"{lab}: " + ", ".join(f"{y} {ys[y]}" for y in sorted(ys, reverse=True)))
             rec["every_year"] = " | ".join(lines)
             # The Barometer's bribery figure is a share of people; written as a percentage too.
-            if kind == "gcb" and "gcb_bpol" in rec:
-                v = rec["gcb_bpol"]
-                rec["police_bribe_pct"] = round(v * 100, 1) if v <= 1 else v
+            # The Barometer's shares are written as percentages too, whichever
+            # way QoG stores them (a share of 1 or a percentage).
+            for col, key in (("gcb_bpol", "police_bribe_pct"), ("gcb_pcpolmost", "police_most_pct")):
+                if kind == "gcb" and col in rec:
+                    v = rec[col]
+                    rec[key] = round(v * 100, 1) if v <= 1 else v
     pathlib.Path("police").mkdir(exist_ok=True)
     pathlib.Path("elections").mkdir(exist_ok=True)
     pathlib.Path("police/gcb.json").write_text(json.dumps(out["gcb"], ensure_ascii=False, separators=(",", ":")))
