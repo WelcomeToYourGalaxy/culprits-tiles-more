@@ -53,6 +53,12 @@ def main():
             rec["estimates"].append({"direction": words, "kind of flow": kind, "year": year, "million US dollars": v,
                                      "lowest estimate": lo, "highest estimate": hi, "source": r.get("source"),
                                      "notes": " ".join(r.get("footnotes") or [])})
+            # Every estimate as a line of the country's box.
+            label = f"x_{words}, {kind.lower()}, {year}, million US dollars"
+            if v is not None:
+                rec[label] = v
+            if lo is not None and hi is not None:
+                rec[label + ", range"] = f"{lo:,.0f} to {hi:,.0f}"
             # The figure the map shades by: the largest single estimate of
             # each direction (its value, or the middle of its range).
             mid = v if v is not None else ((lo + hi) / 2 if lo is not None and hi is not None else None)

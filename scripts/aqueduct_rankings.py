@@ -62,9 +62,11 @@ def main():
         iso = place(r)
         if not iso or r["score"] is None or float(r["score"]) < 0:
             continue
-        rec = out.setdefault(iso, {"name": r["name_0"], "baseline": [], "ahead": []})
+        rec = out.setdefault(iso, {"name": r["name_0"], "baseline": 0})
         ind, w = INDICATORS.get(r["indicator_name"], r["indicator_name"]), WEIGHTS.get(r["weight"], r["weight"])
-        rec["baseline"].append({"measure": ind, "counted for": w, "score 0 to 5": round(float(r["score"]), 2), "WRI's label": r["label"]})
+        rec["baseline"] += 1
+        rec[f"x_now: {ind}, {w}, score 0 to 5"] = round(float(r["score"]), 2)
+        rec[f"x_now: {ind}, {w}, WRI's label"] = r["label"]
         if r["indicator_name"] == "bws" and r["weight"] == "Tot":
             rec["bws"] = round(float(r["score"]), 2)
             rec["x_water_stress_score_0_to_5"] = rec["bws"]
@@ -83,8 +85,7 @@ def main():
             continue
         rec = out[iso]
         ind, w = INDICATORS.get(r["indicator_name"], r["indicator_name"]), WEIGHTS.get(r["weight"], r["weight"])
-        rec["ahead"].append({"year": r["year"], "future": FUTURES.get(r["scenario"], r["scenario"]), "measure": ind, "counted for": w,
-                             "score 0 to 5": round(float(r["score"]), 2), "WRI's label": r["label"]})
+        rec[f"x_{r['year']}, {FUTURES.get(r['scenario'], r['scenario'])}: {ind}, {w}, score 0 to 5"] = round(float(r["score"]), 2)
         if r["indicator_name"] in ("bws", "ws") and r["weight"] == "Tot" and r["scenario"] == "bau":
             rec[f"bws_{r['year']}"] = round(float(r["score"]), 2)
             rec[f"x_water_stress_{r['year']}_business_as_usual_score_0_to_5"] = round(float(r["score"]), 2)
