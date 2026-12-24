@@ -135,7 +135,7 @@ def main():
             r["police_gdp"] = rec["_s"][ps][py]["gdp_police"]
             if "spending_police" in rec["_s"][ps][py]:
                 r["police_spending"] = rec["_s"][ps][py]["spending_police"]
-        r["every_year"] = lines
+        r["every_year"] = " | ".join(lines)
         out[iso] = r
 
     OUT.mkdir(exist_ok=True)
