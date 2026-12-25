@@ -137,3 +137,15 @@ class Squares:
                            {"attribution": attribution, "name": name})
             files.append(p.name)
         return files, {z: len(v) for z, v in encoded.items()}
+
+
+BASE = "https://welcometoyourgalaxy.github.io/culprits-tiles-more/"
+
+
+def choice(label, folder, files, classes):
+    """One chip for the map's raster rows: the first file and all of them, in order."""
+    urls = [BASE + str(pathlib.Path(folder) / f) for f in files]
+    c = {"label": label, "archive": urls[0], "key": [[h, l] for _, h, l in classes]}
+    if len(urls) > 1:
+        c["parts"] = urls
+    return c
