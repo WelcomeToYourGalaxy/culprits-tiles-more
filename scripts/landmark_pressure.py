@@ -184,9 +184,9 @@ def main():
                 continue
             mg = shapely.transform(geom, lambda xy: np.column_stack(to_moll.transform(xy[:, 0], xy[:, 1])))
             minx, miny, maxx, maxy = mg.bounds
-            win = from_bounds(minx, miny, maxx, maxy, grid["transform"]).round_offsets("floor").round_lengths("ceil")
-            c0, r0 = max(0, int(win.col_off)), max(0, int(win.row_off))
-            c1, r1 = min(W, int(win.col_off + win.width) + 1), min(H, int(win.row_off + win.height) + 1)
+            win = from_bounds(minx, miny, maxx, maxy, grid["transform"])
+            c0, r0 = max(0, int(np.floor(win.col_off))), max(0, int(np.floor(win.row_off)))
+            c1, r1 = min(W, int(np.ceil(win.col_off + win.width)) + 1), min(H, int(np.ceil(win.row_off + win.height)) + 1)
             cells = hi = 0
             by_group = [0] * len(GROUPS)
             if c1 > c0 and r1 > r0:
