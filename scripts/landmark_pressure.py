@@ -14,7 +14,7 @@ Inputs, all published:
   352,884 outlines, CC BY-SA 4.0 under LandMark's terms), read from Global
   Forest Watch's copy (landmark_ip_lc_and_indicative_poly, newest version)
   with every field, outlines simplified to about 200 m (finer than the 1 km
-  maps they are laid on), read through its query service 4,000 at a time
+  maps they are laid on), read through its query service 1,000 at a time
   (it is not offered as a download).
 - Oakleaf et al. 2019's development potential indices (Figshare collection
   10.6084/m9.figshare.c.4249532, CC0): the class files (1 very low to 6 very
@@ -108,29 +108,33 @@ def main():
     ver = sorted(vers)[-1]
     fields = [x["name"] for x in get_json(f"{API}/dataset/{DS}/{ver}/fields?x-api-key={KEY}")["data"] if x["name"] not in SKIP]
     # Global Forest Watch does not offer this dataset as a download, but answers
-    # queries; the lands are read 4,000 at a time in the order of gfw_fid.
+    # queries; the lands are read in the order of gfw_fid, 1,000 at a time (4,000
+    # with every field timed out at its gateway, 25 December), fewer if a page
+    # times out, back up after a good page.
     raw = work / "lands.jsonl"
-    last, got = -1, 0
+    last, got, size, fails = -1, 0, 1000, 0
     with raw.open("w") as out:
         while True:
             sql = ("SELECT gfw_fid, " + ", ".join(x for x in fields if x != "gfw_fid") +
-                   f", ST_AsGeoJSON(ST_SimplifyPreserveTopology(geom, 0.002)) AS g FROM data WHERE gfw_fid > {last} ORDER BY gfw_fid LIMIT 4000")
-            for attempt in range(6):
-                try:
-                    rows = get_json(f"{API}/dataset/{DS}/{ver}/query/json?" + urllib.parse.urlencode({"sql": sql, "x-api-key": KEY}))["data"]
-                    break
-                except Exception as e:
-                    print(f"  query retry {attempt + 1}: {e}", flush=True)
-                    time.sleep(20 * (attempt + 1))
-            else:
-                raise SystemExit("LandMark pressure: Global Forest Watch stopped answering")
+                   f", ST_AsGeoJSON(ST_SimplifyPreserveTopology(geom, 0.002)) AS g FROM data WHERE gfw_fid > {last} ORDER BY gfw_fid LIMIT {size}")
+            try:
+                rows = get_json(f"{API}/dataset/{DS}/{ver}/query/json?" + urllib.parse.urlencode({"sql": sql, "x-api-key": KEY}))["data"]
+            except Exception as e:
+                fails += 1
+                print(f"  page of {size} after gfw_fid {last} failed ({e}); trying {max(50, size // 2)}", flush=True)
+                if fails > 25:
+                    raise SystemExit("LandMark pressure: Global Forest Watch stopped answering")
+                size = max(50, size // 2)
+                time.sleep(10)
+                continue
             if not rows:
                 break
             for r in rows:
                 out.write(json.dumps(r, ensure_ascii=False) + "\n")
             got += len(rows)
             last = rows[-1]["gfw_fid"]
-            if got % 40000 < 4000:
+            size = min(1000, size * 2)
+            if got // 20000 != (got - len(rows)) // 20000:
                 print(f"  {got:,} lands read, {time.time() - t0:.0f} s", flush=True)
     print(f"LandMark {ver}: {got:,} lands read, {time.time() - t0:.0f} s", flush=True)
 
