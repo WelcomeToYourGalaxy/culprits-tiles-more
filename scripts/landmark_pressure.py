@@ -121,11 +121,36 @@ def main():
                 rows = get_json(f"{API}/dataset/{DS}/{ver}/query/json?" + urllib.parse.urlencode({"sql": sql, "x-api-key": KEY}))["data"]
             except Exception as e:
                 fails += 1
-                print(f"  page of {size} after gfw_fid {last} failed ({e}); trying {max(50, size // 2)}", flush=True)
-                if fails > 25:
+                print(f"  page of {size} after gfw_fid {last} failed ({e})", flush=True)
+                if fails > 60:
                     raise SystemExit("LandMark pressure: Global Forest Watch stopped answering")
-                size = max(50, size // 2)
-                time.sleep(10)
+                if size > 1:
+                    size = max(1, size // 4)
+                    time.sleep(5)
+                    continue
+                # One land the service cannot simplify (25 December: the land after
+                # gfw_fid 352812): read it with its full outline, or failing that
+                # its fields alone, kept with no outline and counted as such.
+                q = lambda sel: get_json(f"{API}/dataset/{DS}/{ver}/query/json?" + urllib.parse.urlencode({"sql": f"SELECT gfw_fid, {sel} FROM data WHERE gfw_fid > {last} ORDER BY gfw_fid LIMIT 1", "x-api-key": KEY}))["data"]
+                attrs = ", ".join(x for x in fields if x != "gfw_fid")
+                rows = None
+                for sel in (attrs + ", ST_AsGeoJSON(ST_MakeValid(geom)) AS g", attrs + ", ST_AsGeoJSON(geom) AS g", attrs):
+                    try:
+                        rows = q(sel)
+                        break
+                    except Exception as e2:
+                        print(f"  single land after {last}: {e2}", flush=True)
+                if rows is None:
+                    raise SystemExit(f"LandMark pressure: the land after gfw_fid {last} cannot be read at all")
+                for r in rows:
+                    r.setdefault("g", None)
+                    out.write(json.dumps(r, ensure_ascii=False) + "\n")
+                got += len(rows)
+                if rows:
+                    last = rows[-1]["gfw_fid"]
+                else:
+                    break
+                size, fails = 1000, 0
                 continue
             if not rows:
                 break
@@ -143,6 +168,7 @@ def main():
     lines = work / "lands.geojsonl"
     csv.field_size_limit(1 << 30)
     n = skipped = 0
+    no_outline = []
     by_country = {}
     with open(raw, encoding="utf-8") as f, lines.open("w") as w:
         for line in f:
@@ -150,6 +176,7 @@ def main():
             g = r.pop("g", None)
             if not g:
                 skipped += 1
+                no_outline.append(r)
                 continue
             geom = shapely.from_geojson(g)
             if geom.is_empty:
@@ -192,6 +219,7 @@ def main():
     countries = {k: {"lands": v["lands"], "cells_in_lands": v["cells"], "cells_under_high_pressure": v["high"],
                      "percent_under_high_pressure": round(100 * v["high"] / v["cells"], 1) if v["cells"] else None}
                  for k, v in by_country.items() if k}
+    (OUT / "landmark_pressure_no_outline.json").write_text(json.dumps(no_outline, ensure_ascii=False, indent=0))
     (OUT / "landmark_pressure_countries.json").write_text(json.dumps(countries, separators=(",", ":")))
     STAMP.write_text(json.dumps({
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "landmark_version": ver, "lands": n,

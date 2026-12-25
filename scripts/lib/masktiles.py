@@ -14,7 +14,10 @@ archives of whole zoom levels (and, where one zoom alone passes GitHub's
 100 MB limit, strips of it west to east), each under LIMIT, listed in order.
 """
 import io, json, math, zlib, pathlib
-import numpy as np
+try:
+    import numpy as np
+except ImportError:  # join() lists files without numpy
+    np = None
 
 WORLD = 20037508.342789244
 LIMIT = 90 * 1024 * 1024
