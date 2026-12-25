@@ -2,7 +2,7 @@
  "choices": [
   {
    "label": "2019 (1 of 4 parts built so far)",
-   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p4.pmtiles",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p2.pmtiles",
    "key": [
     [
      "#7C8A96",
@@ -10,9 +10,8 @@
     ]
    ],
    "parts": [
-    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p4.pmtiles",
-    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p4.1.pmtiles",
-    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p4.2.pmtiles"
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p2.pmtiles",
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/tong_p2.1.pmtiles"
    ]
   }
  ]
