@@ -1,0 +1,31 @@
+{
+ "built": "2026-12-25T03:15:08+00:00",
+ "source": "https://ndownloader.figshare.com/files/50488200",
+ "file": "Global_PCG_10_Dataset.zip",
+ "tiles_read": 410,
+ "part": 2,
+ "parts": 4,
+ "greenhouse_pixels": 84443504,
+ "maxzoom": 13,
+ "files": [
+  "pcg10_p2.pmtiles"
+ ],
+ "squares_per_zoom": {
+  "13": 41047,
+  "12": 18054,
+  "11": 7331,
+  "10": 2934,
+  "9": 1107,
+  "8": 426,
+  "7": 158,
+  "6": 62,
+  "5": 26,
+  "4": 14,
+  "3": 9,
+  "2": 4,
+  "1": 2,
+  "0": 1
+ },
+ "area_table": null,
+ "about": "Every greenhouse pixel kept; at zoom 13 a map pixel is about 15 to 19 m; wider out a mark means some greenhouse in that square."
+}
