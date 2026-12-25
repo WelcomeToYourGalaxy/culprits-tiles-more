@@ -1,0 +1,29 @@
+{
+ "built": "2026-12-25T01:15:35+00:00",
+ "record": "https://zenodo.org/api/records/19487196",
+ "licence": "cc-by-4.0",
+ "outlines": 7548,
+ "by_place_date_class": {
+  "Agadir, Morocco 2020-07-09 NGH": 1,
+  "Agadir, Morocco 2020-07-09 GH": 345,
+  "Agadir, Morocco 2019-09-29 NGH": 1,
+  "Agadir, Morocco 2019-09-29 GH": 395,
+  "Almería, Spain 2019-08-16 NGH": 1,
+  "Almería, Spain 2019-08-16 GH": 1130,
+  "Almería, Spain 2020-12-25 NGH": 1,
+  "Almería, Spain 2020-12-25 GH": 1135,
+  "Antalya, Turkey date not given in the file name NGH": 1,
+  "Antalya, Turkey date not given in the file name GH": 900,
+  "Antalya, Turkey date not given in the file name CGH": 128,
+  "Nantong, China date not given in the file name NGH": 1,
+  "Nantong, China date not given in the file name GH": 279,
+  "Nantong, China 2019-12-04 NGH": 1,
+  "Nantong, China 2019-12-04 GH": 279,
+  "Nantong, China 2020-09-06 NGH": 1,
+  "Nantong, China 2020-09-06 GH": 247,
+  "Weifang, China date not given in the file name NGH": 1,
+  "Weifang, China date not given in the file name GH": 2701
+ },
+ "maxzoom": 16,
+ "bytes": 1510053
+}
