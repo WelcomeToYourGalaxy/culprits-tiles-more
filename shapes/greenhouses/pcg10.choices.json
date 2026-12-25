@@ -1,0 +1,20 @@
+{
+ "choices": [
+  {
+   "label": "2020",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/pcg10_p1.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "greenhouse (plastic-covered), anywhere under the map pixel"
+    ]
+   ],
+   "parts": [
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/pcg10_p1.pmtiles",
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/pcg10_p2.pmtiles",
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/pcg10_p3.pmtiles",
+    "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/greenhouses/pcg10_p4.pmtiles"
+   ]
+  }
+ ]
+}
