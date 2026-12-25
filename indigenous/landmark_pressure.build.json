@@ -1,0 +1,24 @@
+{
+ "built": "2026-12-25T08:07:27+00:00",
+ "landmark_version": "v20260617",
+ "lands": 352882,
+ "without_outline": 2,
+ "maxzoom": 9,
+ "bytes": 48691693,
+ "indices": {
+  "Crop": "https://doi.org/10.6084/m9.figshare.7151069",
+  "Bio": "https://doi.org/10.6084/m9.figshare.7151066",
+  "Coal": "https://doi.org/10.6084/m9.figshare.7151075",
+  "MM": "https://doi.org/10.6084/m9.figshare.7151081",
+  "NMM": "https://doi.org/10.6084/m9.figshare.7151090",
+  "CO": "https://doi.org/10.6084/m9.figshare.7151072",
+  "CG": "https://doi.org/10.6084/m9.figshare.7151078",
+  "UO": "https://doi.org/10.6084/m9.figshare.7151099",
+  "UG": "https://doi.org/10.6084/m9.figshare.7151093",
+  "CSP": "https://doi.org/10.6084/m9.figshare.7151063",
+  "PV": "https://doi.org/10.6084/m9.figshare.7151084",
+  "Wind": "https://doi.org/10.6084/m9.figshare.7151096",
+  "Hydro": "https://doi.org/10.6084/m9.figshare.7151087"
+ },
+ "method": "max class over 13 Oakleaf et al. 2019 indices; classes 5-6 = high pressure (Kennedy, Fariss et al. 2023); cells touched by each outline; urban index and conversion threat not included"
+}
