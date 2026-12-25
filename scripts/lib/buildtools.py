@@ -40,14 +40,14 @@ def download(url, to, timeout=1800):
                 raise
 
 
-def tile(geojsonl, out, layer, maxzoom=12, min_maxzoom=6, extra=()):
+def tile(geojsonl, out, layer, maxzoom=12, min_maxzoom=6, extra=(), extend=True):
     """geojsonl -> out.pmtiles, deepest zoom lowered until under the limit."""
     out = pathlib.Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     for z in range(maxzoom, min_maxzoom - 1, -1):
         tmp = out.with_suffix(".tmp.pmtiles")
         sh("tippecanoe", "-q", "-o", tmp, "--force", "-l", layer, "-Z0", f"-z{z}", "--drop-densest-as-needed",
-           "--extend-zooms-if-still-dropping", "--detect-shared-borders", "--simplification=4", "-P", *extra, geojsonl)
+           *(["--extend-zooms-if-still-dropping"] if extend else []), "--detect-shared-borders", "--simplification=4", "-P", *extra, geojsonl)
         size = tmp.stat().st_size
         print(f"  {out.name} at zoom {z}: {size / 1e6:.1f} MB", flush=True)
         if size <= LIMIT:

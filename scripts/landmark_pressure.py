@@ -13,7 +13,7 @@ Inputs, all published:
 - LandMark's lands (Indigenous Lands, Community Lands and Indicative areas;
   352,884 outlines, CC BY-SA 4.0 under LandMark's terms), read from Global
   Forest Watch's copy (landmark_ip_lc_and_indicative_poly, newest version)
-  with every field, outlines simplified to about 200 m (finer than the 1 km
+  outlines simplified to about 200 m (finer than the 1 km
   maps they are laid on), read through its query service 1,000 at a time
   (it is not offered as a download).
 - Oakleaf et al. 2019's development potential indices (Figshare collection
@@ -60,6 +60,7 @@ DPIS = {  # Figshare article -> (code, group)
     7151063: ("CSP", "renewable energy"), 7151084: ("PV", "renewable energy"), 7151096: ("Wind", "renewable energy"), 7151087: ("Hydro", "renewable energy"),
 }
 GROUPS = ["agriculture", "mining", "oil and gas", "renewable energy"]
+KEEP = ["name", "identity", "category", "layer", "form_rec", "doc_status", "country", "iso_code", "landmark_id", "area_gis", "more_info"]
 SKIP = {"geom", "geom_wm", "gfw_geojson", "gfw_bbox", "gfw_geostore_id", "created_on", "updated_on", "g"}
 
 
@@ -196,7 +197,11 @@ def main():
                 hi = int((high[r0:r1, c0:c1] & inside).sum())
                 d = drv[r0:r1, c0:c1][inside]
                 by_group = [int(((d >> k) & 1).sum()) for k in range(len(GROUPS))]
-            p = {k: v for k, v in r.items() if v not in (None, "") and k != "gfw_fid"}
+            # The squares carry the land's name, who holds it, its kind, country,
+            # LandMark's record number and link, and the measures; with every
+            # LandMark field they came to 861 MB (25 December), past what one
+            # file may hold. Every field stays on the map's own LandMark row.
+            p = {k: r[k] for k in KEEP if r.get(k) not in (None, "")}
             p["1 km cells in the land"] = cells
             p["cells under high development pressure"] = hi
             if cells:
@@ -215,7 +220,7 @@ def main():
                 print(f"  {n:,} lands, {time.time() - t0:.0f} s", flush=True)
     print(f"LandMark pressure: {n:,} lands measured, {skipped} without an outline, {time.time() - t0:.0f} s", flush=True)
     OUT.mkdir(exist_ok=True)
-    z, size = bt.tile(lines, PM, "lands", maxzoom=10, min_maxzoom=5)
+    z, size = bt.tile(lines, PM, "lands", maxzoom=10, min_maxzoom=4, extend=False)
     countries = {k: {"lands": v["lands"], "cells_in_lands": v["cells"], "cells_under_high_pressure": v["high"],
                      "percent_under_high_pressure": round(100 * v["high"] / v["cells"], 1) if v["cells"] else None}
                  for k, v in by_country.items() if k}
