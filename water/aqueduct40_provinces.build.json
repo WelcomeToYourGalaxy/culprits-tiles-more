@@ -1,0 +1,10 @@
+{
+ "built": "2026-12-24T23:57:46+00:00",
+ "rankings": "https://files.wri.org/aqueduct/aqueduct-4-0-country-rankings.zip",
+ "outlines": "https://files.wri.org/aqueduct/aqueduct-4-0-water-risk-data.zip",
+ "provinces_ranked": 3297,
+ "provinces_drawn": 3297,
+ "maxzoom": 8,
+ "bytes": 80420868,
+ "ranked_but_no_outline": []
+}
