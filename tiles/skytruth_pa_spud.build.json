@@ -1,11 +1,11 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "34f783f4647507a57fe35c828843451500210ffa",
+ "from": "0c20f95079ebaabe4a79438b8ac4121ed9b52cd9",
  "row": "skytruth_pa_spud",
  "feed": "feed_5",
  "alerts_with_position": 18645,
  "no_position": 0,
- "bytes": 8347789,
+ "bytes": 8347790,
  "boxes": "skytruth/feed_5"
 }
