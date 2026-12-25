@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Plastic-covered greenhouses worldwide: see lib/greenhouses.py (pcg10). A fixed
-release, built once; GREENHOUSES_REBUILD=1 builds again. Writes
-shapes/greenhouses/pcg10*.pmtiles, pcg10.choices.json and pcg10.build.json."""
-import os, pathlib, sys
+"""Plastic-covered greenhouses worldwide (pcg10; lib/greenhouses.py). The map is
+built in four parts side by side (greenhouses_pcg10_1 to _4); this job only
+writes the chip that lists every part built so far
+(shapes/greenhouses/pcg10.choices.json), unless the whole map was already built
+in one piece."""
+import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "lib"))
 import greenhouses  # noqa: E402
 
 if __name__ == "__main__":
-    if pathlib.Path("shapes/greenhouses/pcg10.build.json").exists() and not os.environ.get("GREENHOUSES_REBUILD") and "--force" not in sys.argv:
-        print("pcg10 greenhouses: already built")
+    if pathlib.Path("shapes/greenhouses/pcg10.build.json").exists():
+        print("pcg10 greenhouses: built in one piece")
     else:
-        greenhouses.build("pcg10")
+        greenhouses.join("pcg10")

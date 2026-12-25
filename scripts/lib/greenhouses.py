@@ -38,10 +38,14 @@ SOURCES = {
 MAXZOOM = 13
 
 
-def build(which, out_dir="shapes/greenhouses", budget_min=150):
+def build(which, out_dir="shapes/greenhouses", budget_min=150, part=None, nparts=None):
+    """part/nparts: build only that share of the tiles (in file-name order), as
+    its own files, so a map too big for one job's time is made by several jobs
+    side by side; join() then lists every part's files in one chip."""
     s = SOURCES[which]
     out = pathlib.Path(out_dir)
-    stamp = out / f"{which}.build.json"
+    tag = which if part is None else f"{which}_p{part}"
+    stamp = out / f"{tag}.build.json"
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "rasterio", "pmtiles", "pillow", "numpy", "openpyxl"], check=True)
     import numpy as np
     import masktiles
@@ -61,7 +65,11 @@ def build(which, out_dir="shapes/greenhouses", budget_min=150):
     classes = [(1, s["colour"], "greenhouse (plastic-covered), anywhere under the map pixel")]
     sq = masktiles.Squares(MAXZOOM, classes)
     z = zipfile.ZipFile(arc)
-    tifs = [i for i in z.infolist() if i.filename.lower().endswith((".tif", ".tiff"))]
+    tifs = sorted((i for i in z.infolist() if i.filename.lower().endswith((".tif", ".tiff"))), key=lambda i: i.filename)
+    if part is not None:
+        k0, k1 = (part - 1) * len(tifs) // nparts, part * len(tifs) // nparts
+        tifs = tifs[k0:k1]
+        print(f"{tag}: tiles {k0 + 1} to {k1} in file-name order", flush=True)
     done = 0
     for i in tifs:
         if time.time() - t0 > budget_min * 60:
@@ -79,19 +87,40 @@ def build(which, out_dir="shapes/greenhouses", budget_min=150):
         if done % 100 == 0:
             print(f"  {which}: {done}/{len(tifs)} tiles, {len(sq.tiles):,} squares, {time.time() - t0:.0f} s", flush=True)
     out.mkdir(parents=True, exist_ok=True)
-    files, per_zoom = sq.write(out / which, s["attr"], s["title"])
+    files, per_zoom = sq.write(out / tag, s["attr"], s["title"])
     table = None
-    for x in extra:  # Global-PCG-10's own area table, kept whole beside the squares
+    for x in (extra if part in (None, 1) else []):  # Global-PCG-10's own area table, kept whole beside the squares
         dest = out / f"{which}_areas.xlsx"
         bt.download(x["download_url"], dest)
         table = dest.name
-    choices_path = out / f"{which}.choices.json"
-    choices_path.write_text(json.dumps({"choices": [masktiles.choice(s["year"], out, files, classes)]}, indent=1))
+    if part is None:
+        (out / f"{which}.choices.json").write_text(json.dumps({"choices": [masktiles.choice(s["year"], out, files, classes)]}, indent=1))
     px = sq.counts.get(1, 0)
     stamp.write_text(json.dumps({
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "source": url, "file": name,
-        "tiles_read": done, "greenhouse_pixels": px, "maxzoom": MAXZOOM, "files": files, "squares_per_zoom": per_zoom,
+        "tiles_read": done, "part": part, "parts": nparts, "greenhouse_pixels": px, "maxzoom": MAXZOOM, "files": files, "squares_per_zoom": per_zoom,
         "area_table": table,
         "about": "Every greenhouse pixel kept; at zoom 13 a map pixel is about 15 to 19 m; wider out a mark means some greenhouse in that square.",
     }, indent=1))
     print(f"{which}: {done} tiles, {px:,} greenhouse pixels, {files}, {time.time() - t0:.0f} s")
+
+
+def join(which, out_dir="shapes/greenhouses"):
+    """One chip listing the files of every part built so far (each part's build
+    file lists its own); says how many parts are in."""
+    import masktiles
+    out = pathlib.Path(out_dir)
+    s = SOURCES[which]
+    parts = sorted(out.glob(f"{which}_p*.build.json"), key=lambda p: int(p.stem.split("_p")[1].split(".")[0]))
+    if not parts:
+        print(f"{which}: no parts built yet")
+        return
+    files, n = [], None
+    for p in parts:
+        b = json.loads(p.read_text())
+        files += b["files"]
+        n = b.get("parts")
+    classes = [(1, s["colour"], "greenhouse (plastic-covered), anywhere under the map pixel")]
+    label = s["year"] + ("" if len(parts) == n else f" ({len(parts)} of {n} parts built so far)")
+    (out / f"{which}.choices.json").write_text(json.dumps({"choices": [masktiles.choice(label, out, files, classes)]}, indent=1))
+    print(f"{which}: chip lists {len(files)} files from {len(parts)} of {n} parts")
