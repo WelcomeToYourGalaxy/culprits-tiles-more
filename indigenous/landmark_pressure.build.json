@@ -1,10 +1,15 @@
 {
- "built": "2026-12-25T08:07:27+00:00",
+ "built": "2026-12-26T05:03:49+00:00",
+ "rev": 2,
  "landmark_version": "v20260617",
- "lands": 352882,
- "without_outline": 2,
+ "lands": 352884,
+ "outlines_read_square_by_square": [
+  352827,
+  352884
+ ],
+ "without_outline": 0,
  "maxzoom": 9,
- "bytes": 48691693,
+ "bytes": 61430852,
  "indices": {
   "Crop": "https://doi.org/10.6084/m9.figshare.7151069",
   "Bio": "https://doi.org/10.6084/m9.figshare.7151066",
