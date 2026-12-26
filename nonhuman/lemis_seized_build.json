@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T04:17:16+00:00",
+ "built": "2026-12-26T05:23:44+00:00",
  "source": "https://doi.org/10.5281/zenodo.3565869",
  "licence": "cc-by-4.0",
  "records": 5512706,
@@ -26,5 +26,23 @@
   "ZR",
   "ZZ",
   "non-standard value"
- ]
+ ],
+ "names_in_seized_records": {
+  "importer (us_co)": {
+   "withheld by the Service (privacy exemptions 6 and 7(C))": 4054,
+   "no name given": 34255,
+   "named, reads as a business or institution": 10549,
+   "named, no business mark (may be a private person; left in the source)": 4172,
+   "distinct names on the map": 3976,
+   "distinct names left in the source": 1717
+  },
+  "foreign sender (foreign_co)": {
+   "withheld by the Service (privacy exemptions 6 and 7(C))": 3573,
+   "no name given": 31627,
+   "named, reads as a business or institution": 11859,
+   "named, no business mark (may be a private person; left in the source)": 5971,
+   "distinct names on the map": 5454,
+   "distinct names left in the source": 2848
+  }
+ }
 }

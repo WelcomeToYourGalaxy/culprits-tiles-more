@@ -22,8 +22,16 @@ Two things are made from it, every seized record counted:
 Records LEMIS files under one of the Service's seven regions, or under an
 unknown port or country, are counted in nonhuman/lemis_seized_unplaced.json.
 
-Not copied onto the map: the importer's and the foreign sender's names
-(us_co, foreign_co). Many are private people; the names stay in the source.
+The importer's and the foreign sender's names (us_co, foreign_co), asked
+for by the owner on 25 December. The Service had already withheld 4,054 and
+3,573 of them under the privacy exemptions of the Freedom of Information Act
+("EXEMPTIONS 6 AND 7(C)"), but names of private people remain among the rest
+("ROBERTS, JAMES A"). So a name goes on the map only when it reads as a
+business or an institution: it carries a company form (Inc, LLC, Ltd, GmbH,
+S.A., PT, CV ...) or a word of trade or of an institution (Imports, Jewelers,
+Museum, University ...). Names with no such mark may be private people and
+stay in the source; how many records that is, is counted in the build file.
+Every name that passes is listed whole in nonhuman/lemis_seized_parties.json.
 
 A fixed release, built once (--force to rebuild; --file <csv> reads a copy
 already downloaded).
@@ -63,6 +71,27 @@ PORTS = {
 }
 # LEMIS country codes that are not the ISO two-letter code of the same place.
 CODES = {"XX": None, "UK": "GBR", "AN": "ANT", "ZR": "COD", "YU": "YUG", "CS": "SCG", "TP": "TLS", "XK": "XKX", "KV": "XKX"}
+
+
+# What marks a name as a business or an institution, not a private person.
+import re
+FORMS = (r"INC|INCORPORATED|LLC|L\.L\.C|LTD|LIMITED|CORP|CORPORATION|CO|COMPANY|LP|LLP|PLC|GMBH|AG|S\.?A|S\.?R\.?L|S\.?P\.?A|B\.?V|BVBA|N\.?V|PTY|PTE|PT|CV|"
+         r"SDN|BHD|KG|OY|AB|A/S|SAS|SARL|EIRL|LTDA|CIA|DE C\.?V|DBA|D/B/A|GROUP|HOLDINGS?|ENTERPRISES?|INDUSTR(?:Y|IES)|INTERNATIONAL|INTL|INT'L|ASSOCIATES")
+WORDS_ = (r"UNIVERSITY|UNIVERSIDAD|MUSEUM|MUSEO|ZOO|ZOOLOGICAL|AQUARIUMS?|INSTITUTE|INSTITUTO|CENT(?:ER|RE)|LABORATOR(?:Y|IES)|LABS?|SCIENCES?|RESEARCH|"
+          r"DEPARTMENT|DEPT|COLLEGE|FOUNDATION|SOCIETY|ASSOCIATION|HOSPITAL|HOTEL|IMPORTS?|EXPORTS?|IMPORTERS?|EXPORTERS?|TRADING|TRADERS?|TRADE|SHOP|STORES?|"
+          r"MARKET|GALLERY|JEWELRY|JEWELERS?|JEWELLERY|JEWELS|WATCH(?:ES)?|FURS?|LEATHER|SHOES|BOOTS|FOOTWEAR|FASHIONS?|APPAREL|DESIGNS?|BOUTIQUE|GIFTS|CRAFTS|"
+          r"ARTS|ANTIQUES|AUCTIONS?|SAFARIS?|TAXIDERMY|OUTFITTERS|HUNTS|HUNTING|RANCH|FARMS?|FISH|FISHERIES|AQUATICS|MARINE|SEAFOODS?|CORALS?|REPTILES|PETS?|"
+          r"EXOTICS?|TROPICALS?|WILDLIFE|PRODUCTS|SUPPLY|SUPPLIES|MANUFACTUR(?:ING|ERS?|Y)|MFG|FACTORY|WORKS|SERVICES?|LOGISTICS|EXPRESS|FEDEX|DHL|UPS|CARGO|"
+          r"SHIPPING|FREIGHT|AIRLINES?|PHARMA\w*|MEDICINES?|HERBS|FOODS?|RESTAURANT|CAFE|BILLIARDS|CUES|MUSIC|RECORDS|INSTRUMENTS|PIANOS?|GUITARS?|COSMETICS|"
+          r"BEAUTY|STUDIOS?|DISTRIBUT(?:ION|ORS?)|WHOLESALE|OUTLET|EMPORIUM|COLLECTIONS?|CREATIONS|BANK|AGENCY|MINISTRY|GOVERNMENT|NATIONAL|TEXTILES?|"
+          r"PACKAGING|ELECTRONICS|TECHNOLOG(?:Y|IES)|SYSTEMS|SOLUTIONS|VENTURES|PARTNERS|BROTHERS|BROS|SONS")
+MARK = re.compile(r"(?<![A-Z])(?:" + FORMS + "|" + WORDS_ + r")(?![A-Z])")
+NOT_NAMES = {"NA", "", "SELF", "UNKNOWN", "NONE", "N/A", "non-standard value"}
+WITHHELD = "EXEMPTIONS 6 AND 7(C)"
+
+
+def business(name):
+    return bool(MARK.search(name.upper()))
 
 
 def get_json(url):
@@ -112,8 +141,14 @@ def main():
             return None
 
     P = defaultdict(lambda: {"disp": Counter(), "ships": set(), "year": Counter(), "taxa": Counter(), "what": Counter(),
-                             "form": Counter(), "from": Counter(), "origin": Counter(), "refused": 0})
-    C = defaultdict(lambda: {"origin": 0, "from": 0, "oy": Counter(), "fy": Counter(), "taxa": Counter(), "what": Counter(), "ports": Counter()})
+                             "form": Counter(), "from": Counter(), "origin": Counter(), "refused": 0,
+                             "us": Counter(), "foreign": Counter()})
+    C = defaultdict(lambda: {"origin": 0, "from": 0, "oy": Counter(), "fy": Counter(), "taxa": Counter(), "what": Counter(), "ports": Counter(), "senders": Counter()})
+    party = {"us": defaultdict(lambda: {"n": 0, "ships": set(), "ports": Counter(), "years": Counter(), "countries": Counter(), "what": Counter()}),
+             "foreign": defaultdict(lambda: {"n": 0, "ships": set(), "ports": Counter(), "years": Counter(), "countries": Counter(), "what": Counter()})}
+    names = {k: {"withheld by the Service (privacy exemptions 6 and 7(C))": 0, "no name given": 0, "named, reads as a business or institution": 0,
+                 "named, no business mark (may be a private person; left in the source)": 0} for k in ("us", "foreign")}
+    kept_out = {"us": set(), "foreign": set()}
     total = seized = 0
     ships = set()
     csv.field_size_limit(1 << 30)
@@ -132,6 +167,23 @@ def main():
             what = (r["generic_name"] if r["generic_name"] not in ("NA", "") else r["genus"]).strip().lower() or "not named"
             p["year"][y] += 1; p["taxa"][r["taxa"]] += 1; p["what"][what] += 1
             p["form"][r["description"]] += 1; p["from"][r["country_imp_exp"]] += 1; p["origin"][r["country_origin"]] += 1
+            for col, k in (("us_co", "us"), ("foreign_co", "foreign")):
+                nm = " ".join(r[col].split())
+                if nm == WITHHELD:
+                    names[k]["withheld by the Service (privacy exemptions 6 and 7(C))"] += 1
+                elif nm in NOT_NAMES or nm.upper() in NOT_NAMES:
+                    names[k]["no name given"] += 1
+                elif business(nm):
+                    names[k]["named, reads as a business or institution"] += 1
+                    p[k][nm] += 1
+                    a = party[k][nm]
+                    a["n"] += 1; a["ships"].add(r["control_number"]); a["ports"][port] += 1; a["years"][y] += 1
+                    a["countries"][r["country_imp_exp"]] += 1; a["what"][what] += 1
+                    if k == "foreign":
+                        C[r["country_imp_exp"]]["senders"][nm] += 1
+                else:
+                    names[k]["named, no business mark (may be a private person; left in the source)"] += 1
+                    kept_out[k].add(nm)
             for code, k, ky in ((r["country_origin"], "origin", "oy"), (r["country_imp_exp"], "from", "fy")):
                 c = C[code]
                 c[k] += 1; c[ky][y] += 1
@@ -171,6 +223,10 @@ def main():
             "seized, shipped from": top(p["from"], 15, cname),
             "seized, country of origin": top(p["origin"], 15, cname),
         }
+        if p["us"]:
+            props["seized, importers named most often (businesses and institutions)"] = top(p["us"], 20)
+        if p["foreign"]:
+            props["seized, foreign senders named most often (businesses and institutions)"] = top(p["foreign"], 20)
         at = cache.get(code, {})
         if "lon" in at:
             props["placed at"] = at["found"]
@@ -188,7 +244,8 @@ def main():
                     f"seized records shipped from here: {years(c['fy'])}" if c["from"] else "",
                     f"originating here, by kind of wildlife: {top(c['taxa'], 20)}" if c["origin"] else "",
                     f"originating here, seized most often: {top(c['what'], 20)}" if c["origin"] else "",
-                    f"originating here, seized at: {top(c['ports'], 12, words['port'])}" if c["origin"] else "") if x)}
+                    f"originating here, seized at: {top(c['ports'], 12, words['port'])}" if c["origin"] else "",
+                    f"shipped from here, senders named most often (businesses and institutions): {top(c['senders'], 20)}" if c["senders"] else "") if x)}
         if iso and iso not in countries:
             countries[iso] = rec_
         else:
@@ -199,12 +256,21 @@ def main():
     (OUT / "lemis_seized_ports.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}, ensure_ascii=False, separators=(",", ":")))
     (OUT / "lemis_seized_countries.json").write_text(json.dumps(countries, ensure_ascii=False, separators=(",", ":")))
     (OUT / "lemis_seized_unplaced.json").write_text(json.dumps({"ports": unplaced, "countries": no_country}, ensure_ascii=False, indent=1))
+    listing = {}
+    for k, label in (("us", "importers"), ("foreign", "foreign senders")):
+        listing[label] = [{"name": nm, "seized records": a["n"], "shipments": len(a["ships"]),
+                           "ports": top(a["ports"], 99, words["port"]), "years": years(a["years"]),
+                           "shipped from": top(a["countries"], 99, cname), "what": top(a["what"], 99)}
+                          for nm, a in sorted(party[k].items(), key=lambda kv: (-kv[1]["n"], kv[0]))]
+    (OUT / "lemis_seized_parties.json").write_text(json.dumps(listing, ensure_ascii=False, separators=(",", ":")))
     STAMP.write_text(json.dumps({
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "source": "https://doi.org/10.5281/zenodo.3565869",
         "licence": (rec["metadata"].get("license") or {}).get("id"), "records": total, "seized_records": seized,
         "seized_shipments": len(ships), "ports_on_the_map": len(feats), "seized_at_ports_on_the_map": sum(f["properties"]["records seized, 2000 to 2014"] for f in feats),
         "ports_not_placed": [u["port as LEMIS names it"] for u in unplaced], "countries": len(countries),
         "country_codes_not_placed": [u["LEMIS code"] for u in no_country],
+        "names_in_seized_records": {"importer (us_co)": names["us"] | {"distinct names on the map": len(party["us"]), "distinct names left in the source": len(kept_out["us"])},
+                                    "foreign sender (foreign_co)": names["foreign"] | {"distinct names on the map": len(party["foreign"]), "distinct names left in the source": len(kept_out["foreign"])}},
     }, indent=1, ensure_ascii=False))
     print(f"LEMIS seizures: {len(feats)} ports on the map, {len(unplaced)} kept apart; {len(countries)} countries, {len(no_country)} codes kept apart.")
 
