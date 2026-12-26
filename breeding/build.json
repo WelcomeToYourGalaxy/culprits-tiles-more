@@ -1,28 +1,20 @@
 {
- "date": "2026-12-25",
- "zoos_kml": {
-  "placemarks": 10451,
-  "named_like_aquariums": 882
- },
- "failed": [
-  "breeding: no Overpass instance answered (HTTP Error 429: Too Many Requests)",
-  "zoos: no Overpass instance answered (HTTP Error 429: Too Many Requests)"
- ],
+ "date": "2026-12-26",
  "breeding": {
-  "places": 8837,
+  "places": 8888,
   "kinds": {
-   "breeding cow": 2180,
-   "breeding poultry": 1600,
-   "breeding pig": 1456,
-   "breeding chicken": 1185,
-   "breeding horse": 752,
-   "breeding dog": 368,
-   "breeding fish": 132,
-   "breeding gamecock": 126,
-   "breeding sheep": 103,
+   "breeding cow": 2183,
+   "breeding poultry": 1601,
+   "breeding pig": 1485,
+   "breeding chicken": 1189,
+   "breeding horse": 755,
+   "breeding dog": 373,
+   "breeding fish": 130,
+   "breeding gamecock": 127,
+   "breeding sheep": 104,
    "breeding goat": 99,
-   "breeding cat": 55,
-   "breeding rabbit": 46,
+   "breeding cat": 56,
+   "breeding rabbit": 47,
    "breeding alpaca": 41,
    "breeding bird": 34,
    "breeding birds": 33,
@@ -30,12 +22,12 @@
    "breeding mink": 25,
    "breeding deer": 23,
    "breeding donkey": 17,
-   "breeding snail": 16,
+   "breeding snail": 17,
    "breeding pigeon": 12,
    "breeding cattle": 11,
    "breeding yes": 11,
-   "breeding goose": 10,
    "breeding turkey": 9,
+   "breeding goose": 9,
    "breeding duck": 9,
    "breeding ostrich": 9,
    "breeding beehive": 9,
@@ -50,7 +42,7 @@
    "breeding dog;cat": 6,
    "breeding bull": 6,
    "breeding sheep;goat": 6,
-   "breeding lama": 5,
+   "breeding lama": 6,
    "breeding crocodile": 4,
    "breeding buffalo": 4,
    "breeding alpaka": 4,
@@ -96,6 +88,7 @@
    "breeding goat;sheep;bird": 2,
    "breeding mooton": 2,
    "breeding carabao": 2,
+   "breeding sheep;cattle": 2,
    "breeding horse;cow;cattle;mini_highlands": 1,
    "breeding mice;rats": 1,
    "breeding Alpaca": 1,
@@ -235,6 +228,7 @@
    "breeding poul": 1,
    "breeding squirrel": 1,
    "breeding chat;race_maine_coon": 1,
+   "breeding dogs *": 1,
    "breeding cattle;poultry;sheep": 1,
    "breeding Spanfacki": 1,
    "breeding parrots": 1,
@@ -301,6 +295,7 @@
    "breeding pig;bees": 1,
    "breeding cow;poultry;chicken": 1,
    "breeding sturgeon": 1,
+   "breeding pigeons": 1,
    "breeding lamb;sheep": 1,
    "breeding بره_و_گوسفند": 1,
    "breeding bird;pidgeon": 1,
@@ -340,21 +335,19 @@
    "breeding water_deer": 1,
    "breeding game_cock": 1,
    "breeding livestock": 1,
-   "breeding sheep;cattle": 1,
    "breeding crane": 1,
    "breeding turtle;dove": 1,
    "breeding koala": 1
-  },
-  "kept_from": "2026-12-24"
+  }
  },
  "zoos": {
   "places": 11104,
   "kinds": {
    "zoo": 5270,
    "petting zoo": 2140,
-   "aquarium": 1770,
-   "wildlife park": 648,
-   "enclosure": 530,
+   "aquarium": 1772,
+   "wildlife park": 647,
+   "enclosure": 529,
    "aviary": 284,
    "safari park": 120,
    "birds": 90,
@@ -392,7 +385,10 @@
    "rabbit": 1,
    "farm animals": 1,
    "birds;butterfly": 1
-  },
-  "kept_from": "2026-12-24"
+  }
+ },
+ "zoos_kml": {
+  "placemarks": 10451,
+  "named_like_aquariums": 882
  }
 }
