@@ -1,0 +1,183 @@
+{
+ "ports": [
+  {
+   "name": "Region 1",
+   "port as LEMIS names it": "Region 1",
+   "records seized, 2000 to 2014": 116,
+   "shipments with a seizure": 63,
+   "all records declared at this port": 19661,
+   "what became of them": "cleared 19,442; seized 116; abandoned 88; re-exported 15",
+   "seized, by year": "2000 10, 2001 2, 2002 8, 2003 1, 2004 2, 2005 8, 2006 18, 2007 12, 2008 12, 2009 14, 2010 8, 2011 7, 2012 11, 2014 3",
+   "seized, by kind of wildlife": "bird 47; mammal 34; shell 11; reptile 10; fish 5; coral 4; insect 3; echinoderms 2",
+   "seized most often": "eagle 15; bear 13; hawk 5; goose 5; iguana 4; owl 4; coral 4; shell 3; heron 3; owls 3; clam 3; butterfly 2; bonytongue 2; seal 2; whale 2; deer 2; sea turtle 2; walrus 2; macaw 2; raven 2; and 32 more",
+   "seized, in what form": "Feathers 34; Dead animal (whole animal) 10; Live specimens (live animals or plants) 10; Medicinal part or product 9; Skin (substantially whole, including tinga frames) 6; Shell (mollusc, raw or unworked) 6; Meat 5; Skull 4; Coral (raw or unworked, excluding live or coral rock) 4; Bone product or carving 3; Unspecified 3; Ivory carvings 3; and 12 more",
+   "seized, shipped from": "Canada 76; Mexico 20; China 13; Thailand 3; Philippines 1; South Africa 1; Switzerland 1; Japan 1",
+   "seized, country of origin": "Canada 39; Unknown 25; Mexico 19; China 13; United States 12; Thailand 3; Philippines 1; Switzerland 1; Ghana 1; United Kingdom 1; Kenya 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 2",
+   "port as LEMIS names it": "Region 2",
+   "records seized, 2000 to 2014": 31,
+   "shipments with a seizure": 23,
+   "all records declared at this port": 449,
+   "what became of them": "cleared 248; abandoned 170; seized 31",
+   "seized, by year": "2000 1, 2002 5, 2003 14, 2004 2, 2005 1, 2006 2, 2007 6",
+   "seized, by kind of wildlife": "amphibian 11; mammal 8; bird 4; reptile 3; shell 3; other 1; insect 1",
+   "seized most often": "amphibians 8; toad 3; caiman 2; ostriches 2; bobcat 2; cowrie 2; parrot 1; none 1; insects 1; badger 1; quails 1; molluscs 1; deer 1; antelope,goats,etc 1; colobus 1; genet 1; hippopotamus 1; python 1",
+   "seized, in what form": "Trophy (all the parts of one animal) 13; Skin piece (raw or tanned including scraps) 4; Shoe (including boots) 2; Shell (mollusc, raw or unworked) 2; Live specimens (live animals or plants) 1; Unspecified 1; Dead animal (whole animal) 1; Garment (excluding shoe or trim) 1; Skull 1; Skin (substantially whole, including tinga frames) 1; Egg (whole dead or blown excluding caviar) 1; Shell product (mollusc or turtle) 1; and 2 more",
+   "seized, shipped from": "Mexico 22; Democratic Republic of the Congo 6; Indonesia 2; Philippines 1",
+   "seized, country of origin": "Mexico 22; Democratic Republic of the Congo 6; Indonesia 2; Philippines 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 3",
+   "port as LEMIS names it": "Region 3",
+   "records seized, 2000 to 2014": 30,
+   "shipments with a seizure": 18,
+   "all records declared at this port": 1953,
+   "what became of them": "cleared 1,896; seized 30; abandoned 20; re-exported 7",
+   "seized, by year": "2000 2, 2002 2, 2003 4, 2004 1, 2005 2, 2007 4, 2008 2, 2010 11, 2012 1, 2013 1",
+   "seized, by kind of wildlife": "bird 12; mammal 9; reptile 6; insect 2; spider 1",
+   "seized most often": "teal 4; mallard 3; caribou 2; owl 2; deer 2; walrus 2; sea turtle 2; wigeon 2; alligator 1; all insects 1; moth 1; elk 1; whale 1; scorpion 1; crocodile 1; monitor 1; duck 1; turtle 1; primates 1",
+   "seized, in what form": "Meat 12; Dead animal (whole animal) 4; Horn (substantially whole including antlers) 2; Leather product (small manufactured including belt, wallet, watchband) 2; Trophy (all the parts of one animal) 2; Foot 1; Feathers 1; Teeth (excluding tusk) 1; Tusks (substantially whole tusks, worked or not) 1; Ivory carvings 1; Carapaces (raw or unworked) 1; Scale (turtle, other reptile, fish, pangolin) 1; and 1 more",
+   "seized, shipped from": "Canada 18; United Kingdom 3; Madagascar 2; Argentina 2; Monaco 1; Dominican Republic 1; Gambia 1; Jamaica 1; Senegal 1",
+   "seized, country of origin": "Canada 17; Madagascar 2; Argentina 2; Unknown 2; United States 1; China 1; Sweden 1; Thailand 1; Dominican Republic 1; Gambia 1; Jamaica 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 4",
+   "port as LEMIS names it": "Region 4",
+   "records seized, 2000 to 2014": 151,
+   "shipments with a seizure": 79,
+   "all records declared at this port": 1097,
+   "what became of them": "cleared 922; seized 151; abandoned 18; re-exported 6",
+   "seized, by year": "2004 28, 2005 3, 2006 14, 2007 4, 2009 24, 2010 18, 2011 31, 2012 5, 2013 20, 2014 4",
+   "seized, by kind of wildlife": "shell 40; reptile 34; mammal 32; coral 14; bird 8; fish 8; insect 5; other 3; echinoderms 2; crustacean 2; plant 2; spider 1",
+   "seized most often": "conch 16; coral 14; sea turtle 12; elephant 11; molluscs 9; clam 8; deer 6; python 5; elephants 5; caiman 5; ostrich 4; shell 3; butterflies 3; mammals 2; antelope,goats,etc 2; sturgeon 2; non-cites 2; sharks 2; crustaceans 2; owl 2; and 33 more",
+   "seized, in what form": "Shell (mollusc, raw or unworked) 22; Meat 16; Leather product (small manufactured including belt, wallet, watchband) 14; Dead animal (whole animal) 14; Shell product (mollusc or turtle) 13; Ivory carvings 13; Shoe (including boots) 10; Coral (raw or unworked, excluding live or coral rock) 9; Live specimens (live animals or plants) 4; Leather product (large manufactured including briefcase, suitcase, furniture) 4; Horn (substantially whole including antlers) 4; Skull 4; and 17 more",
+   "seized, shipped from": "United Kingdom 33; Mexico 18; Bahamas 13; Haiti 10; Belgium 8; Nigeria 6; Vietnam 6; France 6; Denmark 5; New Zealand 5; China 5; South Africa 4; Unknown 4; Turkey 4; Costa Rica 3; and 14 more",
+   "seized, country of origin": "Unknown 64; Mexico 18; United Kingdom 16; Bahamas 10; Nigeria 6; Vietnam 6; South Africa 4; Turkey 4; Cayman Islands 2; Spain 2; United States 2; Various 2; China 2; Hong Kong 2; Venezuela 1; and 10 more",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 5",
+   "port as LEMIS names it": "Region 5",
+   "records seized, 2000 to 2014": 100,
+   "shipments with a seizure": 74,
+   "all records declared at this port": 5784,
+   "what became of them": "cleared 5,666; seized 100; abandoned 13; re-exported 5",
+   "seized, by year": "2001 5, 2002 14, 2003 12, 2004 21, 2005 14, 2006 6, 2007 2, 2008 3, 2009 8, 2010 5, 2011 3, 2012 5, 2013 1, 2014 1",
+   "seized, by kind of wildlife": "mammal 70; bird 12; reptile 5; fish 4; insect 3; coral 3; spider 1; NA 1; shell 1",
+   "seized most often": "bear 16; moose 15; caribou 9; eagle 6; deer 6; seals, sea lions 5; elephant 4; coral 3; sea turtle 2; all cetaceans 2; trout 2; sturgeon 2; python 2; seal 2; butterfly 2; turtle 1; blesbok 1; fox 1; hawk 1; owl 1; and 17 more",
+   "seized, in what form": "Horn (substantially whole including antlers) 24; Dead animal (whole animal) 10; Feathers 10; Bones (including jaws, but not skulls) 8; Trophy (all the parts of one animal) 7; Meat 7; Garment (excluding shoe or trim) 4; Foot 3; Coral (raw or unworked, excluding live or coral rock) 3; Shell product (mollusc or turtle) 2; Skull 2; Teeth (excluding tusk) 2; and 15 more",
+   "seized, shipped from": "Canada 79; China 4; Jamaica 3; Zimbabwe 2; Nigeria 2; Dominican Republic 1; Mexico 1; South Africa 1; Saudi Arabia 1; Sierra Leone 1; Zambia 1; Philippines 1; Belgium 1; Unknown 1; Turkey 1",
+   "seized, country of origin": "Canada 73; Unknown 13; China 3; Jamaica 3; United States 2; Nigeria 2; Dominican Republic 1; South Africa 1; Zambia 1; Philippines 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 6",
+   "port as LEMIS names it": "Region 6",
+   "records seized, 2000 to 2014": 477,
+   "shipments with a seizure": 359,
+   "all records declared at this port": 30848,
+   "what became of them": "cleared 30,115; seized 477; abandoned 181; re-exported 75",
+   "seized, by year": "2000 45, 2001 53, 2002 42, 2003 73, 2004 40, 2005 42, 2006 61, 2007 18, 2008 20, 2009 13, 2010 11, 2011 6, 2012 10, 2013 32, 2014 11",
+   "seized, by kind of wildlife": "mammal 190; bird 178; fish 93; shell 7; reptile 3; plant 2; other 1; NA 1; crustacean 1; coral 1",
+   "seized most often": "deer 72; fish 57; ducks,geese 49; bear 39; elk 26; walleye 26; goose 22; moose 21; mallard 15; grouse 15; partridge 15; eagle 12; birds 6; owl 6; pike 6; caribou 5; whales 5; shell 5; duck 4; hawk 4; and 45 more",
+   "seized, in what form": "Meat 218; Horn (substantially whole including antlers) 57; Trophy (all the parts of one animal) 54; Feathers 39; Skull 30; Dead animal (whole animal) 24; Skin (substantially whole, including tinga frames) 15; Unspecified 6; Teeth (excluding tusk) 5; Claw (including talon) 4; Leather product (small manufactured including belt, wallet, watchband) 3; Jewelry (other than ivory jewelry) 3; and 13 more",
+   "seized, shipped from": "Canada 464; Kenya 7; Mexico 3; Unknown 2; Croatia 1",
+   "seized, country of origin": "Canada 427; United States 34; Kenya 7; Unknown 4; Mexico 3; Croatia 1; Australia 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Region 7",
+   "port as LEMIS names it": "Region 7",
+   "records seized, 2000 to 2014": 11,
+   "shipments with a seizure": 6,
+   "all records declared at this port": 2147,
+   "what became of them": "cleared 2,117; abandoned 17; seized 11; re-exported 2",
+   "seized, by year": "2001 2, 2010 1, 2011 7, 2013 1",
+   "seized, by kind of wildlife": "mammal 9; bird 2",
+   "seized most often": "bear 7; eagle 2; seal 1; all cetaceans 1",
+   "seized, in what form": "Feathers 2; Skull 2; Shoe (including boots) 1; Unspecified 1; Skin (substantially whole, including tinga frames) 1; Foot 1; Claw (including talon) 1; Teeth (excluding tusk) 1; Rugs (rugs if made from one skin only) 1",
+   "seized, shipped from": "Canada 10; Russian Federation 1",
+   "seized, country of origin": "United States 8; Canada 1; Russian Federation 1; Unknown 1",
+   "why not on the map": "one of the Service's seven regions, not a port"
+  },
+  {
+   "name": "Unknown",
+   "port as LEMIS names it": "Unknown",
+   "records seized, 2000 to 2014": 16,
+   "shipments with a seizure": 4,
+   "all records declared at this port": 972,
+   "what became of them": "cleared 955; seized 16; re-exported 1",
+   "seized, by year": "2000 6, 2002 1, 2008 9",
+   "seized, by kind of wildlife": "bird 6; fish 5; reptile 5",
+   "seized most often": "ostrich 5; stingray 4; caiman 3; eel 1; python 1; lizard 1; finch 1",
+   "seized, in what form": "Shoe (including boots) 10; Leather product (small manufactured including belt, wallet, watchband) 4; Live specimens (live animals or plants) 1; Skin piece (raw or tanned including scraps) 1",
+   "seized, shipped from": "Mexico 16",
+   "seized, country of origin": "Unknown 9; Mexico 7",
+   "why not on the map": "LEMIS gives no port"
+  },
+  {
+   "name": "non-standard value",
+   "port as LEMIS names it": "non-standard value",
+   "records seized, 2000 to 2014": 20,
+   "shipments with a seizure": 13,
+   "all records declared at this port": 284,
+   "what became of them": "cleared 263; seized 20; abandoned 1",
+   "seized, by year": "2000 7, 2001 2, 2002 1, 2003 6, 2004 2, 2005 1, 2006 1",
+   "seized, by kind of wildlife": "bird 5; shell 5; reptile 4; fish 4; mammal 2",
+   "seized most often": "all live tropical fish 3; conch 2; shell 2; dove 2; sea turtle 2; elephant 2; ostrich 1; cowrie 1; amazon 1; caiman 1; stingray 1; iguana 1; eagle 1",
+   "seized, in what form": "Shell (mollusc, raw or unworked) 6; Live specimens (live animals or plants) 4; Shoe (including boots) 3; Dead animal (whole animal) 2; Garment (excluding shoe or trim) 1; Meat 1; Ivory jewelry 1; Ivory carvings 1; Claw (including talon) 1",
+   "seized, shipped from": "Mexico 17; Nigeria 2; Dominican Republic 1",
+   "seized, country of origin": "Mexico 16; Nigeria 2; Unknown 1; Dominican Republic 1",
+   "why not on the map": "LEMIS gives no port"
+  }
+ ],
+ "countries": [
+  {
+   "name": "Pacific Islands (Trust Territory)",
+   "seized records, wildlife originated here": 14,
+   "seized records, shipped from here": 15,
+   "every_year": "seized records whose wildlife originated here: 2000 11, 2001 3 | seized records shipped from here: 2000 11, 2001 3, 2003 1 | originating here, by kind of wildlife: shell 6; coral 5; reptile 2; crustacean 1 | originating here, seized most often: clam 6; coral 5; sea turtle 2; crustaceans 1 | originating here, seized at: Honolulu 13; Agana 1",
+   "LEMIS code": "PC"
+  },
+  {
+   "name": "Various",
+   "seized records, wildlife originated here": 20,
+   "seized records, shipped from here": 0,
+   "every_year": "seized records whose wildlife originated here: 2003 2, 2004 2, 2006 3, 2009 2, 2010 3, 2011 3, 2013 4, 2014 1 | originating here, by kind of wildlife: shell 6; mammal 6; insect 4; reptile 2; NA 1; coral 1 | originating here, seized most often: molluscs 5; butterflies 3; elephant 2; na 1; coral 1; insects 1; rhinoceros 1; macaque 1; cowrie 1; mammoth 1; walrus 1; caiman 1; python 1 | originating here, seized at: Anchorage 5; Boston 2; Region 4 2; Louisville 2; Atlanta 2; New York 2; Chicago 1; Tampa 1; Norfolk 1; Los Angeles 1; Newark 1",
+   "LEMIS code": "VS"
+  },
+  {
+   "name": "Unknown",
+   "seized records, wildlife originated here": 16043,
+   "seized records, shipped from here": 1746,
+   "every_year": "seized records whose wildlife originated here: 2000 764, 2001 603, 2002 885, 2003 872, 2004 1,057, 2005 1,196, 2006 1,398, 2007 1,593, 2008 1,181, 2009 1,191, 2010 1,039, 2011 1,099, 2012 1,236, 2013 1,088, 2014 841 | seized records shipped from here: 2000 153, 2001 113, 2002 100, 2003 114, 2004 79, 2005 105, 2006 337, 2007 244, 2008 137, 2009 75, 2010 85, 2011 47, 2012 50, 2013 63, 2014 44 | originating here, by kind of wildlife: reptile 5,471; mammal 4,971; bird 1,491; shell 1,350; fish 1,183; coral 626; plant 509; insect 208; spider 47; other 47; amphibian 45; echinoderms 37; NA 36; crustacean 20; annelid 2 | originating here, seized most often: crocodile 909; sea turtle 785; caiman 730; python 629; deer 620; coral 586; ostrich 568; molluscs 515; elephant 483; all elephants 449; crocodiles 415; seahorse 404; monitor 318; leopard 315; saiga 309; sturgeon 308; bear 308; shell 277; oyster 271; agarwood 263; and 530 more | originating here, seized at: San Francisco 3,178; El Paso 2,982; Anchorage 2,220; New York 1,333; Honolulu 790; Louisville 572; Dallas/Fort Worth 506; Houston 494; Miami 484; Memphis 465; Dulles Int'l Airport 438; Newark 385; and 49 more",
+   "LEMIS code": "XX"
+  },
+  {
+   "name": "Zaire",
+   "seized records, wildlife originated here": 1,
+   "seized records, shipped from here": 2,
+   "every_year": "seized records whose wildlife originated here: 2000 1 | seized records shipped from here: 2000 1, 2003 1 | originating here, by kind of wildlife: bird 1 | originating here, seized most often: parrot 1 | originating here, seized at: Newark 1",
+   "LEMIS code": "ZR"
+  },
+  {
+   "name": "High Seas",
+   "seized records, wildlife originated here": 8,
+   "seized records, shipped from here": 3,
+   "every_year": "seized records whose wildlife originated here: 2006 1, 2009 1, 2010 1, 2012 1, 2013 3, 2014 1 | seized records shipped from here: 2010 3 | originating here, by kind of wildlife: mammal 6; reptile 1; fish 1 | originating here, seized most often: all cetaceans 3; whale 1; sea turtle 1; whales 1; sharks 1; seals, sea lions 1 | originating here, seized at: San Diego/San Ysidro 4; Louisville 2; New York 1; San Francisco 1",
+   "LEMIS code": "ZZ"
+  },
+  {
+   "name": "non-standard value",
+   "seized records, wildlife originated here": 10,
+   "seized records, shipped from here": 11,
+   "every_year": "seized records whose wildlife originated here: 2006 10 | seized records shipped from here: 2005 1, 2006 10 | originating here, by kind of wildlife: bird 10 | originating here, seized most often: storm-petrel 4; petrel 2; booby 2; shearwater 2 | originating here, seized at: San Diego/San Ysidro 10",
+   "LEMIS code": "non-standard value"
+  }
+ ]
+}

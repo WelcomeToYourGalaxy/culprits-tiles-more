@@ -1,0 +1,386 @@
+{
+ "AG": {
+  "asked": "Hagåtña, Guam",
+  "lon": 144.7516191,
+  "lat": 13.4748148,
+  "found": "Hagåtña, Hagåtña Municipality, Guam, United States"
+ },
+ "AL": {
+  "asked": "Alcan Border, Alaska, USA",
+  "lon": -141.1418903,
+  "lat": 62.66607,
+  "found": "Alcan Border, Unorganized Borough, Alaska, United States"
+ },
+ "AN": {
+  "asked": "Anchorage, Alaska, USA",
+  "lon": -149.894852,
+  "lat": 61.2163129,
+  "found": "Anchorage, Alaska, United States"
+ },
+ "AT": {
+  "asked": "Atlanta, Georgia, USA",
+  "lon": -84.3898151,
+  "lat": 33.7544657,
+  "found": "Atlanta, Fulton County, Georgia, United States"
+ },
+ "BA": {
+  "asked": "Baltimore, Maryland, USA",
+  "lon": -76.610759,
+  "lat": 39.2908816,
+  "found": "Baltimore, Maryland, United States"
+ },
+ "BL": {
+  "asked": "Blaine, Washington, USA",
+  "lon": -122.743575,
+  "lat": 48.9881108,
+  "found": "Blaine, Whatcom County, Washington, 98231, United States"
+ },
+ "BN": {
+  "asked": "Buffalo, New York, USA",
+  "lon": -78.8781493,
+  "lat": 42.8864163,
+  "found": "Buffalo, Erie County, New York, United States"
+ },
+ "BO": {
+  "asked": "Boston, Massachusetts, USA",
+  "lon": -71.0578303,
+  "lat": 42.3588336,
+  "found": "Boston, Suffolk County, Massachusetts, United States"
+ },
+ "BV": {
+  "asked": "Brownsville, Texas, USA",
+  "lon": -97.4981698,
+  "lat": 25.9024289,
+  "found": "Brownsville, Cameron County, Texas, United States"
+ },
+ "CA": {
+  "asked": "Calais, Maine, USA",
+  "lon": -67.2781391,
+  "lat": 45.1890175,
+  "found": "Calais, Washington County, Maine, 04619, United States"
+ },
+ "CH": {
+  "asked": "Chicago, Illinois, USA",
+  "lon": -87.6244212,
+  "lat": 41.8755616,
+  "found": "Chicago, South Chicago Township, Cook County, Illinois, United States"
+ },
+ "CL": {
+  "asked": "Cleveland, Ohio, USA",
+  "lon": -81.6936772,
+  "lat": 41.4996574,
+  "found": "Cleveland, Cuyahoga County, Ohio, United States"
+ },
+ "CP": {
+  "asked": "Champlain, New York, USA",
+  "lon": -73.446693,
+  "lat": 44.986656,
+  "found": "Village of Champlain, Town of Champlain, Clinton County, New York, United States"
+ },
+ "CX": {
+  "asked": "Calexico, California, USA",
+  "lon": -115.4986671,
+  "lat": 32.666667,
+  "found": "Calexico, Imperial County, California, 92231, United States"
+ },
+ "DE": {
+  "asked": "Detroit, Michigan, USA",
+  "lon": -83.0466403,
+  "lat": 42.3315509,
+  "found": "Detroit, Wayne County, Michigan, United States"
+ },
+ "DF": {
+  "asked": "Dallas/Fort Worth International Airport, Texas, USA",
+  "lon": -97.0458529,
+  "lat": 32.8962047,
+  "found": "Dallas/Fort Worth International Airport, 2400, Aviation Drive, Dallas, Tarrant County, Texas, 75261, United States"
+ },
+ "DG": {
+  "asked": "Douglas, Arizona, USA",
+  "lon": -109.5544851,
+  "lat": 31.3449858,
+  "found": "Douglas, Cochise County, Arizona, United States"
+ },
+ "DL": {
+  "asked": "Derby Line, Vermont, USA",
+  "lon": -72.0996523,
+  "lat": 45.0053262,
+  "found": "Derby Line, Derby, Orleans County, Vermont, United States"
+ },
+ "DN": {
+  "asked": "Denver, Colorado, USA",
+  "lon": -104.984862,
+  "lat": 39.7392364,
+  "found": "Denver, Colorado, United States"
+ },
+ "DR": {
+  "asked": "Del Rio, Texas, USA",
+  "lon": -100.8987707,
+  "lat": 29.357515,
+  "found": "Del Rio, Val Verde County, Texas, United States"
+ },
+ "DS": {
+  "asked": "Dunseith, North Dakota, USA",
+  "lon": -100.060968,
+  "lat": 48.813057,
+  "found": "Dunseith, Rolette County, North Dakota, United States"
+ },
+ "DU": {
+  "asked": "Washington Dulles International Airport, Virginia, USA",
+  "lon": -77.4534849,
+  "lat": 38.9522663,
+  "found": "Washington Dulles International Airport, 1, Saarinen Circle, Dulles, Loudoun County, Virginia, 20166, United States"
+ },
+ "EA": {
+  "asked": "Eastport, Idaho, USA",
+  "lon": -116.1813567,
+  "lat": 48.99982,
+  "found": "Eastport, Boundary County, Idaho, 83826, United States"
+ },
+ "EL": {
+  "asked": "El Paso, Texas, USA",
+  "lon": -106.4870476,
+  "lat": 31.7601001,
+  "found": "El Paso, El Paso County, Texas, United States"
+ },
+ "FB": {
+  "asked": "Fairbanks, Alaska, USA",
+  "lon": -147.716675,
+  "lat": 64.837845,
+  "found": "Fairbanks, Fairbanks North Star Borough, Alaska, United States"
+ },
+ "GP": {
+  "asked": "Grand Portage, Minnesota, USA",
+  "lon": -89.6848121,
+  "lat": 47.963776,
+  "found": "Grand Portage, Cook County, Minnesota, 55605, United States"
+ },
+ "HA": {
+  "asked": "Honolulu, Hawaii, USA",
+  "lon": -157.855676,
+  "lat": 21.304547,
+  "found": "Honolulu, Honolulu County, Hawaii, United States"
+ },
+ "HN": {
+  "asked": "Houston, Texas, USA",
+  "lon": -95.3676974,
+  "lat": 29.7589382,
+  "found": "Houston, Harris County, Texas, United States"
+ },
+ "HO": {
+  "asked": "Houlton, Maine, USA",
+  "lon": -67.8425936,
+  "lat": 46.1402184,
+  "found": "Houlton, Aroostook County, Maine, 04730, United States"
+ },
+ "HS": {
+  "asked": "Highgate Springs, Vermont, USA",
+  "lon": -73.1071066,
+  "lat": 44.9768735,
+  "found": "Highgate Springs, Highgate, Franklin County, Vermont, 05460, United States"
+ },
+ "IF": {
+  "asked": "International Falls, Minnesota, USA",
+  "lon": -93.4105904,
+  "lat": 48.601033,
+  "found": "International Falls, Koochiching County, Minnesota, United States"
+ },
+ "JK": {
+  "asked": "Jackman, Maine, USA",
+  "lon": -70.2539833,
+  "lat": 45.6237632,
+  "found": "Jackman, Somerset County, Maine, 04945, United States"
+ },
+ "JU": {
+  "asked": "Juneau, Alaska, USA",
+  "lon": -134.4196751,
+  "lat": 58.3019613,
+  "found": "Juneau, Alaska, United States"
+ },
+ "LA": {
+  "asked": "Los Angeles, California, USA",
+  "lon": -118.2427676,
+  "lat": 34.0536923,
+  "found": "Los Angeles, Los Angeles County, California, United States"
+ },
+ "LK": {
+  "asked": "Lukeville, Arizona, USA",
+  "lon": -112.8154994,
+  "lat": 31.8819732,
+  "found": "Lukeville, Pima County, Arizona, 85341, United States"
+ },
+ "LO": {
+  "asked": "Louisville, Kentucky, USA",
+  "lon": -85.759407,
+  "lat": 38.2542376,
+  "found": "Louisville, Jefferson County, Kentucky, United States"
+ },
+ "LR": {
+  "asked": "Laredo, Texas, USA",
+  "lon": -99.5061298,
+  "lat": 27.5024948,
+  "found": "Laredo, Webb County, Texas, United States"
+ },
+ "LV": {
+  "asked": "Las Vegas, Nevada, USA",
+  "lon": -115.1484131,
+  "lat": 36.1674263,
+  "found": "Las Vegas, Clark County, Nevada, United States"
+ },
+ "MC": {
+  "asked": "McAllen, Texas, USA",
+  "lon": -98.2300605,
+  "lat": 26.204114,
+  "found": "McAllen, Hidalgo County, Texas, United States"
+ },
+ "ME": {
+  "asked": "Memphis, Tennessee, USA",
+  "lon": -90.0517786,
+  "lat": 35.146026,
+  "found": "Memphis, Shelby County, West Tennessee, Tennessee, United States"
+ },
+ "MI": {
+  "asked": "Miami, Florida, USA",
+  "lon": -80.1935973,
+  "lat": 25.7741566,
+  "found": "Miami, Miami-Dade County, Florida, United States"
+ },
+ "MP": {
+  "asked": "Minneapolis, Minnesota, USA",
+  "lon": -93.2654692,
+  "lat": 44.9772995,
+  "found": "Minneapolis, Hennepin County, Minnesota, United States"
+ },
+ "NF": {
+  "asked": "Norfolk, Virginia, USA",
+  "lon": -76.2899539,
+  "lat": 36.8493695,
+  "found": "Norfolk, Virginia, United States"
+ },
+ "NG": {
+  "asked": "Nogales, Arizona, USA",
+  "lon": -110.936081,
+  "lat": 31.3402134,
+  "found": "Nogales, Santa Cruz County, Arizona, 85621, United States"
+ },
+ "NO": {
+  "asked": "New Orleans, Louisiana, USA",
+  "lon": -90.0629493,
+  "lat": 29.9574657,
+  "found": "New Orleans, Orleans Parish, Louisiana, United States"
+ },
+ "NW": {
+  "asked": "Newark, New Jersey, USA",
+  "lon": -74.1723667,
+  "lat": 40.735657,
+  "found": "Newark, Essex County, New Jersey, United States"
+ },
+ "NY": {
+  "asked": "New York, New York, USA",
+  "lon": -74.0060152,
+  "lat": 40.7127281,
+  "found": "New York, United States"
+ },
+ "PA": {
+  "asked": "Philadelphia, Pennsylvania, USA",
+  "lon": -75.1635262,
+  "lat": 39.9527237,
+  "found": "Philadelphia, Philadelphia County, Pennsylvania, United States"
+ },
+ "PB": {
+  "asked": "Pembina, ND 58271, USA",
+  "lon": -97.248351,
+  "lat": 48.96913,
+  "found": "Pembina, Pembina County, North Dakota, United States"
+ },
+ "PH": {
+  "asked": "Port Huron, Michigan, USA",
+  "lon": -82.4333742,
+  "lat": 42.9760854,
+  "found": "Port Huron, Saint Clair County, Michigan, United States"
+ },
+ "PL": {
+  "asked": "Portal, North Dakota, USA",
+  "lon": -102.5496127,
+  "lat": 48.9958637,
+  "found": "Portal, Burke County, North Dakota, United States"
+ },
+ "PT": {
+  "asked": "Portland, Oregon, USA",
+  "lon": -122.674194,
+  "lat": 45.5202471,
+  "found": "Portland, Multnomah County, Oregon, United States"
+ },
+ "PX": {
+  "asked": "Phoenix, Arizona, USA",
+  "lon": -112.074141,
+  "lat": 33.4484367,
+  "found": "Phoenix, Maricopa County, Arizona, United States"
+ },
+ "RY": {
+  "asked": "Raymond, Montana, USA",
+  "lon": -104.5802366,
+  "lat": 48.8764172,
+  "found": "Raymond, Sheridan County, Montana, United States"
+ },
+ "SE": {
+  "asked": "Seattle, Washington, USA",
+  "lon": -122.330062,
+  "lat": 47.6038321,
+  "found": "Seattle, King County, Washington, United States"
+ },
+ "SF": {
+  "asked": "San Francisco, California, USA",
+  "lon": -122.4075201,
+  "lat": 37.7879363,
+  "found": "San Francisco, California, United States"
+ },
+ "SJ": {
+  "asked": "San Juan, Puerto Rico",
+  "lon": -66.05344,
+  "lat": 18.384239,
+  "found": "San Juan, Puerto Rico, United States"
+ },
+ "SL": {
+  "asked": "San Luis, Arizona, USA",
+  "lon": -114.7741731,
+  "lat": 32.499227,
+  "found": "San Luis, Yuma County, Arizona, United States"
+ },
+ "SP": {
+  "asked": "Saipan, Northern Mariana Islands",
+  "lon": 145.746743,
+  "lat": 15.1909825,
+  "found": "Saipan, Garapan, Saipan Municipality, Northern Mariana Islands, 96950, United States"
+ },
+ "SS": {
+  "asked": "Sault Ste. Marie, Michigan, USA",
+  "lon": -84.3476583,
+  "lat": 46.4976734,
+  "found": "Sault Ste. Marie, Chippewa County, Michigan, 49783, United States"
+ },
+ "SU": {
+  "asked": "Sumas, Washington, USA",
+  "lon": -122.2648972,
+  "lat": 49.0000479,
+  "found": "Sumas, Whatcom County, Washington, 98295, United States"
+ },
+ "SW": {
+  "asked": "Sweetgrass, Toole County, Montana, USA",
+  "lon": -111.9625745,
+  "lat": 48.9970672,
+  "found": "Sweet Grass, Toole County, Montana, 59484, United States"
+ },
+ "SY": {
+  "asked": "San Ysidro, San Diego, California, USA",
+  "lon": -117.0430813,
+  "lat": 32.5520013,
+  "found": "San Ysidro, San Diego, San Diego County, California, 92173, United States"
+ },
+ "TP": {
+  "asked": "Tampa, Florida, USA",
+  "lon": -82.4577068,
+  "lat": 27.9495104,
+  "found": "Tampa, Hillsborough County, Florida, United States"
+ }
+}

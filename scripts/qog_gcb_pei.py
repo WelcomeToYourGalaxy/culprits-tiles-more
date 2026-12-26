@@ -18,6 +18,14 @@ and tries the newest releases first, then older ones; until one answers it
 writes nothing and the rows say not built. A copy downloaded by hand in a
 browser works too: python3 scripts/qog_gcb_pei.py --file <path to the CSV>.
 
+Built 25 December from the owner's hand-downloaded January 2026 release. Its
+time series carries the Barometer's 2003 to 2013 editions only: how corrupt
+people judge the police on a scale of 1 to 5 (gcb_ppol) and the share who
+paid the police a bribe (gcb_bpol). The 2015 to 2017 question ("how many
+police are involved in corruption": gcb_pcpolmost) is not in it, so the map's
+row shades the 1 to 5 score; police_most_pct is still written if a later
+release carries that column.
+
 Writes police/gcb.json, elections/pei.json ({ISO3: {...}}) and
 police/qog_build.json.
 """
@@ -159,6 +167,14 @@ def main():
     else:
         rel, url = fetch()
     if not rel:
+        # A build made from a copy downloaded by hand stays as it is when the
+        # server refuses again (25 December: the owner's copy of jan26).
+        try:
+            if json.loads(STAMP.read_text()).get("ok") and pathlib.Path("police/gcb.json").exists():
+                print("QoG: the server did not answer; the last build is kept.")
+                return
+        except Exception:
+            pass
         STAMP.parent.mkdir(exist_ok=True)
         STAMP.write_text(json.dumps({"ok": False, "tried": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                      "why": "QoG's server did not answer; tried again next run"}, indent=1))

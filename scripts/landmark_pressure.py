@@ -62,14 +62,73 @@ DPIS = {  # Figshare article -> (code, group)
 GROUPS = ["agriculture", "mining", "oil and gas", "renewable energy"]
 KEEP = ["name", "identity", "category", "layer", "form_rec", "doc_status", "country", "iso_code", "landmark_id", "area_gis", "more_info"]
 SKIP = {"geom", "geom_wm", "gfw_geojson", "gfw_bbox", "gfw_geostore_id", "created_on", "updated_on", "g"}
+# Raised when the way the lands are read changes, so the fixed build is made
+# again once. 2 (25 December): lands whose outline is too large for one answer
+# are read square by square (China's two indicative collective rural lands).
+REV = 2
 
 
 def get_json(url):
     return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=bt.UA), timeout=300).read())
 
 
+def outline_in_pieces(ver, fid, step=2.5):
+    """A land whose whole outline is too large for Global Forest Watch to send
+    in one answer (25 December: China's "Indicative Collective Rural Land",
+    grassland and cropland, about 680,000 and 760,000 corners each), read one
+    square of the map at a time and joined again. Nothing is redrawn: every
+    corner is the service's own. Returns the outline as GeoJSON text, or None."""
+    import shapely
+    q = lambda sql: get_json(f"{API}/dataset/{DS}/{ver}/query/json?" + urllib.parse.urlencode({"sql": sql, "x-api-key": KEY}))["data"]
+    try:
+        b = q(f"SELECT ST_XMin(geom) x0, ST_YMin(geom) y0, ST_XMax(geom) x1, ST_YMax(geom) y1 FROM data WHERE gfw_fid = {fid}")[0]
+    except Exception as e:
+        print(f"  land {fid}: its extent could not be read ({e})", flush=True)
+        return None
+    if b.get("x0") is None:
+        return None
+    todo, parts = [], []
+    x = b["x0"]
+    while x < b["x1"]:
+        y = b["y0"]
+        while y < b["y1"]:
+            todo.append((x, y, min(x + step, b["x1"]), min(y + step, b["y1"])))
+            y += step
+        x += step
+    while todo:
+        x0, y0, x1, y1 = todo.pop()
+        sql = (f"SELECT ST_AsGeoJSON(ST_Intersection(geom, ST_MakeEnvelope({x0},{y0},{x1},{y1},4326))) AS g "
+               f"FROM data WHERE gfw_fid = {fid}")
+        err = None
+        for attempt in range(3):
+            try:
+                g = q(sql)[0]["g"]
+                break
+            except Exception as e:
+                err = e
+                time.sleep(3)
+        else:
+            if x1 - x0 < 0.05:
+                print(f"  land {fid}: the square at {x0:.3f}, {y0:.3f} could not be read ({err})", flush=True)
+                return None
+            xm, ym = (x0 + x1) / 2, (y0 + y1) / 2
+            todo += [(x0, y0, xm, ym), (xm, y0, x1, ym), (x0, ym, xm, y1), (xm, ym, x1, y1)]
+            continue
+        if g:
+            geom = shapely.from_geojson(g)
+            parts += [p for p in (geom.geoms if hasattr(geom, "geoms") else [geom])
+                      if p.geom_type in ("Polygon", "MultiPolygon") and not p.is_empty]
+    if not parts:
+        return None
+    return shapely.to_geojson(shapely.union_all([shapely.make_valid(p) for p in parts]))
+
+
 def main():
-    if PM.exists() and STAMP.exists() and not os.environ.get("LANDMARK_PRESSURE_REBUILD") and "--force" not in sys.argv:
+    try:
+        rev = json.loads(STAMP.read_text()).get("rev", 1)
+    except Exception:
+        rev = 0
+    if PM.exists() and rev >= REV and not os.environ.get("LANDMARK_PRESSURE_REBUILD") and "--force" not in sys.argv:
         print("LandMark pressure: already built")
         return
     bt.tools(gdal=False)
@@ -170,11 +229,17 @@ def main():
     csv.field_size_limit(1 << 30)
     n = skipped = 0
     no_outline = []
+    in_pieces = []
     by_country = {}
     with open(raw, encoding="utf-8") as f, lines.open("w") as w:
         for line in f:
             r = json.loads(line)
             g = r.pop("g", None)
+            if not g:
+                g = outline_in_pieces(ver, r["gfw_fid"])
+                if g:
+                    in_pieces.append(r["gfw_fid"])
+                    print(f"  land {r['gfw_fid']} ({r.get('name')}): outline read square by square, {time.time() - t0:.0f} s", flush=True)
             if not g:
                 skipped += 1
                 no_outline.append(r)
@@ -227,7 +292,8 @@ def main():
     (OUT / "landmark_pressure_no_outline.json").write_text(json.dumps(no_outline, ensure_ascii=False, indent=0))
     (OUT / "landmark_pressure_countries.json").write_text(json.dumps(countries, separators=(",", ":")))
     STAMP.write_text(json.dumps({
-        "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "landmark_version": ver, "lands": n,
+        "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "rev": REV, "landmark_version": ver, "lands": n,
+        "outlines_read_square_by_square": in_pieces,
         "without_outline": skipped, "maxzoom": z, "bytes": size,
         "indices": {v[0]: f"https://doi.org/10.6084/m9.figshare.{k}" for k, v in DPIS.items()},
         "method": "max class over 13 Oakleaf et al. 2019 indices; classes 5-6 = high pressure (Kennedy, Fariss et al. 2023); cells touched by each outline; urban index and conversion threat not included",

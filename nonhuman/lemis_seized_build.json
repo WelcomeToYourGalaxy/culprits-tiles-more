@@ -1,0 +1,30 @@
+{
+ "built": "2026-12-26T04:17:16+00:00",
+ "source": "https://doi.org/10.5281/zenodo.3565869",
+ "licence": "cc-by-4.0",
+ "records": 5512706,
+ "seized_records": 53030,
+ "seized_shipments": 36799,
+ "ports_on_the_map": 64,
+ "seized_at_ports_on_the_map": 52078,
+ "ports_not_placed": [
+  "Region 1",
+  "Region 2",
+  "Region 3",
+  "Region 4",
+  "Region 5",
+  "Region 6",
+  "Region 7",
+  "Unknown",
+  "non-standard value"
+ ],
+ "countries": 210,
+ "country_codes_not_placed": [
+  "PC",
+  "VS",
+  "XX",
+  "ZR",
+  "ZZ",
+  "non-standard value"
+ ]
+}
