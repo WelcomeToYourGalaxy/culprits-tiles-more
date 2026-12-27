@@ -1,0 +1,269 @@
+## QoG 000 0
+head: cannot open '/tmp/probe230/qog.csv' for reading: No such file or directory
+
+## zenodo 10907151: Global-scale greenhouse cultivation areas (Version 1) | licence {'id': 'cc-by-4.0'}
+    global_greenhouse.zip 843090561 https://zenodo.org/api/records/10907151/files/global_greenhouse.zip/content
+200 843090561
+Archive:  /tmp/probe230/gh.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    99299  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00014_00049.tif
+   188201  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00017_00041.tif
+   433574  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00016_00039.tif
+   487727  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00016_00047.tif
+   544155  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0001_00041.tif
+   556293  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00002_00045.tif
+   599170  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00004_00058.tif
+   670205  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0006_00059.tif
+   802649  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00027_00038.tif
+   826328  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0011_00042.tif
+   844539  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00006_00047.tif
+   899761  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0011_00044.tif
+   915701  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00000_00043.tif
+   925120  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00035_00035.tif
+   930371  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0008_00040.tif
+   984906  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene_2019_00135_00028.tif
+  1041598  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00020_00045.tif
+  1203432  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene_2019_-0100_00014.tif
+  1219705  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00019_00043.tif
+  1303338  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00196_-0042.tif
+  1307986  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene_2021_00080_00022.tif
+  1310019  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene_2019_00160_00049.tif
+  1378906  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00002_00044.tif
+  1421001  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00012_00041.tif
+  1463214  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00135_00036.tif
+  1477533  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00028_00038.tif
+  1537159  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00011_00064.tif
+  1547837  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0003_00051.tif
+  1607847  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00041_00049.tif
+  1614885  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0003_00039.tif
+  1672209  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00022_00036.tif
+  1688699  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0010_00037.tif
+  1702846  2023-05-20 08:20   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00009_00064.tif
+  1771396  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_-0010_00061.tif
+  1865657  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene_2019_00144_00039.tif
+  1871107  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2021_00056_00048.tif
+  1874739  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00016_00060.tif
+ 20450715  2023-05-20 08:19   re_det_planet_256_nonorm_ps_PSScene4Band_2019_00132_00040.tif
+---------                     -------
+26675056223                     2673 files
+
+gh/re_det_planet_256_nonorm_ps_PSScene4Band_2019_00139_00053.tif
+gh/re_det_planet_256_nonorm_ps_PSScene4Band_2019_00087_00041.tif
+gh/re_det_planet_256_nonorm_ps_PSScene4Band_2019_00019_00048.tif
+gh/re_det_planet_256_nonorm_ps_PSScene_2019_-0101_00015.tif
+gh/re_det_planet_256_nonorm_ps_PSScene4Band_2019_00120_00020.tif
+
+## zenodo 6806817: Global mining footprint mapped from high-resolution satellite imagery | licence {'id': 'cc-by-4.0'}
+    Supplementary 1：mine area polygons.rar 103532548 https://zenodo.org/api/records/6806817/files/Supplementary%201%EF%BC%9Amine%20area%20polygons.rar/content
+200 103532548
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 103532548 bytes (99 MiB)
+
+Listing archive: /tmp/probe230/tang.rar
+
+--
+Path = /tmp/probe230/tang.rar
+Type = Rar5
+Physical Size = 103532548
+Characteristics = Locator QuickOpen:103531025
+Encrypted = -
+Solid = -
+Blocks = 72
+Method = v6:32M:m0:m3
+Multivolume = -
+Volumes = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2022-05-14 07:26:53 ....A            5            5  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.cpg
+2022-05-14 07:26:53 ....A     22588206      1548222  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.dbf
+2021-07-17 07:19:22 ....A          371          255  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.prj
+2022-05-14 07:27:01 ....A       737076        98453  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.sbn
+2022-05-14 07:27:01 ....A        16772         4187  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.sbx
+2022-05-14 07:26:55 ....A    296232260     90308523  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.shp
+2021-07-17 07:19:36 ....A        10643         2735  Supplementary 1：mine area polygons/74548 mine polygons/74548_projected.shp.xml
+
+## zenodo 7369478: Open database on global coal and metal mine production | licence {'id': 'cc-by-4.0'}
+    open_database_mine_production.zip 1077424 https://zenodo.org/api/records/7369478/files/open_database_mine_production.zip/content
+200 1077424
+Archive:  /tmp/probe230/jas.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    31502  2022-07-13 19:03   coverage_national_area_charts.pdf
+   171756  2022-07-13 19:01   coverage_table.pdf
+     7112  2022-11-15 20:34   data/capacity.csv
+   677237  2022-11-15 20:34   data/coal.csv
+   709954  2022-11-15 20:34   data/commodities.csv
+   692224  2022-11-15 20:34   data/facilities.gpkg
+    16206  2022-11-15 20:34   data/material_ids.csv
+   850763  2022-11-15 20:34   data/minerals.csv
+    48658  2022-11-15 20:34   data/ownership.csv
+   308847  2022-11-15 20:34   data/processing.csv
+    66312  2022-11-15 20:34   data/reserves.csv
+   425882  2022-11-15 20:34   data/source_ids.csv
+    65032  2022-11-15 20:34   data/transport.csv
+    70037  2022-11-15 20:34   data/waste.csv
+    76676  2022-11-27 16:37   database_model.pdf
+    11278  2022-11-27 16:45   materials_covered.xlsx
+    12065  2022-11-27 16:45   variables_descriptions.xlsx
+---------                     -------
+  4241541                     17 files
+
+-- jas/data/commodities.csv
+id,facility_id,year,material,commodity,value_tonnes,grade_ppm,recovery_rate,yield_ppm,amount_sold_tonnes,metal_payable_tonnes,mine_processing,reporting_period,source_id,comment,id_minerals
+1,COM00001.00,2013,O.bulk,Me.Ag,37.403,23.01,0.001889,,,,,,det_2964,,2
+2,COM00001.00,2013,O.bulk,Me.Au,3.284,2.02,0.245074,,,,,,det_2964,,2
+9427
+-- jas/data/coal.csv
+id,facility_id,year,type,material,value_tonnes,amount_sold_tonnes,reporting_period,source_id,comment
+1,COM00003.00,2001,Clean coal,F.sbc,5356109,5356109,,det_2199,
+2,COM00003.00,2001,Coal mined,F.sbc,5356109,5356109,,det_2199,
+10479
+-- jas/data/capacity.csv
+id,facility_id,year,material,commodity,value_tpa,source_id,comment
+1,COM00005.00,2019,,Me.Al2O3,1069000,det_1277,
+2,COM00010.00,2018,,Oth.pig,3900000,det_1371,
+164
+-- jas/data/processing.csv
+id,facility_id,facility_type,year,input,input_value_tonnes,output,output_value_tonnes,grade_ppm,recovery_rate,amount_sold_tonnes,metal_payable_tonnes,incl_purchased,reporting_period,source_id,comment
+1,COM00005.00,Refinery,2008,"Nepheline ore, Limestone",,Alumina,1069000,,,,,,,det_1291,
+2,COM00005.00,Refinery,2009,"Nepheline ore, Limestone",,Alumina,922000,,,,,,,det_1291,
+3980
+-- jas/data/material_ids.csv
+material_id,material_name,material_category,material_category_2,material_id_agg,material_name_agg,materials_contained
+O.Al,Bauxite,mineral,metal ore,,,
+O.Be,Beryl,mineral,metal ore,,,
+295
+-- jas/data/waste.csv
+id,facility_id,year,type_mining,waste_type,material,commodity,value_tonnes,total_material_tonnes,stripping_ratio,reporting_period,source_id,comment
+1,COM00009.00,2007,Surface,Waste rock,,,32035046.400000002,40129992,,,det_1696,
+2,COM00009.00,2008,Surface,Waste rock,,,34772976,45874382.400000006,,,det_1695,
+1120
+-- jas/data/source_ids.csv
+source_id,sources,source_urls
+det_1000,Centamin (n.d.) Sukari Statistical Overview,http://www.centamin.com/production/sukari/statistical-overview
+det_1001,Newmont Mining Corporation (2018) Ahafo Operation Facts,https://www.newmont.com/operations-projects/africa/ahafo/
+2484
+-- jas/data/reserves.csv
+id,facility_id,year,material,commodity,mineral_value_tonnes,commodity_value_tonnes,grade_ppm,source_id,comment
+1,COM00001.00,2019,O.bulk,Me.Ag,3552000,,,det_2832,
+2,COM00001.00,2019,O.bulk,Me.Au,3552000,,,det_2832,
+1040
+-- jas/data/transport.csv
+id,facility_id,year,product,value_tonnes,transport_to,transport_by,export,export_to,reporting_period,source_id,comment
+1,COM00003.00,2017,F.coal,,,"Truck, Rail",,,,det_1427,
+2,COM00010.00,2015,,530000,,,Yes,North America,,det_2087,
+942
+-- jas/data/minerals.csv
+id,facility_id,year,type,material,value_tonnes,overall_grade_ppm,amount_sold_tonnes,mine_processing,reporting_period,source_id,comment
+1,COM00001.00,2013,Ore mined,O.bulk,1625532,,,,,det_1729,
+2,COM00001.00,2013,Ore processed,O.bulk,1625532,,,,,det_1729,
+12293
+-- jas/data/ownership.csv
+id,facility_id,year,owners,operators,source_id,comment
+1,COM00001.00,2018,Hudbay Minerals Inc (100%),,det_2912,
+2,COM00005.00,2019,Rusal Plc. (100%),,det_1277,
+700
+
+## zenodo 14055243: Plasticulture detection at the country scale by combining multispectral and SAR satellite data | licence {'id': 'cc-by-4.0'}
+    ESR02_14.zip 153476 https://zenodo.org/api/records/14055244/files/ESR02_14.zip/content
+    ESR02_12.zip 23116 https://zenodo.org/api/records/14055244/files/ESR02_12.zip/content
+    ESR02_13.zip 153080 https://zenodo.org/api/records/14055244/files/ESR02_13.zip/content
+    ESR02_11.zip 99117 https://zenodo.org/api/records/14055244/files/ESR02_11.zip/content
+    ESR02_11.pdf 172911 https://zenodo.org/api/records/14055244/files/ESR02_11.pdf/content
+    ESR02_13.pdf 165094 https://zenodo.org/api/records/14055244/files/ESR02_13.pdf/content
+    ESR02_14.pdf 165621 https://zenodo.org/api/records/14055244/files/ESR02_14.pdf/content
+    ESR02_12.pdf 163474 https://zenodo.org/api/records/14055244/files/ESR02_12.pdf/content
+    ESR02_01_overview.pdf 178711 https://zenodo.org/api/records/14055244/files/ESR02_01_overview.pdf/content
+## NE China mulch: ['Dynamic maps of plastic-mulched farmlands in Northeast China from 1985 to 2025'] https://creativecommons.org/licenses/by/4.0
+   ref: {"key": "7400_CR39", "doi-asserted-by": "publisher", "unstructured": "Niu, B. et al. PMF-NEChina-40D: dynamic maps of plastic-mulched farmlands in Northeast China from 1985 to 2025. figshare https://doi.org/10.6084/m9.figshare.30636665.v1.", "DOI": "10.6084/m9.figshare.30636665.v1"}
+https://doi.org/10.6084/m9.figshare.30636665.v1
+https://doi.org/10.6084/m9.figshare.30636665.v1&#xA;
+
+## UNODC criminal-justice-personnel 200 45631
+<!DOCTYPE html>
+<html  lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+
+<!-- Google tag (gtag.js) -->
+<script async  src="https://www.googletagmanager.com/gtag/js?id=G-28QR66EMS3"></script>
+<script >
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-28QR66EMS3');
+</script>
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org); Commerce 3" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width
+306
+
+## UNODC cjs-personnel 200 153879
+﻿Country,Indicator,Category,Sex,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Albania,"Criminal Justice Personnel","Police personel",Female,945,1489,1513,1508,1512,1566,1562,1608,991,1090
+Albania,"Criminal Justice Personnel","Police personel",Male,8798,9066,9138,9064,8922,9283,9356,9260,8594,9067
+Albania,"Criminal Justice Personnel","Police personel",Total,9743,10555,10651,10572,10434,10849,10918,10868,9585,10157
+Albania,"Criminal Justice Personnel","Police personel - responsible for administration",Total,,1037,1051,1061,1052,1072,1043,1172,1184,1197
+Albania,"Criminal Justice Personnel",
+1418
+
+## UNODC cjs-police-personnel 000 0
+﻿Country,Indicator,Category,Sex,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Albania,"Criminal Justice Personnel","Police personel",Female,945,1489,1513,1508,1512,1566,1562,1608,991,1090
+Albania,"Criminal Justice Personnel","Police personel",Male,8798,9066,9138,9064,8922,9283,9356,9260,8594,9067
+Albania,"Criminal Justice Personnel","Police personel",Total,9743,10555,10651,10572,10434,10849,10918,10868,9585,10157
+Albania,"Criminal Justice Personnel","Police personel - responsible for administration",Total,,1037,1051,1061,1052,1072,1043,1172,1184,1197
+Albania,"Criminal Justice Personnel",
+1418
+
+## UNODC wildlife-seizures 200 767
+<!DOCTYPE html>
+<html>
+<head>
+<title>This service is temporarily down for scheduled maintenance and will be back online shortly.</title>
+<style>
+body {background:#ffffff;}
+.wr1{
+width:55%;
+margin:0 auto;
+}
+.wr2{
+}
+.wr3{
+}
+
+h1 {
+font:normal 4em "Georgia",serif;
+color:#aaaaaa;
+letter-spacing: 0.3rem;
+text-shadow: 2px 2px 10px #999;
+}
+
+h3 {
+font:normal 2.5em "Georgia",serif;
+color:#333333;
+line-height:1.5em;
+text-shadow: 2px 2px 10px #999;
+}
+
+
+</style>
+</head>
+<body>
+<div class="wr1">
+<div class="wr2">
+<div class="wr3">
+<h1>Temporarily unavailable</h1>
+<h3>This service is temporarily down for sch
+43
+
+
+
+{"_meta":{"args":{"align_periods":false,"dataset_code":"GFSCOFOG","dimensions":{},"facets":false,"format":"json","limit":3,"metadata":true,"observations":true,"offset":0,"provider_code":"IMF","q":"public order","series_code":null},"version":"22.1.17"},"dataset":{"attributes_labels":{"BASES_OF_RECORDING_CASH_NON_CASH":"Bases of recording (Cash\/ Non Cash)","BASES_OF_RECORDING_GROSSNET":"Bases of recording (Gross\/Net)","GLOBAL_DSD_TIME_SERIES_CODE":"Global DSD Time Series Code","INDICATOR_CODE":"Indicator Code","NATURE_OF_DATA":"Nature of data","OBS_STATUS":"Observation Status (incl. Confidentiality)","TIME_FORMAT":"Time format","UNIT_MULT":"Scale","VALUATION":"Valuation"},"attributes_values_labels":{"TIME_FORMAT":{"P1D":"Daily","P1M":"Monthly","P1Y":"Annual","P3M":"Quarterly","P6M":"Bi-annual","P7D":"Weekly"},"UNIT_MULT":{"0":"Units","1":"Tens","10":"Ten Billions","11":"Hundred Billions","12":"Trillions","13":"Ten Trillions","14":"Hundred Trillions","15":"Quadrillions","2":"Hundreds","3":"Thousands","4":"Ten Thousands","5":"Hundred Thousands","6":"Millions","7":"Ten Millions","8":"Hundred Millions","9":"Billions","N1":"Tenths","N10":"Ten Billionths","N11":"Hundred Billionths","N12":"Trillionths","N13":"Ten Trillionths","N14":"Hundred Trillionths","N15":"Quadrillionths","N2":"Hundredths","N3":"Thousandths","N4":"Ten Thousandths","N5":"Hundred Thousandths","N6":"Millionths","N7":"Ten Millionths","N8":"Hundred Millionths","N9":"Billionths"}},"code":"GFSCOFOG","description":"This dataset provides a comprehensive view of  the functions, or socioeconomic objectives, that government aims to achieve through various kinds of expenditure, comprising detailed classifications of general public service, defense, public order and safety, economic affairs, environment protection, housing and community services, health, recreation, culture and religion, education, and social protection services.","dimensions_codes_order":["FREQ","REF_AREA","REF_SECTOR","UNIT_MEASURE","COFOG_FUNCTION"],"dimensions_labels":{"COFOG_FUNCTION":"COFOG Function","FREQ":"Frequency","REF_AREA":"Reference Area","REF_SECTOR":"Reporting Institutional Sector","UNIT_MEASURE":"Unit of Measure"},"dimensions_values_labels":{"COFOG_FUNCTION":{"GF01":"Expenditure on general public services","GF0101":"Expenditure on exec\/leg, fiscal, & external affairs","GF0102":"Expenditure on foreign economic aid","GF0103":"Expenditure on general services","GF0104":"Expenditure on basic research","GF0105":"Expenditure on general public services R&D","GF0106":"Expenditure on general public services n.e.c.","GF0107":"Expenditure on public debt transactions","GF0108":"Transfers between different levels of govt","GF02":"Expenditure on defense","GF0201":"Expenditure on military defense","GF0202":"Expenditure on civil defense","GF0203":"Expenditure on foreign military aid","GF0204":"Expenditure on defense R&D ","GF0205":"Expenditure on defense n.e.c.","GF03":"Expenditure on public order & safety","GF0301":"Expenditure

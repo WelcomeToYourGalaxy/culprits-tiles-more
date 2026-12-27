@@ -1,0 +1,24 @@
+{
+ "built": "2026-12-24T23:39:03+00:00",
+ "built_unix": 1798155543,
+ "source": "https://data.unodc.org/sites/dataportal.unodc.org/files/2025-11/data_wildlife_trafficking.xlsx",
+ "rows": 94,
+ "regions": [
+  "Australia and New Zealand",
+  "Eastern Asia",
+  "Eastern Europe",
+  "Latin America and the Caribbean",
+  "Northern Africa",
+  "Northern America",
+  "Northern Europe",
+  "South-eastern Asia",
+  "Southern Asia",
+  "Southern Europe",
+  "Sub-Saharan Africa",
+  "Western Asia",
+  "Western Europe"
+ ],
+ "regions_with_no_country": [],
+ "countries": 219,
+ "regions_from": "https://unstats.un.org/unsd/methodology/m49/overview/"
+}

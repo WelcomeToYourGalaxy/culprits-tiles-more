@@ -1,0 +1,41 @@
+# Publishes the map data across as many GitHub Pages sites as it needs, so no
+# site reaches GitHub's 10 GB limit (24 December). Runs after every refresh,
+# every day at 09:43 UTC as a safety net, and by hand from Actions > publish >
+# Run workflow. How it decides what goes where: the top of .github/publish.py.
+#
+# Needs the secret SHARD_TOKEN (Settings > Secrets and variables > Actions).
+# Without it the run says so and stops, and nothing changes.
+name: publish
+on:
+  workflow_run:
+    workflows: [refresh, apply-patch]
+    types: [completed]
+  schedule:
+    - cron: "43 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      # The runner's preinstalled toolchains take room the data needs.
+      - name: Make room
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h /
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publish
+        env:
+          SHARD_TOKEN: ${{ secrets.SHARD_TOKEN }}
+          PUBLISH_WORK: ${{ runner.temp }}/publish
+        run: python3 .github/publish.py

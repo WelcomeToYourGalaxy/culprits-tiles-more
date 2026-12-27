@@ -1,0 +1,31 @@
+{
+ "built": "2026-12-26T04:18:48+00:00",
+ "checked_unix": 1798258728,
+ "file": "Trade_database_download_v2026.1.zip",
+ "source": "https://trade.cites.org/en/cites_trade/download_db",
+ "records": 29170051,
+ "source_I_records": 232208,
+ "reported_by": {
+  "the importing country": 220926,
+  "the exporting country": 11282
+ },
+ "years": [
+  "1977",
+  "2025"
+ ],
+ "countries": 240,
+ "codes_not_placed": {
+  "AN": "Netherlands Antilles (former)",
+  "CS": "Serbia and Montenegro (former)",
+  "DD": "German Democratic Republic (former)",
+  "HS": "high seas",
+  "PC": "Pacific Islands (Trust Territory, former)",
+  "SU": "USSR (former)",
+  "XV": "various",
+  "XX": "unknown",
+  "YD": "Democratic Yemen (former)",
+  "YU": "Yugoslavia (former)",
+  "ZC": "Czechoslovakia (former)"
+ },
+ "citation": "Full CITES Trade Database Download. Compiled by UNEP-WCMC, Cambridge, UK for the CITES Secretariat, Geneva, Switzerland. Available at: trade.cites.org."
+}

@@ -1,0 +1,102 @@
+{
+ "choices": [
+  {
+   "label": "2025",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2025.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "2020",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2020.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "2015",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2015.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "2010",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2010.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "2005",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2005.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "2000",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/2000.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "1995",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/1995.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ],
+    [
+     "#9A8F86",
+     "pixel coded 10 in the 1995 files (not explained in the record)"
+    ],
+    [
+     "#6E5E52",
+     "pixel coded 100 in the 1995 files (not explained in the record)"
+    ]
+   ]
+  },
+  {
+   "label": "1990",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/1990.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  },
+  {
+   "label": "1985",
+   "archive": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/shapes/plastic_mulch_ne_china/1985.pmtiles",
+   "key": [
+    [
+     "#5B6F86",
+     "plastic-mulched farmland"
+    ]
+   ]
+  }
+ ]
+}

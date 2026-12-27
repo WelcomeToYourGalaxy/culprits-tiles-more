@@ -1,0 +1,105 @@
+{
+ "mines": 192584,
+ "counts": {
+  "inside a protected area": 28154,
+  "within 1 km": 25507,
+  "within 10 km": 65780,
+  "within 20 km": 19715,
+  "further than 20 km": 53428
+ },
+ "wdpa": "WDPA_WDOECM_Dec2026_Public_all_shp.zip",
+ "wdpa layers read": [
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
+   "layer": null,
+   "geometry": "Polygon",
+   "rows": 163997,
+   "kept": 158661,
+   "as": "poly",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  },
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
+   "layer": null,
+   "geometry": "MultiPoint",
+   "rows": 2378,
+   "kept": 2179,
+   "as": "point",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  },
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
+   "layer": null,
+   "geometry": "Polygon",
+   "rows": 163997,
+   "kept": 159277,
+   "as": "poly",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  },
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
+   "layer": null,
+   "geometry": "MultiPoint",
+   "rows": 2378,
+   "kept": 2204,
+   "as": "point",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  },
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-polygons.shp",
+   "layer": null,
+   "geometry": "Polygon",
+   "rows": 163995,
+   "kept": 149679,
+   "as": "poly",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  },
+  {
+   "file": "WDPA_WDOECM_Dec2026_Public_all_shp-points.shp",
+   "layer": null,
+   "geometry": "MultiPoint",
+   "rows": 2377,
+   "kept": 2003,
+   "as": "point",
+   "columns": {
+    "pa_id": "SITE_ID",
+    "pa_name": "NAME_ENG",
+    "pa_desig": "DESIG_ENG",
+    "pa_iucn": "IUCN_CAT"
+   }
+  }
+ ],
+ "mine columns": [
+  "id",
+  "isoa3",
+  "country",
+  "area",
+  "geometry"
+ ],
+ "made": "2026-12-17T16:01:17Z"
+}

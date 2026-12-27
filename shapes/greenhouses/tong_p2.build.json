@@ -1,0 +1,32 @@
+{
+ "built": "2026-12-25T04:24:04+00:00",
+ "source": "https://zenodo.org/api/records/10907151/files/global_greenhouse.zip/content",
+ "file": "global_greenhouse.zip",
+ "tiles_read": 668,
+ "part": 2,
+ "parts": 4,
+ "greenhouse_pixels": 94053963,
+ "maxzoom": 13,
+ "files": [
+  "tong_p2.pmtiles",
+  "tong_p2.1.pmtiles"
+ ],
+ "squares_per_zoom": {
+  "13": 67563,
+  "12": 41317,
+  "11": 18826,
+  "10": 6314,
+  "9": 1923,
+  "8": 629,
+  "7": 211,
+  "6": 76,
+  "5": 26,
+  "4": 10,
+  "3": 3,
+  "2": 2,
+  "1": 2,
+  "0": 1
+ },
+ "area_table": null,
+ "about": "Every greenhouse pixel kept; at zoom 13 a map pixel is about 15 to 19 m; wider out a mark means some greenhouse in that square."
+}

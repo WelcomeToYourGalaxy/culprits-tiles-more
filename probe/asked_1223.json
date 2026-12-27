@@ -1,0 +1,426 @@
+{
+ "pei": {
+  "10.7910/DVN/EDY2V0": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "10.7910/DVN/FQ5ECC": {
+   "error": "HTTP Error 403: Forbidden"
+  }
+ },
+ "high seas": {
+  "licence": "CC BY 4.0",
+  "files": [
+   {
+    "name": "corp_info_HS_fishing_vessels.xlsx",
+    "size": 1051087,
+    "saved": 1051087
+   },
+   {
+    "name": "corp_info_HS_reefers_and_bunkers.xlsx",
+    "size": 40064,
+    "saved": 40064
+   },
+   {
+    "name": "HS_encounters.csv",
+    "size": 636544,
+    "saved": 636544,
+    "head": "event_id,carrier_ssvid,neighbor_vessel_ssvid,event_start,event_end,median_distance_km,median_speed_knots,lon,lat\nf9ef7e1629017f5f4292b588b6dfc134,441032000,440705000,2018-11-12T16:50:00Z,2018-11-12T20:20:00Z,0.04,1.381,-144.51133020799998,2.0555119847\n921ccad055100d6f0b440557325b9629,538004308,224724000,2018-03-20T22:00:00Z,2018-03-21T01:50:00Z,0.168,1.515,-60.6084883371,-45.5929285929\n16dc5713782b732e7012fc377f54ad99,371717000,412690720,2018-08-31T13:30:00Z,2018-08-31T17:10:00Z,0.044,0.345,-104.66146389489998,-2.001118908\n60dc4e4a7e2b65b84a9885f6066125d2,577106000,432374000,2018-01-03T12:50:00Z,2018-01-03T15:50:00Z,0.044,0.949,-108.5015472266,-11.4390174108\nc83e35eb0fb695fcc8581248697f582b,538006154,416003874,2018-01-02T14:40:00Z,2018-01-02T18:40:00Z,0.069,1.283,172.148140042,-3.799727196\n43edc213d92b81a72e29a6debdfa3b0e,355827000,412690720,2018-07-24T12:50:00Z,2018-07-25T01:30:00Z,0.052,1.406,-98.94981582400001,-2.3953651243\n9b71bf65d8ec5e22b0e17860e50344c2,374014000,416002235,2018-05-06T11:10:00Z,2018-05-06T13:30:00Z,0.025,0.692,50.45263083795,-36.0027637315\ncdb1a61ba4fb2baef8a67beb31ce3ae5,352241000,432374000,2018-03-08T17:00:00Z,2018-03-08T23:40:00Z,0.03,1.672,-105.11181115044998,-11.9270581316\nf73f0187b229d3b3a8eb1e4b274e1d59,636008972,412354168,2018-07-22T13:30:00Z,2018-07-22T18:30:00Z,0.06,1.886,-98.572471314985,-2.4875561547575\n7c8e3f8c7fa2bf8f117811cc320bf037,370136000,412421047,2018-12-06T14:00:00Z,2018-12-06T17:50:00Z,0.118,0.978,-77.5779818767,-20.3145536537\n809339568f319ca031f70e0b7a6c2d46,373039000,412328765,2018-04-28T12:10:00Z,2018-04-28T16:50:00Z,0.041,1.638,-60.2618976367,-46.6992092443\n1b03c70df7e0e3063e85627c53004c9a,370890000,412329691,2018-03-26T15:00:00Z,2018-03-27T02:50:00Z,0.023,0.354,-60.15097538090001,-46.447922439699994\n4c6e5025e65a37d687f0abd0030a091a,538004148,412440561,2018-02-17T10:20:00Z,2018-02-17T13:10:00Z,0.15,1.731,-34.41050000875,5.5034600605\nd9ef6a68e935589bcd524c594bc19780,538004308,416565000,2018-03-31T15:20:00Z,2018-03-31T19:00:00Z,0.185,1.938,-60.48427886855,-45.7305282082\n972f84be5719ddc1f362f5f300fe4262,636018031,412329691,2018-02-18T13:10:00Z,2018-02-19T05:50:00Z,0.045,0.838,-60.02677994342917,-45.19599667897501\ncb25acd59245442e51b5e1db85cb6dea,636018031,412329691,2018-03-10T19:30:00Z,2018-03-11T08:30:00Z,0.046,1.121,-60.141607198299994,-46.2283357613\nc611816445d46955d0487e0a373ffed4,412421073,412420585,2018-05-31T15:10:00Z,2018-06-01T06:40:00Z,0.048,1.116,-128.11723884283455,-29.60554267172909\n899b155f189efd3"
+   },
+   {
+    "name": "HS_fishing_vessels_with_corp_actors.csv",
+    "size": 1821916,
+    "saved": 1821916,
+    "head": "ssvid,shipname_norm,imo,callsign,vessel_class,flag,length_m,tonnage_gt,engine_power,hours,fishing_hours,hours_HS,fishing_hours_HS,gfw_owner,gfw_owner_address,gfw_owner_flag,owner,owner_source,corporate_actor,corporate_actor_source,main_company,main_company_flag,subsidiaries_and_affiliates,main_company_and_subsidiaries_source,remarks\n440781000,DONGWON623,8905581,DSDR7,drifting_longlines,KOR,51.76,457.86,890.52,8054.21,4452.79,5771.79,3451.76,DONGWON FISHERIES,\"824-24, YEOKSAM-DONG, KANGNAM-GU, SEOUL, KOREA\",KOR,\"Dongwon Industries Co., Ltd.\",WCPFC,\"Dongwon Industries Co., Ltd.\",http://fis.com/fis/companies/details.asp?l=e&company_id=158156,\"Dongwon Enterprise Co., Ltd.\",KOR,\"Parent:  Dongwon Enterprise Co., Ltd. Subsidiaries: Dongbu Express Co., Ltd., Dongbu Gosok Corporation, Societe De Conserverie En Afrique Sa, Panapesca Fishing, Inc, Aju Logistics, StarKist Tuna  Subsidiaries to  Dongwon Enterprise Co., ltd.: Subsidiaries: Dongwon F&B Co., Ltd., Starkist Seafood Co. - Headquearters, Dongwon Home Food, Dongwon Industries Co., Ltd\",google search and http://fis.com/fis/companies/details.asp?l=e&filterby=companies&=&country_id=&page=1&company_id=155923,NA\n224051350,BALUEIROSEGUNDO,8822404,EHPX,drifting_longlines,ESP,31,342,375.88,1077.98,67.01,358.71,66.91,CADILLA CASTRO JOAQUIN,CADILLA CASTRO JOAQUIN,ESP,Cadilla C.B.,IATTC,Cadilla C.B.,http://www.hoovers.com/company-information/cs/company-profile.cadilla_castro_josefina.aecef9e5bfa271e2.html      https://panjiva.com/Cadilla-C-B/2251970,Pesquera Mariane SL,ESP,affiliated with ORPAGU Organizacion de Palangreros Guardeses   Main Company: Pesquera Mariane SL,https://www.orpagu.com/or-pa-gu/flota/  http://www.hoovers.com/company-information/cs/company-profile.pesquera_mariane_sl.3d9c988434ea418c.html  https://www.orpagu.com/or-pa-gu/flota/  http://www.hoovers.com/company-information/cs/company-profile.organizacion_de_productores_de_palangreros_guardeses.1c58d1fb8066b15f.html https://fis.com/fis/companies/details.asp?l=s&company_id=71825  https://www.orpagu.com/,\"Address of Cadilla C.B. led to Pesquera Mariane SL, subsidiary for Pesquera Mariana does exist\"\n440944000,AGNES95,8510582,6NGW,drifting_longlines,KOR,50.81,541,891.9,8081.72,5037.72,5011.91,3577.2,AGNES FISHERIES,\"RM.706 DORYUM BD.60 DORYUM-DONG, JONGRO-GU, SEOUL, KOREA\",KOR,\"Agnes Fisheries Co., Ltd\",IATTC,\"Agnes Fisheries Co., Ltd\",http://www.bizinkorea.org/VIEW/compi_viewgeneral.jsp?page_cd=20&page_gubun=1&bsnregno=MjAxODE0MjA2Nw%3D%3D&url=%2FINDUST%"
+   },
+   {
+    "name": "HS_fishing_vessels.csv",
+    "size": 603906,
+    "saved": 603906,
+    "head": "ssvid,shipname_norm,imo,callsign,vessel_class,flag,length_m,tonnage_gt,engine_power,hours,fishing_hours,hours_HS,fishing_hours_HS,gfw_owner,gfw_owner_address,gfw_owner_flag\n440781000,DONGWON623,8905581,DSDR7,drifting_longlines,KOR,51.76,457.86,890.52,8054.21,4452.79,5771.79,3451.76,DONGWON FISHERIES,\"824-24, YEOKSAM-DONG, KANGNAM-GU, SEOUL, KOREA\",KOR\n224051350,BALUEIROSEGUNDO,8822404,EHPX,drifting_longlines,ESP,31,342,375.88,1077.98,67.01,358.71,66.91,CADILLA CASTRO JOAQUIN,CADILLA CASTRO JOAQUIN,ESP\n440944000,AGNES95,8510582,6NGW,drifting_longlines,KOR,50.81,541,891.9,8081.72,5037.72,5011.91,3577.2,AGNES FISHERIES,\"RM.706 DORYUM BD.60 DORYUM-DONG, JONGRO-GU, SEOUL, KOREA\",KOR\n888366808,888366808,NA,NA,drifting_longlines,NA,28.9,274.21,574.51,4119.02,2255.62,4119.02,2255.62,NA,NA,NA\n345080030,ELDORADO,8129539,XCEU8,tuna_purse_seines,MEX,80.92,1793,3380.35,6922.36,1529.41,4090.4,1030.27,AZTECA PESCA,\"PUERTO DE MAZATLAN 406, PARQUE IND ALFREDO V. BONFIL, 82050 MAZATLAN, SIN, MEXICO.\",MEX\n263405380,MARGHERITA,NA,CUOX6,drifting_longlines,PRT,18.2,87.36,224,5356.7,2596.12,2687.46,1617.91,SOCIEDADE DE PESCAS SOUSA MILHAZES,\"RUA NOVA DA ALEGRIA, Nº 50\",PRT\n416220700,YUMANFONG,NA,NA,drifting_longlines,TWN,29.06,132.78,521.34,2002.98,580.68,874.68,511.84,ZHUANG C J,\"45-1, XINGYU STREET, DONGGANG TOWNSHIP, PINGTUNG COUNTY, CHINA, REPUBLIC OF (TAIWAN)\",TWN\n224782000,ALBACORA1,9127435,EAMB,tuna_purse_seines,ESP,105,3584,5338.36,858.98,80.34,200.43,80.34,ALBACORA,\"RECINTO INTERIOR ZONA FRANCA EDIFICIO MELKART, 1º OFICINA 1- 2|CADIZ|11011|CADIZ\",ESP\n576633000,FORTUNA1,8946846,YJRT2,drifting_longlines,VUT,46.5,499,888.6,8450.75,3192.6,6862.98,3179.47,FORTUNA FISHERIES,P.O.BOX 1640 PORT VILA. VANUATU (TEL.,VUT\n416004775,GUOTONG3,9751418,BI2642,squid_jigger,TWN,72.8,885.64,1858.49,6303.29,1177.46,2546.8,502.89,NA,NA,NA\n412326862,TAIXIANG8,8676881,BZSC7,drifting_longlines,CHN,38.23,392,793.21,6516.43,5094.43,4636.04,3816.93,SHANDONG ZHONGLU HAIYAN OCEANIC FISHERIES,\"NO.105 YAN'AN 3 ROAD,QINGDAO,CHINA\",CHN\n416004245,DEHAI6,8780670,BJ5059,drifting_longlines,TWN,23.25,97.54,701.24,6695.74,5123.32,5030.48,4254.8,XU MEI SHEN,\"NO.52-2, JIALIAN RD., DONGGANG TOWNSHIP, PINGTUNG COUNTY 92845, TAIWAN (R.O.C.)\",TWN\n417000693,ISHANIDUWA4,NA,NA,NA,LKA,24.26,60.14,355.86,1232.94,255.24,357.68,114.09,NA,NA,NA\n431700090,KOKEIMARU18,9073529,JREX,drifting_longlines,JPN,49.93,379,855.26,6463.46,3457.6,6127.41,3450.99,KOKEI,\"NAGANOBIRU 3F, 19, OGAWA-CHO, YOKOSUKA-SHI, KANAGAWA-KEN, JAPAN.\","
+   },
+   {
+    "name": "HS_reefers_and_bunker_with_corp_actors.csv",
+    "size": 93046,
+    "saved": 93046,
+    "head": "ssvid,shipname_norm,flag,imo,callsign,vessel_class,length_m,tonnage_gt,engine_power_kw,gfw_owner,gfw_owner_address,gfw_owner_flag,all_encounters,HS_encounters,fraction_encounters_in_HS,owner,owner_source,corporate_actor,corporate_actor_source,main_company,main_company_flag,subsidiaries_and_affiliates,main_company_and_subsidiaries_source,remarks\n215338000,ANUKETPEARL,MLT,9395886,9HA2703,bunker,NA,5581,NA,ANUKET PEARL SHIPPING,\"CARE OF ABC MARITIME AG , RUE PERDTEMPS, 1, 1260 NYON, SWITZERLAND.\",CHE,4,1,0.25,ANUKET PEARL SHIPPING LTD (EFFECTIVE 2010-09-16) IMO COMPANY NUMBER 5562531 NATIONALITY OF REGISTRATION MALTA,GFW,ANUKET PEARL SHIPPING LTD,https://world-ships.com/company/b5c9ac27ebb22685219d237244198d21#.XPwYOdNKjaY,ABC Maritime AG,CHE,NA,http://www.abcmaritime.ch/  https://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=20878221,NA\n273210110,PAMYATKIROVA,RUS,8701040,UFXA,carrier,144.35,12403,7600,OLYMPIA,\"OFFICE 506, UL UNIVERSITETSKAYA 2G, KALININGRAD, 236040, RUSSIA.\",RUS,46,26,0.57,NA,NA,NA,NA,NA,NA,NA,NA,NA\n273211110,PAMYATILICHA,RUS,8811675,UFYW,carrier,144.35,12406,7600,RUMB,\"CARE OF BALTMED REEFER SERVICES LTD , 5, XENIAS STREET & CHARILAOU TRIKOUPI, KIFISIA, 145 62 ATHENS, GREECE.\",RUS,16,1,0.06,RUMB LLC,GFW,RUMB LLC,https://world-ships.net/company/84f942dd7da137656bcd2716543422d9#.XP6sadNKjaY,BALTMED REEFER SERVICES LTD,GRC,Main Company: BALTMED REEFER SERVICES LTD,https://world-ships.net/company/84f942dd7da137656bcd2716543422d9#.XP6sadNKjaY  https://world-ships.net/company/7fe66954a759aa4e450756566606f9a5#.XP1uttNKjaY  http://www.hoovers.com/company-information/cs/company-profile.baltmed_reefer_service_ltd.20e00537525b04a5.html  https://panjiva.com/Baltmed-Reefer-Services-Ltd/39156111,NA\n273312860,GARMONIYA,RUS,8516639,UERQ,carrier,103,4295,NA,YUZMORRYBFLOT,\"UL ZAVODSKAYA 16, YUZHNO-MORSKOY, NAKHODKA, PRIMORSKIY KRAY, 692954, RUSSIA.\",RUS,3,1,0.33,NA,NA,NA,NA,NA,NA,NA,NA,NA\n273313270,SIMFONIYA,RUS,8516627,UFEF,carrier,103,4298,NA,YUZMORRYBFLOT,\"APARTMENT 20, UL FONTANNAYA 19, VLADIVOSTOK, PRIMORSKIY KRAY, 690091, RUSSIA.\",RUS,18,3,0.17,NA,NA,NA,NA,NA,NA,NA,NA,NA\n273324210,ARCTIC,RUS,8223464,UFOR,carrier,99.01,3526,NA,DILMAS,\"UL POGRANICHNAYA 72, NAKHODKA, PRIMORSKIY KRAY, 692910, RUSSIA.\",RUS,37,12,0.32,DILMAS CO LTD,GFW,DILMAS OOO,https://world-ships.net/company/dcb478cd6178621c5fc0c0dad2246662#.XPwkLdNKjaY  https://dilmas.ru/en/  https://www.emis.com/php/company-profile/RU/Dilmas_OOO__%D0%94%D0%B8%D0%BB%D0%BC%D0%B0%D1%81_%"
+   },
+   {
+    "name": "HS_reefers_and_bunkers.csv",
+    "size": 32345,
+    "saved": 32345,
+    "head": "ssvid,shipname_norm,flag,imo,callsign,vessel_class,length_m,tonnage_gt,engine_power_kw,gfw_owner,gfw_owner_address,gfw_owner_flag,all_encounters,HS_encounters,fraction_encounters_in_HS\n215338000,ANUKETPEARL,MLT,9395886,9HA2703,bunker,NA,5581,NA,ANUKET PEARL SHIPPING,\"CARE OF ABC MARITIME AG , RUE PERDTEMPS, 1, 1260 NYON, SWITZERLAND.\",CHE,4,1,0.25\n273210110,PAMYATKIROVA,RUS,8701040,UFXA,carrier,144.35,12403,7600,OLYMPIA,\"OFFICE 506, UL UNIVERSITETSKAYA 2G, KALININGRAD, 236040, RUSSIA.\",RUS,46,26,0.57\n273211110,PAMYATILICHA,RUS,8811675,UFYW,carrier,144.35,12406,7600,RUMB,\"CARE OF BALTMED REEFER SERVICES LTD , 5, XENIAS STREET & CHARILAOU TRIKOUPI, KIFISIA, 145 62 ATHENS, GREECE.\",RUS,16,1,0.06\n273312860,GARMONIYA,RUS,8516639,UERQ,carrier,103,4295,NA,YUZMORRYBFLOT,\"UL ZAVODSKAYA 16, YUZHNO-MORSKOY, NAKHODKA, PRIMORSKIY KRAY, 692954, RUSSIA.\",RUS,3,1,0.33\n273313270,SIMFONIYA,RUS,8516627,UFEF,carrier,103,4298,NA,YUZMORRYBFLOT,\"APARTMENT 20, UL FONTANNAYA 19, VLADIVOSTOK, PRIMORSKIY KRAY, 690091, RUSSIA.\",RUS,18,3,0.17\n273324210,ARCTIC,RUS,8223464,UFOR,carrier,99.01,3526,NA,DILMAS,\"UL POGRANICHNAYA 72, NAKHODKA, PRIMORSKIY KRAY, 692910, RUSSIA.\",RUS,37,12,0.32\n273335960,FRIOAGATES,RUS,9081631,UGKH,carrier,133.95,6964,NA,DILMAS,\"UL POGRANICHNAYA 72, NAKHODKA, PRIMORSKIY KRAY, 692910, RUSSIA.\",RUS,39,6,0.15\n273353640,EKATERINA,RUS,8603171,UBZH8,carrier,116.57,4148,3307.5,UNITED HUATONG MARITIME,\"UL PUSHKINSKAYA 40, VLADIVOSTOK, PRIMORSKIY KRAY, 690002, RUSSIA.\",RUS,41,1,0.02\n273354920,ICEWIND,RUS,9003146,UBHH7,carrier,116.2,4280,NA,REFTRANSFLOT,\"UL VOKZALNAYA 1, PETROPAVLOVSK-KAMCHATSKIY, KAMCHATSKIY KRAY, 683000, RUSSIA.\",RUS,15,2,0.13\n273356610,PROLIVLONGA,RUS,8136740,UBXG4,carrier,172.1,13496,NA,LINE INVEST C,\"OFFICE 301, PEREULOK SHEVCHENKO 4, VLADIVOSTOK, PRIMORSKIY KRAY, 690091, RUSSIA.\",RUS,43,13,0.3\n273410910,LIMANSKIY,RUS,8423612,UGFF,carrier,78.7,2418,NA,LODIA,\"UL BERYOZOVAYA 30, VLADIVOSTOK, PRIMORSKIY KRAY, 690012, RUSSIA.\",RUS,13,2,0.15\n273421240,ANTONGURIN,RUS,8723402,UERJ,carrier,126.6,6689,NA,BEREG MECHTY,\"UL TUCHKOVSKAYA 3, MOSCOW, 117452, RUSSIA.\",RUS,47,16,0.34\n273441670,JUPITER,RUS,7700116,UDOW,carrier,71,1727,NA,VLADKRISTALL,\"UL 50-LET VLKSM 26-B, VLADIVOSTOK, PRIMORSKIY KRAY, 690077, RUSSIA.\",RUS,17,3,0.18\n273449080,SORAKSAN,RUS,8723361,UAYO,carrier,126.6,6648,NA,ZOLOTAYA DOLINA,\"CARE OF VOSTOKTRANSSHIPPING CO LTD , UL SVETLANSKAYA 83, VLADIVOSTOK, PRIMORSKIY KRAY, 690001, RUSSIA.\",RUS,36,11,0.31\n273512400,TAMBOV,RUS,8225723,UIMH,carrier,152"
+   }
+  ]
+ },
+ "zenodo greenhouses (Tong et al.)": [
+  {
+   "id": 10907151,
+   "title": "Global-scale greenhouse cultivation areas (Version 1)",
+   "doi": "10.5281/zenodo.10907151",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " This data set provides spatially explicit estimates of the area at 3 meters resolution directly used for greenhouse cultivation on a global scale. It was derived using PlanetScope data and Sentinel-2 data for the year 2019. This data set does not cover all existing greenhouses across the globe. The data can be viewed here:&nbsp; https://rs-cph.projects.earthengine.app/view/greenhouse.&nbsp;  Please contact xito@ign.ku.dk for data and inform us if you identify areas that require an update.  \n Any usage must be solely for Noncommercial education or scientific research purposes, and publication in academic or scientific research journals. Licensee agrees that all such publications must include an attribution that clearly and conspicuously identifies Planet Labs PBC. ",
+   "files": [
+    [
+     "global_greenhouse.zip",
+     843090561,
+     "https://zenodo.org/api/records/10907151/files/global_greenhouse.zip/content"
+    ]
+   ]
+  }
+ ],
+ "zenodo Global-PCG-10": [],
+ "zenodo plastic mulch": [
+  {
+   "id": 18251160,
+   "title": "Development and Performance Evaluation of Locally Manufactured Tractor-Drawn Plastic Mulch-Laying Implement Using Disc Plow at Different Forward Speeds",
+   "doi": "10.65141/ject.v2i1.n7",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " The plastic mulch-laying implement was locally developed for the mechanical application of plastic mulch. The implement was developed using locally available materials, resulting in a lower cost of production. It was evaluated to test the soil covering performance using a disc plow at different forward speeds. The implement was evaluated at five forward speeds. The effect of the forward speeds on actual field capacity, field efficiency, and unsecured mulch was studied. The results of the experiment showed that the average actual field capacity is 0.14 ha/hr (1.12 ha/day). At low speed, the actual field capacity decreased, and unsecured mulch increased by an average of 13% and 6%, respectively, compared to the forward speed. The highest field efficiency of 46.14% was achieved at a forward speed. By means of benefit-cost ratio analysis, the plastic mulch-laying implement showed that it is economically viable. The results of this study showed that the plastic mulch-laying implement is reliable and efficient for plastic mulch application. Hence, it recommends using the plastic mulch-laying implement to make raised beds and lay plastic mulch at a forward speed. ",
+   "files": [
+    [
+     "88-98_Ramos_Development and Performance Evaluation.pdf",
+     438837,
+     "https://zenodo.org/api/records/18251160/files/88-98_Ramos_Development%20and%20Performance%20Evaluation.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 4323198,
+   "title": "Low density-microplastics detected in sheep faeces and soil: A case study from the intensive vegetable farming in Southeast Spain",
+   "doi": "10.1016/j.scitotenv.2020.142653",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " One of the main sources of plastic pollution in agricultural fields is the plastic mulch used by farmers to improve crop production. The plastic mulch is often not removed completely from the fields after harvest. Over time, the plastic mulch that is left of the fields is broken down into smaller particles which are dispersed by the wind or runoff. In the Region of Murcia in Spain, plastic mulch is heavily used for intensive vegetable farming. After harvest, sheep are released into the fields to graze on the vegetable residues. The objective of the study was to assess the plastic contamination in agricultural soil in Spain and the ingestion of plastic by sheep. Therefore, three research questions were established: i) What is the plastic content in agricultural soils where plastic mulch is commonly used? ii) Do livestock ingest the microplastics found in the soil? iii) How much plastic could be transported by the livestock? To answer these questions, we sampled top soils (0&ndash;10&nbsp;cm) from 6 vegetable fields and collected sheep faeces from 5 different herds. The microplastic content was measured using density separation and visual identification. We found ~2&nbsp;&times;&nbs",
+   "files": [
+    [
+     "Beriot et al. 2021 Stoten faeces.pdf",
+     1666017,
+     "https://zenodo.org/api/records/4323198/files/Beriot%20et%20al.%202021%20Stoten%20faeces.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 10253188,
+   "title": "Data from: Plastic mulches reduce abundance of some arthropods but are not detrimental to pollinators in primocane raspberries",
+   "doi": "10.5061/dryad.dr7sqvb52",
+   "licence": {
+    "id": "cc-zero"
+   },
+   "rights": "open",
+   "about": " Cultural practices modify agroecosystems to prevent or reduce pest outbreaks, but they may be detrimental to beneficial arthropods and non-target effects are not commonly evaluated. Plastic mulches are an effective management practice for spotted-wing drosophila ( Drosophila suzukii  Matsumura) since they increase UV radiance in the plant canopy to reduce larval infestation of fruit. In this two-year study, we evaluated how black, white, and metallic plastic mulches impact populations of arthropods, including predators of  D. suzukii  and raspberry pollinators in Wisconsin. The three plastic mulches did not affect arthropod richness and did not affect the abundance of about 65% of arthropod groups identified. In the raspberry canopy, the black mulch decreased the abundance of Orthoptera and Thysanoptera and increased  Orius  spp.; the white mulch increased Diptera, Thysanoptera, and  Orius  spp.; and the metallic mulch decreased Coleoptera, micro-Hymenoptera, Orthoptera, and Thysanoptera. On the ground, all mulches decreased the abundance of Gryllidae, the black and metallic increased Formicidae, and the white increased Staphylinidae. We reported ten insect groups visiting raspber",
+   "files": [
+    [
+     "Pitfall_data_JAE.csv",
+     51092,
+     "https://zenodo.org/api/records/10253188/files/Pitfall_data_JAE.csv/content"
+    ],
+    [
+     "Sticky_card_data_JAE.csv",
+     59993,
+     "https://zenodo.org/api/records/10253188/files/Sticky_card_data_JAE.csv/content"
+    ],
+    [
+     "README.md",
+     4871,
+     "https://zenodo.org/api/records/10253188/files/README.md/content"
+    ]
+   ]
+  },
+  {
+   "id": 20458288,
+   "title": "Application of Various Mulches to Increase Yield of Several Black Rice Genotypes Intercropped with Mungbean under Aerobic Irrigation System",
+   "doi": "10.5281/zenodo.20458288",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " Black rice is widely consumed because of its beneficial effects on human health. However, its productivity is still low, while mulching has been reported to increase crop yield. This study aimed to determine the effects of different mulches on the growth and yield of three promising black rice lines grown on raised beds under an aerobic irrigation system. The experiment was conducted in Dasan Tebu, West Lombok Regency (Indonesia), using a split-plot design with three replications and two treatment factors, namely black rice promising lines (G3, G6, G9) as the main plots and mulch types (M0 = no mulch, M1 = rice straw mulch, M2 = silver&ndash;black plastic mulch) as the subplots. The results showed no significant interaction between black rice genotypes and mulch types, indicating that all three genotypes responded similarly to the mulch treatments, and among the two factors, mulch type was more dominant than genotype in affecting the growth and yield of black rice under the aerobic irrigation system. Mulching significantly increased black rice grain yield, with the highest grain yield (31.54 g/clump) obtained under rice straw mulch treatment compared with plastic mulch (29.30 g/cl",
+   "files": [
+    [
+     "13ijlsar.pdf",
+     160877,
+     "https://zenodo.org/api/records/20458288/files/13ijlsar.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 7421558,
+   "title": "Mulching Material and Growing Season Effect on the Expression of Agromorphological Traits of Onion (Allium cepa L.) Variety ARES in Korhogo, North of Cote-d-Ivoire",
+   "doi": "10.5281/zenodo.7421558",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": "  C&ocirc;te d&#39;Ivoire is not self-sufficient in onion. To make it autonomous, one of the solutions would be to provide farmers the appropriate varieties with an optimal cultural technique. It is in this perspective that this study has been conducted. Its objective is to evaluate the agromorphological performance of onion variety ARES in rainy and dry seasons with two mulching materials (Rice bran and plastic mulch). In this study, Karibou, dry season onion variety, has been used as control. The number of plants was 100 per variety on a usable area (S&sup2;) of 1.40 m&sup2; for a bed. The results of the work revealed that the rice bran mulch has a positive effect on agromorphological characteristics compared to the plastic bag mulch and the non-mulch control. With rice bran mulch, the average mass of the bulbs has been 77.82g. The beds with plastic bag mulch and those without mulch registered the respective overage of 42.75 and 47.17 g. The beds with rice bran mulch had the highest bulb yields of 7.20 kg/S&sup2; (51 tons per hectare), followed by the plants without mulch which averaged 4.35 kg/S&sup2; (31 tons per hectare). The lowest yield has been obtained with the bagged mulc",
+   "files": [
+    [
+     "Volume 6 Issue 5 Paper 4.pdf",
+     1508154,
+     "https://zenodo.org/api/records/7421558/files/Volume%206%20Issue%205%20Paper%204.pdf/content"
+    ]
+   ]
+  }
+ ],
+ "zenodo Indigenous lands conversion risk": [
+  {
+   "id": 21188697,
+   "title": "\"Daga mi kataguan mi\": Discoursing  Laudato Si' Toward a More Meaningful  Indigenous Theology of Land in the  Cordilleras",
+   "doi": "10.5281/zenodo.21188697",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": "  ABSTRACT   \n  There have been several instances in the Philippines where the government, sometimes in collaboration with private entities, has taken advantage of Indigenous lands for development projects. These situations often involve conflicts between the need for national development and the protection of Indigenous rights. These situations highlight the ongoing struggle between the government's development agenda and the need to protect the rights and lands of Indigenous Peoples in the Cordillera and other parts of the Philippines. While development is necessary, it should be balanced with respect for Indigenous cultures, rights, and the environment. With these pressing problems, this study is an attempt to raise the level of discussion on the imperative of restoring the Cordilleran land theology and to propose some general suggestions on how to shape a more relevant and meaningful Indigenous land theology through Laudato Si'. Laudato Si' claims   a necessity to show particular concern for Indigenous communities and their cultural traditions. They are not merely one minority among others but should be the principal dialogue partners, especially when large projects affecting t",
+   "files": [
+    [
+     "FICSS-Journal_July 2025-Final (1)-part-9.pdf",
+     614052,
+     "https://zenodo.org/api/records/21188697/files/FICSS-Journal_July%202025-Final%20(1)-part-9.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 8003413,
+   "title": "Observing the balance \"Nature – Human\" by indigenous peoples as a condition for sustain-able development of the territory",
+   "doi": "10.5281/zenodo.8003413",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": "  The important condition for modern tourist destinations is balanced development of the territory. It is the focus of the article. The format of sustainable development of the territory, in turn, is considered through hunting. An essential result of the study is an analysis of the sustainable development of the reserves of Canadian indigenous peoples. The article studies process of historical balanced development of territories (reservations of indigenous peoples), which is based on certain rules and principles. The author considers the process of tourist nature management by indigenous peoples in Canadian territories and explains the importance and necessity of a clear segmentation of recreational lands. On a cartographic basis, the reserves of the indigenous peoples of the Canadian province of Quebec are shown, where rural nature management is being formed to a greater or lesser extent. It is the places of historical residence of autochthonous peoples that are an example of maintaining a balance between nature and man, where in modern times it is necessary to single out zones of traditional nature management and zones with a recreational function.  ",
+   "files": [
+    [
+     "11 132-138 Tolstykh.pdf",
+     288922,
+     "https://zenodo.org/api/records/8003413/files/11%20132-138%20Tolstykh.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 6815699,
+   "title": "COUSHATTA BASKET WEAVERS: MAPPING GIFT ECONOMY",
+   "doi": "10.5281/zenodo.6815699",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " &ldquo;True Indigenous formulations are non-intrusive and build frameworks of respectful coexistence by acknowledging the integrity and autonomy of the various constituent elements of the relationship.&rdquo; \nAlfred Taiaiake (2005) \nArizona State University (ASU), in partnership with the Coushatta Tribe Council, the Coushatta Heritage Department, archivists and community members, funded by the Stowe Endowment Fund, are collaborating on generating the geospatial data from various resources. The oral histories, archeological findings, and cultural items held in public and private collections contain data about the Coushatta ecological knowledge and land stewardship practices. Based on this data, we developed the map of basket weavers&rsquo; housing along Bayou Blue, ca. 1970s (Langley, Bates, 2021, 23). The map demonstrates the strong connection of the basket weavers&rsquo; homesteads to the swamps, rivers, and pinewoods where all basket materials were collected. The clusters of homesteads show the community density that help transfer information and knowledge to the next generations. The map intended to serve as a geo-argument to support the claim about the Coushatta basket weavin",
+   "files": [
+    [
+     "Spatial_Humanities2022_poster_Melkozernova.pdf",
+     152111,
+     "https://zenodo.org/api/records/6815699/files/Spatial_Humanities2022_poster_Melkozernova.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 6818696,
+   "title": "COUSHATTA BASKET WEAVERS: MAPPING GIFT ECONOMY",
+   "doi": "10.5281/zenodo.6818696",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": "  &ldquo;True Indigenous formulations are non-intrusive and build frameworks of respectful coexistence by acknowledging the integrity and autonomy of the various constituent elements of the relationship.&rdquo;  \nAlfred Taiaiake (2005) \nArizona State University (ASU), in partnership with the Coushatta Tribe Council, the Coushatta Heritage Department, archivists and community members, funded by the Stowe Endowment Fund, are collaborating on generating the geospatial data from various resources. The oral histories, archeological findings, and cultural items held in public and private collections contain data about the Coushatta ecological knowledge and land stewardship practices. Based on this data, we developed the map of basket weavers&rsquo; housing along Bayou Blue, ca. 1970s (Langley, Bates, 2021, 23). The map demonstrates the strong connection of the basket weavers&rsquo; homesteads to the swamps, rivers, and pinewoods where all basket materials were collected. The clusters of homesteads show the community density that help transfer information and knowledge to the next generations. The map intended to serve as a geo-argument to support the claim about the Coushatta basket weav",
+   "files": [
+    [
+     "Spatial_Humanities2022_poster_Melkozernova.pdf",
+     152111,
+     "https://zenodo.org/api/records/6818696/files/Spatial_Humanities2022_poster_Melkozernova.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 5579086,
+   "title": "Brazilian Amazon indigenous peoples threatened by mining bill",
+   "doi": "10.1088/1748-9326/abb428",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " The Brazilian Amazon has the highest concentration of indigenous peoples in the world. Recently, the Brazilian government sent a bill to Congress to regulate commercial mining in indigenous lands. This work analyzes the risks of the proposed mining bill to Amazonian indigenous peoples and their lands. To evaluate the possible impact of the new mining bill, we consider all mining license requests registered in Brazil&rsquo;s National Mining Agency that overlap indigenous lands as potential mining areas in the future. The existing mining requests cover 176 000 km2 of indigenous lands, a factor 3000 more than the area of current illegal mining. Considering only these existing requests, about 15% of the total area of ILs in the region could be directly affected by mining if the bill is approved. Ethnic groups like Yudj&acute;a, Kayap&acute;o, Apala&iacute;, Wayana, and Katuena may have between 47% and 87% of their lands impacted. Gold mining, which has previously shown to cause mercury contamination, death of indigenous people due to diseases, and biodiversity degradation, accounts for 64% of the requested areas. We conclude that the proposed bill is a significant threat to Amazonian ",
+   "files": [
+    [
+     "Rorato et al. - 2020 - Brazilian amazon indigenous peoples threatened by .pdf",
+     4074334,
+     "https://zenodo.org/api/records/5579086/files/Rorato%20et%20al.%20-%202020%20-%20Brazilian%20amazon%20indigenous%20peoples%20threatened%20by%20.pdf/content"
+    ]
+   ]
+  }
+ ],
+ "figshare Indigenous lands conversion risk": [
+  {
+   "id": 32474424,
+   "title": "Indigenous Peoples’ lands are threatened by industrial development; conversion risk assessment reveals need to support Indigenous stewardship",
+   "doi": "",
+   "url": "https://repository.mmu.ac.uk/articles/journal_contribution/Indigenous_Peoples_lands_are_threatened_by_industrial_development_conversion_risk_assessment_reveals_need_to_support_Indigenous_stewardship/32474424"
+  }
+ ],
+ "figshare Global-PCG-10": [
+  {
+   "id": 27731148,
+   "title": "<b>Global-PCG-10: a 10-m global map of plastic-covered greenhouses derived from Sentinel-2 in 2020</b>",
+   "doi": "10.6084/m9.figshare.27731148.v2",
+   "url": "https://figshare.com/articles/dataset/_b_Global-PCG-10_a_10-m_global_map_of_plastic-covered_greenhouses_derived_from_Sentinel-2_in_2020_b_/27731148"
+  }
+ ],
+ "zenodo pollinator": [
+  {
+   "id": 3589751,
+   "title": "In this modern civilization, the society is running through a so called fast life style. Under the mask of fast life style we are continuously struggling to hide our faults in daily lives. As a result of which the entire society have become submerged under the dirty dump of diseases, a non sense habits. Among these dirts, obesity is one of the major threat to modern society, which is also a principal contributing factors of most of the diseases of this era. But unfortunately in most of the cases it is a self made condition. Obesity is not only a threatening condition but also a common manifestation of many other systemic diseases. Obesity also increases the risk of other diseases. Therefore 'World Health Organization' WHO defined that \"obesity is a global problem\". This paper deals with obesity, it causes pathogenesis, prevention and management and differential diagnosis method. This paper will admonish the society how we allow obesity in our life carelessly, how to get relief from it and the fate by this fatal condition. Arpan Laskar | Dr. Sinchan Das \"Obesity, A Global Threat\" Published in International Journal of Trend in Scientific Research and Development (ijtsrd), ISSN: 2456-6470, Volume-3 | Issue-5 , August 2019, URL: https://www.ijtsrd.com/papers/ijtsrd25274.pdf",
+   "doi": "10.5281/zenodo.3589751",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "open",
+   "about": " In this modern civilization, the society is running through a so called fast life style. Under the mask of fast life style we are continuously struggling to hide our faults in daily lives. As a result of which the entire society have become submerged under the dirty dump of diseases, a non sense habits. Among these dirts, obesity is one of the major threat to modern society, which is also a principal contributing factors of most of the diseases of this era. But unfortunately in most of the cases it is a self made condition. Obesity is not only a threatening condition but also a common manifestation of many other systemic diseases. Obesity also increases the risk of other diseases. Therefore &#39;World Health Organization&#39; WHO defined that &quot;obesity is a global problem&quot;. This paper deals with obesity, it causes pathogenesis, prevention and management and differential diagnosis method. This paper will admonish the society how we allow obesity in our life carelessly, how to get relief from it and the fate by this fatal condition. Arpan Laskar | Dr. Sinchan Das &quot;Obesity, A Global Threat&quot; Published in International Journal of Trend in Scientific Research and Deve",
+   "files": [
+    [
+     "53 Obesity, A Global Threat.pdf",
+     2473615,
+     "https://zenodo.org/api/records/3589751/files/53%20Obesity,%20A%20Global%20Threat.pdf/content"
+    ]
+   ]
+  },
+  {
+   "id": 21702770,
+   "title": "Mapping global pollinator dependence in natural vegetation and cropland reveals high vulnerability in the tropics",
+   "doi": "10.5281/zenodo.21702770",
+   "licence": {
+    "id": "cc-by-4.0"
+   },
+   "rights": "restricted",
+   "about": " Guide to code files: \n 1_Estimating_pollinator_dependence_for_natural_vegetation \n A file including the code used to collate and model pollinator dependence values for 135, 633 species of wild plant, and to create a dataset showing the plausible range of values for the natural vegetation average in each grid cell.&nbsp; \n 2_Estimating_pollinator_dependence_for_cropland \n A file including the code used to collate pollinator dependence values for 98 crops, and create a dataset showing the plausible range of values for the cropland average in each grid cell. \n 3_Composite_pollinator_dependence_map \n A file including the code used to weight values of pollinator dependence in natural vegetation and cropland by respective land cover fractions, to generate a map of pollinator dependence across land cover types. \n 4_Biodiversity_impact_assessment \n A file including the code used to assess where pollinator dependence in natural vegetation may lead to vulnerabilities for ecosystems and biodiversity. \n 5_Cropland_impact_assessment \n A file including the code used to assess where overlapping high pollinator dependence in natural vegetation and cropland may lead to vulnerabilities for crops. \n",
+   "files": []
+  },
+  {
+   "id": 3997414,
+   "title": "Reliably predicting pollinator abundance: challenges of calibrating process-based ecological models",
+   "doi": "10.5061/dryad.9cnp5hqfw",
+   "licence": {
+    "id": "cc-zero"
+   },
+   "rights": "open",
+   "about": " 1. Pollination is a key ecosystem service for global agriculture but evidence of pollinator population declines is growing. Reliable spatial modelling of pollinator abundance is essential if we are to identify areas at risk of pollination service deficit and effectively target resources to support pollinator populations. Many models exist which predict pollinator abundance but few have been calibrated against observational data from multiple habitats to ensure their predictions are accurate. \n\n 2. We selected the most advanced process-based pollinator abundance model available and calibrated it for bumblebees and solitary bees using survey data collected at 239 sites across Great Britain. We compared three versions of the model: one parameterised using estimates based on expert opinion, one where the parameters are calibrated using a purely data-driven approach and one where we allow the expert opinion estimates to inform the calibration process. \n\n 3. All three model versions showed significant agreement with the survey data, demonstrating this model's potential to reliably map pollinator abundance. However, there were significant differences between the nesting/floral attractive",
+   "files": [
+    [
+     "floralCover.csv",
+     4966,
+     "https://zenodo.org/api/records/3997414/files/floralCover.csv/content"
+    ],
+    [
+     "av.csv",
+     60,
+     "https://zenodo.org/api/records/3997414/files/av.csv/content"
+    ],
+    [
+     "distances.csv",
+     177,
+     "https://zenodo.org/api/records/3997414/files/distances.csv/content"
+    ],
+    [
+     "growth.csv",
+     535,
+     "https://zenodo.org/api/records/3997414/files/growth.csv/content"
+    ],
+    [
+     "lfn.csv",
+     745,
+     "https://zenodo.org/api/records/3997414/files/lfn.csv/content"
+    ],
+    [
+     "poll_names.csv",
+     347,
+     "https://zenodo.org/api/records/3997414/files/poll_names.csv/content"
+    ],
+    [
+     "attract.csv",
+     21665,
+     "https://zenodo.org/api/records/3997414/files/attract.csv/content"
+    ],
+    [
+     "TransectSurveyData.csv",
+     72337,
+     "https://zenodo.org/api/records/3997414/files/TransectSurveyData.csv/content"
+    ]
+   ]
+  },
+  {
+   "id": 13532875,
+   "title": "The global distribution of Bacillus anthracis and associated anthrax risk to humans, livestock and wildlife",
+   "doi": "10.5281/zenodo.13532875",
+   "licence": null,
+   "rights": "restricted",
+   "about": "(Uploaded by Plazi for the Bat Literature Project) Bacillus anthracis is a spore-forming, Gram-positive bacterium responsible for anthrax, an acute infection that most significantly affects grazing livestock and wild ungulates, but also poses a threat to human health. The geographic extent of B. anthracis is poorly understood, despite multi-decade research on anthrax epizootic and epidemic dynamics; many countries have limited or inadequate surveillance systems, even within known endemic regions. Here, we compile a global occurrence dataset of human, livestock and wildlife anthrax outbreaks. With these records, we use boosted regression trees to produce a map of the global distribution of B. anthracis as a proxy for anthrax risk. We estimate that 1.83 billion people (95% credible interval (CI): 0.59–4.16 billion) live within regions of anthrax risk, but most of that population faces little occupational exposure. More informatively, a global total of 63.8 million poor livestock keepers (95% CI: 17.5–168.6 million) and 1.1 billion livestock (95% CI: 0.4–2.3 billion) live within vulnerable regions. Human and livestock vulnerability are both concentrated in rural rainfed systems throug",
+   "files": []
+  },
+  {
+   "id": 10034058,
+   "title": "Global Seismic Risk Map",
+   "doi": "10.5281/zenodo.10034058",
+   "licence": {
+    "id": "cc-by-sa-4.0"
+   },
+   "rights": "open",
+   "about": " The Global Seismic Risk Map (v2023.1) poster comprises three global maps, and a ranking of the top 15 countries according to five risk metrics. These results are an update of the global maps released in 2018, as described in Silva et al. (2020). The main map presents the geographic distribution of average annual loss of built-up area due to ground shaking in the residential, commercial and industrial building stock. It does not consider the effects \nof tsunamis, liquefaction, landslides, and fires following earthquakes. The Global Seismic Hazard Map depicts the geographic distribution of the Peak Ground Acceleration (PGA) with a 10% probability of being exceeded in 50 years, computed for reference soil conditions (shear wave velocity based on topography). The Global Exposure Map depicts the geographic distribution of residential, commercial, and industrial buildings. The average annual losses and number of buildings are presented on a hexagonal grid, with a spacing of 0.30 x 0.34 decimal degrees (approximately 1,000 km2 at the equator). The central bar plots present the ranking of the top 15 countries or territories according to five risk metrics: Average Annual Economic losses (i",
+   "files": [
+    [
+     "GEM_Global_Seismic_Risk_Map_2023-1_fatalities.png",
+     17720141,
+     "https://zenodo.org/api/records/10034058/files/GEM_Global_Seismic_Risk_Map_2023-1_fatalities.png/content"
+    ],
+    [
+     "GEM_Global_Seismic_Risk_Map_2023-1_area.png",
+     18029486,
+     "https://zenodo.org/api/records/10034058/files/GEM_Global_Seismic_Risk_Map_2023-1_area.png/content"
+    ],
+    [
+     "GEM_Global_Seismic_Risk_Map_2023-1_losses.png",
+     17935103,
+     "https://zenodo.org/api/records/10034058/files/GEM_Global_Seismic_Risk_Map_2023-1_losses.png/content"
+    ],
+    [
+     "GEM_Global_Seismic_Risk_Map_2023-1_buildings.png",
+     18257580,
+     "https://zenodo.org/api/records/10034058/files/GEM_Global_Seismic_Risk_Map_2023-1_buildings.png/content"
+    ],
+    [
+     "GEM_Global_Risk_Map_2023_poster_v1.1.pdf",
+     35715410,
+     "https://zenodo.org/api/records/10034058/files/GEM_Global_Risk_Map_2023_poster_v1.1.pdf/content"
+    ]
+   ]
+  }
+ ],
+ "unodc": {
+  "https://data.unodc.org": {
+   "final": "https://data.unodc.org",
+   "type": "text/html",
+   "bytes": 767,
+   "title": "This service is temporarily down for scheduled maintenance and will be back online shortly.",
+   "links": []
+  },
+  "https://dataunodc.un.org/dp-wildlife-seizures": {
+   "final": "https://data.unodc.org/",
+   "type": "text/html",
+   "bytes": 767,
+   "title": "This service is temporarily down for scheduled maintenance and will be back online shortly.",
+   "links": []
+  },
+  "https://dataunodc.un.org/dp-cjs-personnel": {
+   "final": "https://data.unodc.org/",
+   "type": "text/html",
+   "bytes": 767,
+   "title": "This service is temporarily down for scheduled maintenance and will be back online shortly.",
+   "links": []
+  }
+ }
+}

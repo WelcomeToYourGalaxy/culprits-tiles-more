@@ -1,0 +1,11 @@
+{
+ "built": "2026-12-24T09:13:44+00:00",
+ "record": "https://zenodo.org/api/records/14055244",
+ "doi": "10.5281/zenodo.14055244",
+ "licence": "cc-by-4.0",
+ "hexagons": 3359,
+ "source_projection": "PROJCS[\"ETRS_1989_LAEA\",GEOGCS[\"GCS_ETRS_1989\",DATUM[\"D_ETRS_1989\",SPHEROID[\"GRS",
+ "plastic_mulched_ha": 103055,
+ "plastic_covers_ha": 37280,
+ "farmland_ha": 12944027
+}
