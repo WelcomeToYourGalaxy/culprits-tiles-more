@@ -1,17 +1,17 @@
 {
  "probes": {
   "canada_offenders_registry": [
-   217565
+   218869
   ],
   "england_ea_prosecutions": [
    5508,
    5508
   ],
   "england_ea_enforcement": [
-   314794
+   313650
   ],
   "us_epa_echo_downloads": [
-   100115
+   100388
   ],
   "peru_oefa_sanctioned": [
    "HTTP Error 404: Not Found"
@@ -21,14 +21,14 @@
   ],
   "chile_sma_sanctions": [
    3964,
-   3979
+   3984
   ],
   "mexico_profepa": [
    "HTTP Error 403: Forbidden",
    "HTTP Error 403: Forbidden"
   ],
   "colombia_sanctions": [
-   18305,
+   18307,
    129
   ],
   "ireland_epa": [
@@ -44,8 +44,8 @@
    69724
   ]
  },
- "at": 1797773238.5787368,
- "when": "2026-12-20",
+ "at": 1798383500.299878,
+ "when": "2026-12-27",
  "ibama_embargos": {
   "rows": 113878,
   "placed": 91852,
@@ -60,7 +60,7 @@
   "coordinates": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/coordenada/coordenada.json"
  },
  "errors": {
-  "ibama_embargos": "no embargo file answered: https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.csv: <urlopen error [Errno -5] No address associated with hostname> | https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.json: <urlopen error [Errn",
-  "ibama_infractions": "<urlopen error [Errno -5] No address associated with hostname>"
+  "ibama_embargos": "no embargo file answered: https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.csv: HTTP Error 403: Forbidden | https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_embargo/termo_embargo/termo_embargo.json: HTTP Error 403: Forbidden | https://dadosabertos.ibama.go",
+  "ibama_infractions": "HTTP Error 403: Forbidden"
  }
 }
