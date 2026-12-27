@@ -13,13 +13,13 @@
    "file": "whaling_logbooks.pmtiles",
    "from": 0,
    "to": 1,
-   "bytes": 135614
+   "bytes": 135615
   },
   {
    "file": "whaling_logbooks_z2.pmtiles",
    "from": 2,
    "to": 3,
-   "bytes": 965179
+   "bytes": 965180
   },
   {
    "file": "whaling_logbooks_z4.pmtiles",
@@ -58,5 +58,5 @@
    ]
   }
  ],
- "date": "2026-12-20"
+ "date": "2026-12-27"
 }
