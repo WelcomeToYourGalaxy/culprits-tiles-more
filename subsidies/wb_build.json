@@ -1,10 +1,10 @@
 {
  "read": 22729,
  "total_said": 22729,
- "rated": 1327,
- "points": 8622,
+ "rated": 1332,
+ "points": 8627,
  "placed_by_aiddata": 480,
- "placed_at_country": 772,
+ "placed_at_country": 777,
  "aiddata": "https://raw.githubusercontent.com/AidData-WM/public_datasets/master/geocoded/WorldBank_GeocodedResearchRelease_Level1_v1.4.2.zip",
  "not_placed": 75,
  "fields": [
@@ -32,5 +32,5 @@
   "totalcommamt",
   "url"
  ],
- "date": "2026-12-21"
+ "date": "2026-12-28"
 }
