@@ -8,12 +8,10 @@
   "class": 292,
   "countryCode": 291,
   "establishmentMeans": 292,
-  "eventDate": 102,
   "family": 292,
   "habitat": 281,
   "isInvasive": 289,
   "kingdom": 292,
-  "locality": 80,
   "locationID": 225,
   "occurrenceStatus": 291,
   "order": 292,
@@ -22,6 +20,8 @@
   "taxonID": 292,
   "taxonRank": 290,
   "taxonomicStatus": 288,
+  "eventDate": 102,
+  "locality": 80,
   "associatedReferences": 3,
   "associatedTaxa": 3,
   "basisOfRecord": 3,
@@ -66,5 +66,5 @@
   "islandGroup": 1,
   "identifier": 1
  },
- "made": "2026-12-21T18:50:39Z"
+ "made": "2026-12-28T21:28:02Z"
 }
