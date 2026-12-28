@@ -1,5 +1,13 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-28",
+ "zoos_kml": {
+  "placemarks": 10451,
+  "named_like_aquariums": 882
+ },
+ "failed": [
+  "breeding: no Overpass instance answered (HTTP Error 504: Gateway Timeout)",
+  "zoos: no Overpass instance answered (HTTP Error 504: Gateway Timeout)"
+ ],
  "breeding": {
   "places": 8888,
   "kinds": {
@@ -338,7 +346,8 @@
    "breeding crane": 1,
    "breeding turtle;dove": 1,
    "breeding koala": 1
-  }
+  },
+  "kept_from": "2026-12-26"
  },
  "zoos": {
   "places": 11104,
@@ -385,10 +394,7 @@
    "rabbit": 1,
    "farm animals": 1,
    "birds;butterfly": 1
-  }
- },
- "zoos_kml": {
-  "placemarks": 10451,
-  "named_like_aquariums": 882
+  },
+  "kept_from": "2026-12-26"
  }
 }

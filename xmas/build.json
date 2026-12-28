@@ -1,15 +1,14 @@
 {
  "sources": {
   "Google My Maps": "not read (not well-formed (invalid token): line 17293, column 84)",
-  "OpenStreetMap tags": "1572 places",
-  "OpenStreetMap names": "1509 places"
+  "OpenStreetMap tags": "1682 places",
+  "OpenStreetMap names": "not read (no Overpass instance answered (HTTP Error 504: Gateway Timeout))"
  },
- "places": 3081,
- "read": 3081,
+ "places": 1682,
+ "read": 1682,
  "groups": {
-  "Place selling Christmas trees": 483,
-  "Christmas tree farm": 1466,
-  "Other place named for Christmas trees": 1132
+  "Place selling Christmas trees": 385,
+  "Christmas tree farm": 1297
  },
- "date": "2026-11-30"
+ "date": "2026-12-28"
 }

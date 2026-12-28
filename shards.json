@@ -1,16 +1,16 @@
 {
- "made": "2026-12-27T19:46:26Z",
+ "made": "2026-12-28T20:29:48Z",
  "about": "Which site holds each folder of culprits-tiles-more's map data. Read by every map; written by .github/publish.py.",
  "sites": {
   "home": {
    "repo": "culprits-tiles-more",
    "base": "https://welcometoyourgalaxy.github.io/culprits-tiles-more/",
-   "bytes": 8370366665
+   "bytes": 8369839135
   },
   "shard-1": {
    "repo": "culprits-tiles-shard-1",
    "base": "https://welcometoyourgalaxy.github.io/culprits-tiles-shard-1/",
-   "bytes": 3556557543
+   "bytes": 3560964210
   }
  },
  "units": {
