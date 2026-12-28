@@ -19,16 +19,15 @@
   "RL.SC": 5691,
   "RL.SC_LB": 5691,
   "RL.SC_UB": 5691,
-  "RL.EST": 5691,
+  "RL.EST": 216,
   "CC.SC": 5588,
   "CC.SC_LB": 5588,
   "CC.SC_UB": 5588,
   "CC.EST": 5588
  },
- "countries": 208,
+ "countries": 209,
  "not placed (regions and groups)": [
   "French Guiana",
-  "Kosovo",
   "Martinique",
   "Monaco",
   "Naoero",
@@ -37,5 +36,5 @@
   "Tuvalu"
  ],
  "failed": false,
- "made": "2026-12-21T19:05:53Z"
+ "made": "2026-12-28T21:52:07Z"
 }
