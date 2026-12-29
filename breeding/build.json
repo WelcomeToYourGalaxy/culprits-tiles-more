@@ -1,15 +1,7 @@
 {
- "date": "2026-12-28",
- "zoos_kml": {
-  "placemarks": 10451,
-  "named_like_aquariums": 882
- },
- "failed": [
-  "breeding: no Overpass instance answered (HTTP Error 504: Gateway Timeout)",
-  "zoos: no Overpass instance answered (HTTP Error 504: Gateway Timeout)"
- ],
+ "date": "2026-12-29",
  "breeding": {
-  "places": 8888,
+  "places": 8891,
   "kinds": {
    "breeding cow": 2183,
    "breeding poultry": 1601,
@@ -52,6 +44,7 @@
    "breeding sheep;goat": 6,
    "breeding lama": 6,
    "breeding crocodile": 4,
+   "breeding poultry;chicken": 4,
    "breeding buffalo": 4,
    "breeding alpaka": 4,
    "breeding بره": 4,
@@ -61,7 +54,6 @@
    "breeding hen": 3,
    "breeding veal": 3,
    "breeding chicken;goat": 3,
-   "breeding poultry;chicken": 3,
    "breeding highland_cattle": 3,
    "breeding bisons": 3,
    "breeding wild_boar": 3,
@@ -304,6 +296,7 @@
    "breeding cow;poultry;chicken": 1,
    "breeding sturgeon": 1,
    "breeding pigeons": 1,
+   "breeding mucche": 1,
    "breeding lamb;sheep": 1,
    "breeding بره_و_گوسفند": 1,
    "breeding bird;pidgeon": 1,
@@ -335,6 +328,7 @@
    "breeding dog;cats": 1,
    "breeding dairy_cow;sahiwal_cow;holisten_fresion;goat": 1,
    "breeding shirohi_ajmeri_goat;shirohi_goat;ajmeri_goat;male;female": 1,
+   "breeding cow;beef;goat": 1,
    "breeding elephant": 1,
    "breeding cow;chicken;dog;rabbit;sheep": 1,
    "breeding frogs": 1,
@@ -346,16 +340,15 @@
    "breeding crane": 1,
    "breeding turtle;dove": 1,
    "breeding koala": 1
-  },
-  "kept_from": "2026-12-26"
+  }
  },
  "zoos": {
-  "places": 11104,
+  "places": 11110,
   "kinds": {
-   "zoo": 5270,
-   "petting zoo": 2140,
-   "aquarium": 1772,
-   "wildlife park": 647,
+   "zoo": 5275,
+   "petting zoo": 2141,
+   "aquarium": 1773,
+   "wildlife park": 646,
    "enclosure": 529,
    "aviary": 284,
    "safari park": 120,
@@ -394,7 +387,10 @@
    "rabbit": 1,
    "farm animals": 1,
    "birds;butterfly": 1
-  },
-  "kept_from": "2026-12-26"
+  }
+ },
+ "zoos_kml": {
+  "placemarks": 10451,
+  "named_like_aquariums": 882
  }
 }
