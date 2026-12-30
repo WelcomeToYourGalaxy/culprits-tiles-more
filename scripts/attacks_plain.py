@@ -87,6 +87,135 @@ TERMS = {
     "secretario": "Secretary", "secretaria": "Secretary", "fiscal": "Auditor", "miembro directivo": "Board member",
     "coordinador general": "General coordinator", "guardaparques": "Park ranger", "miembro del movimiento": "Member of the movement",
     "reportería": "Own reporting", "prensa": "Press", "reportes periodísticos": "News reports",
+    # Land of Resistance: jobs and posts the translation model could not put into English
+    "policía comunitario (cargo tradicional)": "Community police officer (traditional post)",
+    "líder social y ambiental": "Social and environmental leader",
+    "miembro de junta de acción comunal": "Member of a community action board",
+    "funcionario público ambiental": "Public servant, environment",
+    "médica tradicional": "Traditional healer",
+    "médico tradicional": "Traditional healer",
+    "ingeniero": "Engineer",
+    "ingeniero forestal": "Forestry engineer",
+    "albañil": "Bricklayer",
+    "profesor": "Teacher",
+    "maestra": "Teacher",
+    "líder campesino": "Peasant leader",
+    "periodista": "Journalist",
+    "barbero": "Barber",
+    "activistas": "Activists",
+    "campesinos": "Peasant farmers",
+    "comunidad indígena": "Indigenous community",
+    "biólogo": "Biologist",
+    "enfermero": "Nurse",
+    "carpintero": "Carpenter",
+    "artesano": "Craftsperson",
+    "ama de casa y agricultura": "Homemaker and farming",
+    "funcionario público": "Public servant",
+    "educador intercultural": "Intercultural educator",
+    "exdirigente de relaciones exteriores": "Former head of external relations",
+    "doctor en jurisprudencia": "Doctor of law",
+    "líder afrodescendiente": "Afro-descendant leader",
+    "organización afro": "Afro-descendant organisation",
+    "organización indígena": "Indigenous organisation",
+    "publicista": "Advertising professional",
+    "defensora de derechos humanos": "Human rights defender",
+    "ecólogo": "Ecologist",
+    "campesino/ex gobernador indígena de su comunidad": "Peasant farmer; former Indigenous governor of the community",
+    "campesino/ex gobernador indígena de su comunidad (cargo tradicional)": "Peasant farmer; former Indigenous governor of the community (traditional post)",
+    "campesino/comisario de la policía tradicional de su comunidad": "Peasant farmer; commissioner of the community's traditional police",
+    "campesino/presidente de bienes comunales de coloradas de la virgen": "Peasant farmer; president of the communal lands of Coloradas de la Virgen",
+    "campesino/ex gobernador tradicional de coloradas de la virgen": "Peasant farmer; former traditional governor of Coloradas de la Virgen",
+    "campesino/ha ocupado diversos cargos como autoridad tradicional de su comunidad": "Peasant farmer; has held several posts as a traditional authority of the community",
+    "campesino/segundo gobernador de jochi (cargo tradicional)": "Peasant farmer; second governor of Jochi (traditional post)",
+    "empresario/ex alcalde de ahumada": "Business owner; former mayor of Ahumada",
+    "empresario": "Business owner",
+    "abogado/licenciado en ciencias políticas y administración pública": "Lawyer; graduate in political science and public administration",
+    "abogado ambientalista": "Environmental lawyer",
+    "derechos humanos": "Human rights",
+    "médico": "Doctor",
+    "médico pediatra": "Paediatrician",
+    "agricultores/ganaderos": "Crop and livestock farmers",
+    "campesino/regidor de turismo y medio ambiente del municipio de ocuilan": "Peasant farmer; councillor for tourism and environment of Ocuilan municipality",
+    "ingeniera ambiental": "Environmental engineer",
+    "comerciantes": "Traders",
+    "activista/ex sacerdote": "Activist; former priest",
+    "campesinos/apicultores": "Peasant farmers and beekeepers",
+    "miembro del sistema de vigilancia comunitario de la tribu yaqui": "Member of the Yaqui tribe's community watch system",
+    "encargado de los pozos de agua comunitarios": "In charge of the community water wells",
+    "contador/presidente de la administración ciudadana del agua de coyotepec": "Accountant; president of Coyotepec's citizen water administration",
+    "ex presidente de la administración ciudadana del agua de coyotepec": "Former president of Coyotepec's citizen water administration",
+    "ecoturismo": "Ecotourism",
+    "campesina/miembro del comisariado ejidal de san pedro tlanixco": "Peasant farmer; member of the ejido commission of San Pedro Tlanixco",
+    "obrero": "Labourer",
+    "transportista": "Haulier",
+    "técnico en medioambiente": "Environmental technician",
+    "productor de plátanos": "Banana grower",
+    "productor de cacao": "Cocoa grower",
+    "defensora ambiental": "Environmental defender",
+    "investigador": "Researcher",
+    "ingeniera agrícola/activista": "Agricultural engineer; activist",
+    "emprendedora turística": "Tourism entrepreneur",
+    "gobernador, consejero": "Governor; councillor",
+    "líderesa nasa": "Nasa leader",
+    "líder nasa": "Nasa leader",
+    "operario de maquinaria pesada": "Heavy machinery operator",
+    "auxiliar de enfermería": "Nursing assistant",
+    "dirigente indígena y líder minero": "Indigenous leader and miners' leader",
+    "defensor de derechos humanos y ambientalista": "Human rights defender and environmentalist",
+    "guardaparque": "Park ranger",
+    "ex presidente del comisariado ejidal de la comunidad de cajón de cancio": "Former president of the ejido commission of Cajón de Cancio",
+    "activista/comunicador": "Activist; communicator",
+    "derechos territoriales y ambientales": "Territorial and environmental rights",
+    "defensa del territorio": "Defence of the territory",
+    "territorios y defensa de territorio": "Territories and defence of territory",
+    "parroco": "Parish priest",
+    "profesor y sindicalista": "Teacher and trade unionist",
+    "enfermero/representante de uno de los cuatro barrios de cherán": "Nurse; representative of one of the four neighbourhoods of Cherán",
+    "tesorero de bienes comunales de cherán": "Treasurer of the communal lands of Cherán",
+    "secretario de bienes comunales de cherán": "Secretary of the communal lands of Cherán",
+    "pescador y agricultor": "Fisher and farmer",
+    "agricultor y profesor": "Farmer and teacher",
+    "lideresa": "Leader",
+    "líder comunitario": "Community leader",
+    "dirigente comunitario": "Community leader",
+    "doctor": "Doctor",
+    "gobernador electo": "Governor-elect",
+    "tesorera": "Treasurer",
+    "simpatizante": "Supporter",
+    "secretario general": "Secretary general",
+    "secrecretario general": "Secretary general",
+    "ex presidente": "Former president",
+    "exdirigente": "Former leader",
+    "vicepresidenta": "Vice-president",
+    "exvicepresidente": "Former vice-president",
+    "ex consejero": "Former councillor",
+    "cofundador": "Co-founder",
+    "asesor": "Adviser",
+    "asesor jurídico": "Legal adviser",
+    "coordinador regional": "Regional coordinator",
+    "dirigente de relaciones exteriores": "Head of external relations",
+    "defensora de los derechos ambientales y derechos de los pueblos indígenas": "Defender of environmental rights and the rights of Indigenous peoples",
+    "dirigenta de la mujer": "Women's leader",
+    "representante de molleturo/ líder de san pedro de yumate": "Representative of Molleturo; leader of San Pedro de Yumate",
+    "dirigente de territorio": "Leader for territory",
+    "ex consejera de justicia": "Former councillor for justice",
+    "ex consejera mayor": "Former senior councillor",
+    "líder cafetero": "Coffee growers' leader",
+    "directora": "Director",
+    "coordinador del área de conservación biocultural": "Coordinator of the biocultural conservation area",
+    "director del área legal": "Head of the legal department",
+    "asistente dirección general": "Assistant to the general management",
+    "comité": "Committee",
+    "líder agrario de su comunidad": "Agrarian leader of the community",
+    "coordinadora del programa de territorio, derechos humanos y desarrollo": "Coordinator of the territory, human rights and development programme",
+    "responsable relaciones públicas y cooperación": "In charge of public relations and cooperation",
+    "miembro fundador": "Founding member",
+    "miembro del consejo comunitario": "Member of the community council",
+    "presidente suplente": "Deputy president",
+    "integrante y líder": "Member and leader",
+    "parte de los fundadores": "One of the founders",
+    "ex corregidor": "Former corregidor (local official)",
+    "corregidor": "Corregidor (local official)",
     # CIMI and CPT (Portuguese)
     "liderança": "Leader", "sem - terra": "Landless worker", "sem-terra": "Landless worker", "posseiro": "Land occupant (posseiro)",
     "posseira": "Land occupant (posseiro)", "trab. rural": "Rural worker", "trabalhador rural": "Rural worker", "assentado": "Land-reform settler",
@@ -165,7 +294,7 @@ CIMI_FAMILY = [
     ("Against the person: killings, attacks, threats", r"pessoa|assassin|les[õo]es|tentativ|racismo|amea[çc]a|sexual|abuso|murder|manslaughter|threat|bodily|abuse of power|racism|disappearance|misappropriation"),
 ]
 TEXT_FIELDS = {
-    "land_of_resistance": ("es", ["defence_activity", "event_description", "violence_context", "other_types_of_violence", "conflict_other_place", "event_other_place"]),
+    "land_of_resistance": ("es", ["defence_activity", "event_description", "violence_context", "other_types_of_violence"]),   # the place fields are names and stay as given
     "cimi_indigenous_violence": ("pt", ["description", "means_used", "type_of_damage_or_conflict", "circumstances", "motive_or_means_used", "measures_taken",
                                         "causes_and_circumstances", "consequences", "type_of_conflict", "type_of_conflict_and_parties", "type_of_damage",
                                         "type_of_activity", "situation", "section (as printed)", "chapter"]),
@@ -191,6 +320,17 @@ FILES = ["gw_killings", "cpt_massacres", "caci_indigenous", "frontline_cases", "
 
 def plain(s):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().lower().replace("'", "").replace("-", " ")).strip()
+
+
+def runaway(out, text):
+    """The model sometimes gets stuck and repeats one scrap of a word over and over."""
+    return bool(re.search(r"mainstremainstre|(.{2,25}?)\1{5,}", str(out)) and not re.search(r"(.{2,25}?)\1{5,}", str(text)))
+
+
+def listed(v):
+    """A list the source stored as text, such as "['amenaza', 'otro']": its items, or None."""
+    m = re.fullmatch(r"\s*\[(.*)\]\s*", v) if isinstance(v, str) else None
+    return re.findall(r"'([^']*)'", m.group(1)) if m else None
 
 
 class Translator:
@@ -231,6 +371,8 @@ class Translator:
         if not text or not lang or lang == "en":
             return None
         key = hashlib.sha1(f"{lang}|{text}".encode("utf-8")).hexdigest()
+        if key in self.cache and runaway(self.cache[key], text):
+            del self.cache[key]
         if key in self.cache:
             return self.cache[key]
         if time.time() - self.started > BUDGET:
@@ -242,6 +384,11 @@ class Translator:
             return None
         try:
             out = fn(text)
+            if runaway(out, text):   # once more, a sentence at a time
+                out = " ".join(fn(x) for x in re.split(r"(?<=[.!?;])\s+", text) if x.strip())
+            if runaway(out, text):
+                self.pending += 1
+                return None
         except Exception as e:  # noqa: BLE001
             print(f"attacks_plain: a text from {lang} could not be translated ({e})", flush=True)
             self.pending += 1
@@ -351,6 +498,12 @@ def tidy(name, feats, mt, report):
                     new[k] = v
                 continue
             if k in text_fields and isinstance(v, (str, list)) and lang and lang != "en":
+                items = listed(v)
+                if items is not None and all(x.lower() in TERMS for x in items):
+                    new[k] = "; ".join(TERMS[x.lower()] for x in items) or None
+                    if items:
+                        new[f"{k} (as published, {LANG_NAME.get(lang, lang)})"] = v
+                    continue
                 text = v if isinstance(v, str) else "; ".join(map(str, v))
                 if k == "description (Portuguese, as published)":
                     en = mt(text, lang)
