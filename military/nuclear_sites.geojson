@@ -150,27 +150,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     28.633333333333333,
-     53.3
-    ]
-   },
-   "properties": {
-    "name": "Military depot near Asipovichy",
-    "country": "Belarus",
-    "what the Nuclear Notebook says": "a military depot near Asipovichy in central Belarus is currently the most likely candidate for the storage of Russian nuclear weapons (drawn at the town: the depot is near it)",
-    "status": "likely",
-    "source": "https://thebulletin.org/premium/2025-12/the-changing-nuclear-landscape-in-europe/",
-    "summary of all states' arsenals": "https://fas.org/initiative/status-world-nuclear-forces/",
-    "position": "Wikidata's coordinates for Asipovichy (Q742161); the Notebook gives none",
-    "wikidata": "https://www.wikidata.org/wiki/Q742161",
-    "group": "most likely storage site"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -106.60916667,
      35.04027778
     ]
