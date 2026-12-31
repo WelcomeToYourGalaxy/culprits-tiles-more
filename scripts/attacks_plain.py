@@ -825,7 +825,7 @@ def main():
             report["areas"] = f"not drawn as shapes: {type(e).__name__}: {e}"
             print(f"attacks_plain: areas as shapes failed ({e})", flush=True)
     report["translations"] = {"kept": len(mt.cache), "made this run": mt.new, "not made yet (time budget or no model)": mt.pending,
-                              "engine": "Argos Translate (open-source, run on the build machine)", "trouble": mt.failed}
+                              "engine": "Argos Translate and, for 739 Land of Resistance texts, OPUS-MT with corrections (both open-source)", "trouble": mt.failed}
     (OUT / "build.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"attacks_plain: {mt.new} translated this run, {mt.pending} left for later runs", flush=True)
 
