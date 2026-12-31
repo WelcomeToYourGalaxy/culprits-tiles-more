@@ -569,6 +569,52 @@ def fld_tags(v):
     return list(dict.fromkeys(out)), unknown
 
 
+# Who the people in the CPT's tables were, put into English by hand (the model garbled them).
+CPT_PEOPLE = {
+    "(a)indígena": "Indigenous person",
+    "(o)indígena": "Indigenous person",
+    "índia": "Indigenous person",
+    "índio": "Indigenous person",
+    "indígenas": "Indigenous person",
+    "advogado/a": "Lawyer",
+    "advogado/ a": "Lawyer",
+    "aliadas": "Ally",
+    "aliado": "Ally",
+    "aliado/a": "Ally",
+    "atingida por barragem": "Person affected by a dam",
+    "atingido por barragem": "Person affected by a dam",
+    "ativista de direitos humanos": "Human rights activist",
+    "caiçara": "Caiçara (traditional coastal people)",
+    "camponês de fundo de pasto": "Fundo de pasto peasant (shared pasture)",
+    "camponês de fundo e fecho de pasto": "Fundo and fecho de pasto peasant (shared pasture)",
+    "castanheiro": "Brazil nut gatherer",
+    "criança": "Child",
+    "defensor público": "Public defender",
+    "delegado do trabalho": "Labour ministry delegate",
+    "extrativista": "Extractivist (forest gatherer)",
+    "funcionária pública": "Public servant",
+    "garimpeiro": "Wildcat miner (garimpeiro)",
+    "geraizeira": "Geraizeiro (traditional savanna people)",
+    "geraizeiro": "Geraizeiro (traditional savanna people)",
+    "indigenista": "Indigenist (works with Indigenous peoples)",
+    "liderança quilombola": "Quilombola leader",
+    "marisqueira": "Shellfish gatherer",
+    "ocupante": "Occupant",
+    "palmiteiro": "Heart-of-palm gatherer",
+    "pequena proprietária": "Smallholder",
+    "pequeno arrendatário": "Small tenant farmer",
+    "pescadora": "Fisher",
+    "quebradeira de coco": "Babassu nut breaker",
+    "quebradeiras de coco babaçu": "Babassu nut breaker",
+    "retireira": "Retireiro (traditional floodplain herder)",
+    "sem terra": "Landless worker",
+    "seringueira": "Rubber tapper",
+    "seringueiro": "Rubber tapper",
+    "trabalhador assalariado": "Wage worker",
+    "vazanteiro": "Vazanteiro (traditional riverbank farmer)",
+}
+CPT_SITUATION = {"conflitos pela água": "Water conflict", "conflito por terra": "Land conflict", "conflito por": "Land conflict", "conflito em área": "Conflict in an area (cut short in the table)", "saque": "Looting",
+                 "conflito em área quilombola": "Conflict on quilombola land", "conflito trabalhista": "Labour dispute", "conflito em área indígena": "Conflict on Indigenous land"}
 # The Pastoral Land Commission's land-conflict tables: every value of the word columns.
 CPT_LAND = {
     "assentados": "Land-reform settlers",
@@ -744,6 +790,12 @@ def tidy(name, feats, mt, report):
                 for u in unknown:
                     report["frontline tags not in the table"][u] = report["frontline tags not in the table"].get(u, 0) + 1
                 continue
+            if name in ("cpt_violence_tables", "cpt_threatened_2000_2011"):
+                hand = {"category": CPT_PEOPLE, "situation_of_violence": CPT_SITUATION}.get(k, {}).get(str(v).strip().lower())
+                if hand:
+                    new[k] = hand
+                    new[f"{k} (as given, Portuguese)"] = v
+                    continue
             if name == "cpt_land_conflicts" and k in CPT_LAND_FIELDS and str(v).lower() in CPT_LAND:
                 new[k] = CPT_LAND[str(v).lower()]
                 new[f"{k} (as given, Portuguese)"] = v
