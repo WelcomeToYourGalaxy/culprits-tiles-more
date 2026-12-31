@@ -569,6 +569,147 @@ def fld_tags(v):
     return list(dict.fromkeys(out)), unknown
 
 
+# The Pastoral Land Commission's land-conflict tables: every value of the word columns.
+CPT_LAND = {
+    "assentados": "Land-reform settlers",
+    "assentado": "Land-reform settlers",
+    "capataz, gerente ou administrador da fazenda": "Farm foreman, manager or administrator",
+    "comerciante": "Trader",
+    "empresário": "Businessperson or company",
+    "empresário internacional": "Foreign businessperson or company",
+    "fazendeiro": "Rancher or large farmer",
+    "força nacional de segurança": "National Public Security Force",
+    "funcionário público": "Public servant",
+    "garimpeiro": "Wildcat miner (garimpeiro)",
+    "governo estadual": "State government",
+    "governo federal": "Federal government",
+    "governo municipal": "Municipal government",
+    "grande arrendatário": "Large tenant farmer",
+    "grileiro": "Land grabber (grileiro)",
+    "hidrelétrica": "Hydroelectric company",
+    "igreja": "Church",
+    "judiciário": "Courts",
+    "madeireiro": "Logger",
+    "militar do exército": "Army soldier",
+    "milícia privada": "Private militia",
+    "mineradora": "Mining company",
+    "mineradora internacional": "Foreign mining company",
+    "ministério da marinha": "Ministry of the Navy",
+    "ocupante": "Occupant",
+    "outros": "Others",
+    "pequenos proprietários": "Smallholders",
+    "pequeno proprietário": "Smallholders",
+    "pescadores": "Fishers",
+    "pescador": "Fishers",
+    "pistoleiro": "Hired gunman",
+    "policial civil": "Civil police officer",
+    "policial militar": "Military police officer",
+    "posseiros": "Land occupants (posseiros)",
+    "posseiro": "Land occupants (posseiros)",
+    "presidente de cooperativa": "Head of a cooperative",
+    "segurança privada": "Private security",
+    "sem informação": "No information",
+    "traficante": "Drug trafficker",
+    "índio": "Indigenous person",
+    "agente pastoral": "Pastoral agent",
+    "aliados": "Allies",
+    "ambientalista": "Environmentalist",
+    "atingido por barragem": "People affected by dams",
+    "atingidos por barragens": "People affected by dams",
+    "ativista de direitos humanos": "Human rights activist",
+    "caiçara": "Caiçaras (traditional coastal people)",
+    "camponeses de fecho de pasto": "Fecho de pasto peasants (shared pasture)",
+    "camponeses de fundo de pasto": "Fundo de pasto peasants (shared pasture)",
+    "camponês de fundo e fecho de pasto": "Fundo and fecho de pasto peasants (shared pasture)",
+    "extrativista": "Extractivists (forest gatherers)",
+    "extrativistas": "Extractivists (forest gatherers)",
+    "faxinalenses": "Faxinalenses (traditional communal-land communities)",
+    "geraizeiro": "Geraizeiros (traditional savanna people)",
+    "indígenas": "Indigenous people",
+    "liderança": "Leader",
+    "liderança indígena": "Indigenous leader",
+    "quebradeiras de coco babaçu": "Babassu nut breakers",
+    "quilombola": "Quilombolas (Afro-Brazilian communities)",
+    "quilombolas": "Quilombolas (Afro-Brazilian communities)",
+    "retireiros": "Retireiros (traditional floodplain herders)",
+    "ribeirinho": "River-dwellers",
+    "ribeirinhos": "River-dwellers",
+    "sem terra": "Landless workers",
+    "seringueiro": "Rubber tappers",
+    "seringueiros": "Rubber tappers",
+    "sindicalista": "Trade unionist",
+    "trabalhador rural": "Rural worker",
+    "vazanteiros": "Vazanteiros (traditional riverbank farmers)",
+    "advogado": "Lawyer",
+    "político": "Politician",
+    "aquisição": "Being purchased",
+    "arrecadação": "Being taken into public ownership",
+    "assentamento": "Land-reform settlement",
+    "certificada": "Certified",
+    "declarada": "Declared",
+    "delimitada": "Delimited",
+    "demarcada": "Demarcated",
+    "desapropriada": "Expropriated",
+    "desapropriação suspensa": "Expropriation suspended",
+    "em desapropriação": "Being expropriated",
+    "em estudo": "Under study",
+    "em fase de reconhecimento": "In the process of recognition",
+    "grilada": "Taken with forged titles",
+    "homologada": "Ratified",
+    "indefinida": "Undefined",
+    "indenização": "Compensation",
+    "litígio": "In dispute",
+    "nenhuma": "None",
+    "não desapropriável": "Cannot be expropriated",
+    "reconhecida": "Recognised",
+    "sem vistoria": "Not inspected",
+    "termo de autorização de uso": "Permit to use the land",
+    "titulada": "Titled",
+    "vistoriada": "Inspected",
+    "área titulada": "Titled",
+    "devoluta": "Unallocated public land (devoluta)",
+    "devoluta grilada": "Unallocated public land taken with forged titles",
+    "particular": "Private",
+    "particular/pública": "Private and public",
+    "propriedade coletiva": "Collective property",
+    "propriedade estatal": "State property",
+    "pública": "Public",
+    "pública/grilada": "Public land taken with forged titles",
+    "área de proteção ambiental": "Environmental protection area",
+    "área de assentamento": "Land-reform settlement",
+    "área de posse": "Occupied without title (posse)",
+    "área indígena": "Indigenous land",
+    "área quilombola": "Quilombola land",
+    "aborto": "Miscarriage",
+    "agressão": "Assault",
+    "ameaça de expropriação": "Threat of expropriation",
+    "ameaça de morte": "Death threat",
+    "ameaça de prisão": "Threat of arrest",
+    "assassinato": "Murder",
+    "contaminação por agrotóxico": "Pesticide contamination",
+    "contaminação por minérios": "Contamination by mining",
+    "criminalização": "Criminalisation",
+    "cárcere privado": "Held captive",
+    "danos": "Damage",
+    "detenção": "Detention",
+    "estupro": "Rape",
+    "ferimento": "Injury",
+    "grilagem": "Land grabbing with forged titles (grilagem)",
+    "humilhação": "Humiliation",
+    "impedimento de ir e vir": "Blocked from moving freely",
+    "impedimento do exercício profissional": "Prevented from doing their job",
+    "intimidação": "Intimidation",
+    "morte em conseqüência": "Death as a consequence",
+    "omissão/conivência": "Neglect or complicity by the authorities",
+    "prisão": "Arrest",
+    "subordinação por dívida": "Debt bondage",
+    "tentativa de assassinato": "Attempted murder",
+    "terrorismo": "Terrorism",
+    "tortura": "Torture",
+}
+CPT_LAND_FIELDS = ("property_type", "legal_situation", "category_that_suffered_action", "category_that_caused_action", "type_of_violence")
+
+
 def tidy(name, feats, mt, report):
     lang_text, text_fields = TEXT_FIELDS.get(name, (None, []))
     lang_label, label_fields = LABEL_FIELDS.get(name, (None, []))
@@ -602,6 +743,10 @@ def tidy(name, feats, mt, report):
                     new[f"{k} (as tagged on the page)"] = v if isinstance(v, str) else "; ".join(map(str, v))
                 for u in unknown:
                     report["frontline tags not in the table"][u] = report["frontline tags not in the table"].get(u, 0) + 1
+                continue
+            if name == "cpt_land_conflicts" and k in CPT_LAND_FIELDS and str(v).lower() in CPT_LAND:
+                new[k] = CPT_LAND[str(v).lower()]
+                new[f"{k} (as given, Portuguese)"] = v
                 continue
             if k in label_fields and isinstance(v, str):
                 en = label(v, lang_label, mt, k)
@@ -773,6 +918,11 @@ def municipal_areas(feats, report):
         key = None
         if town:
             cands = by_name.get(plain(town), [])
+            # A row that names several towns, or spells one its own way: the
+            # town its point was given.
+            at = re.match(r"the point of (.+?) municipality", str(p.get("placed at") or ""))
+            if not cands and at:
+                cands = by_name.get(plain(at.group(1)), [])
             inner = [i for i in cands if pt and contains(i, pt)]
             if inner:
                 key, how_ = ("m", inner[0]), "by name and position"
