@@ -424,8 +424,8 @@ class Translator:
         self.ready[lang] = None
         try:
             if self.argos is None:
-                # The default number format came out as one repeated scrap for every Spanish text on the build machine.
-                os.environ.setdefault("ARGOS_COMPUTE_TYPE", "float32")
+                # Its usual sentence splitter (stanza) no longer loads with the current PyTorch; the small built-in one does.
+                os.environ.setdefault("ARGOS_CHUNK_TYPE", "MINISBD")
                 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "argostranslate"], check=True)
                 import argostranslate.package, argostranslate.translate   # noqa: E401
                 argostranslate.package.update_package_index()
