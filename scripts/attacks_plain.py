@@ -369,7 +369,7 @@ CIMI_FAMILY = [
 TEXT_FIELDS = {
     "land_of_resistance": ("es", ["defence_activity", "event_description", "violence_context", "other_types_of_violence"]),   # the place fields are names and stay as given
     "cimi_indigenous_violence": ("pt", ["description", "means_used", "type_of_damage_or_conflict", "circumstances", "motive_or_means_used", "measures_taken",
-                                        "causes_and_circumstances", "consequences", "type_of_conflict", "type_of_conflict_and_parties", "type_of_damage",
+                                        "causes", "causes_and_circumstances", "consequences", "type_of_conflict", "type_of_conflict_and_parties", "type_of_damage",
                                         "type_of_activity", "situation", "section (as printed)", "chapter"]),
     "caci_indigenous": ("pt", ["description"]),
     "cpt_massacres": ("pt", ["description (Portuguese, as published)"]),
