@@ -366,10 +366,49 @@ CIMI_FAMILY = [
     ("Against their land and property", r"patrim|territor|regulariza|invas|land regularisation|territorial|invasion|property|environmental and biological|farming"),
     ("Against the person: killings, attacks, threats", r"pessoa|assassin|les[õo]es|tentativ|racismo|amea[çc]a|sexual|abuso|murder|manslaughter|threat|bodily|abuse of power|racism|disappearance|misappropriation"),
 ]
+# CIMI's chapter headings by hand: the reports print them in mixed small
+# capitals, which the model turned into nonsense.
+CIMI_CHAPTER = [
+    (r"omissao e morosidade", "Omission and delay in recognising land"),
+    (r"^violencia por omissao", "Violence by omission of the public authorities"),
+    (r"^violencias? contra o patrimonio", "Violence against property"),
+    (r"^violencia contra a pessoa", "Violence against the person"),
+    (r"^violencia contra povos indigenas isolados", "Violence against isolated Indigenous peoples and peoples with little contact"),
+    (r"^invasoes possessorias", "Land invasions, illegal exploitation of natural resources and other damage to property"),
+    (r"^conflitos relativos", "Conflicts over land rights"),
+    (r"^danos ambientais", "Environmental and biological damage"),
+    (r"^suicidios? ?(/|e) ?tentativas?", "Suicides and attempted suicides"), (r"^suicidio", "Suicides"),
+    (r"^tentativas? de assassinato", "Attempted killings"), (r"^assassinatos?", "Killings"),
+    (r"^homicidios? culposos?", "Manslaughter"), (r"^les(oes|ao) corpora", "Intentional bodily harm"),
+    (r"^racismo", "Racism and ethnic and cultural discrimination"),
+    (r"^violencias? sexua", "Sexual violence"),
+    (r"^ameacas? de morte", "Death threats"), (r"^ameacas? varias", "Various threats"), (r"^abuso de poder", "Abuse of power"),
+    (r"^apropriac(oes|ao) indebitas?", "Misappropriation: bank cards withheld"),
+    (r"^desassistencia na area d[ea] saude", "Lack of health care"),
+    (r"^desassistencia na area d[ea] educacao", "Lack of Indigenous schooling"), (r"^desassistencia", "Lack of assistance"),
+    (r"^mortes de criancas", "Deaths of Indigenous children from malnutrition"),
+    (r"^mortes? por desassistencia", "Deaths from lack of health care"), (r"^mortes por", "Deaths from lack of health care"),
+    (r"^mortalidade (infantil|na infancia)", "Child mortality"),
+    (r"^desnutricao", "Malnutrition and lack of health care"),
+    (r"^disseminacao", "Spread of alcohol and other drugs"),
+    (r"^relacao dos povos isolados", "Isolated peoples threatened with extinction"),
+    (r"^povos indigenas de contato recente", "Recently contacted Indigenous peoples threatened with extinction"),
+]
+
+
+def cimi_chapter(v):
+    m = re.match(r"cap[ií]tulo ([IVX]+) *[–-] *(.*)$", str(v).strip(), re.I)
+    if not m:
+        return None
+    t = "".join(c for c in unicodedata.normalize("NFD", m.group(2).lower()) if not unicodedata.combining(c))
+    en = next((e for rx, e in CIMI_CHAPTER if re.search(rx, t)), None)
+    return f"Chapter {m.group(1).upper()}: {en}" if en else None
+
+
 TEXT_FIELDS = {
     "land_of_resistance": ("es", ["defence_activity", "event_description", "violence_context", "other_types_of_violence"]),   # the place fields are names and stay as given
     "cimi_indigenous_violence": ("pt", ["description", "means_used", "type_of_damage_or_conflict", "circumstances", "motive_or_means_used", "measures_taken",
-                                        "causes", "causes_and_circumstances", "consequences", "type_of_conflict", "type_of_conflict_and_parties", "type_of_damage",
+                                        "causes", "probable_causes", "probable_motives", "risk", "causes_and_circumstances", "consequences", "type_of_conflict", "type_of_conflict_and_parties", "type_of_damage",
                                         "type_of_activity", "situation", "section (as printed)", "chapter"]),
     "caci_indigenous": ("pt", ["description"]),
     "cpt_massacres": ("pt", ["description (Portuguese, as published)"]),
@@ -584,6 +623,10 @@ def tidy(name, feats, mt, report):
                     en = mt(text, lang)
                     new["description"] = en if en else "(English translation not made yet: the Portuguese is below)"
                     new[k] = v
+                    continue
+                if k == "chapter" and name == "cimi_indigenous_violence" and cimi_chapter(text):
+                    new[k] = cimi_chapter(text)
+                    new[f"{k} (as published, {LANG_NAME.get(lang, lang)})"] = v
                     continue
                 en = mt(text, lang) if len(text) > 120 or not TERMS.get(text.lower()) else TERMS.get(text.lower())
                 if en:
