@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31 15:15 UTC",
+ "built": "2027-01-01 15:37 UTC",
  "files": {
   "gw_killings": 1909,
   "cpt_massacres": 58,
@@ -28,9 +28,9 @@
   "not placed": 0
  },
  "translations": {
-  "kept": 17494,
+  "kept": 17496,
   "made this run": 0,
-  "not made yet (time budget or no model)": 1,
+  "not made yet (time budget or no model)": 0,
   "engine": "Argos Translate and, for 739 Land of Resistance texts, OPUS-MT with corrections (both open-source)",
   "trouble": null
  }
