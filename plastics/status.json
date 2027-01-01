@@ -9,7 +9,7 @@
  "eu_prtr": {
   "ok": false,
   "error": "HTTP Error 503: Service Temporarily Unavailable",
-  "tried": "2026-12-31"
+  "tried": "2027-01-01"
  },
  "ct_crack": {
   "ok": true,
@@ -19,13 +19,11 @@
   "vinyl_chloride": 0
  },
  "osm": {
-  "ok": false,
-  "at": 1798131014.6321056,
-  "when": "2026-12-24",
-  "plants": 893,
-  "vinyl_chloride": 13,
-  "error": "no Overpass server answered",
-  "tried": "2026-12-31"
+  "ok": true,
+  "at": 1798833436.4101694,
+  "when": "2027-01-01",
+  "plants": 901,
+  "vinyl_chloride": 13
  },
  "wikidata": {
   "ok": true,
