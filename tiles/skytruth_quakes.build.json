@@ -1,11 +1,11 @@
 {
  "points_merged": false,
  "slim": true,
- "from": "235669c0c71862888147a81d720cdf14459e273d",
+ "from": "c05527000c3abdd207caeabe23ba45bac0b3c6c5",
  "row": "skytruth_quakes",
  "feed": "feed_6",
  "alerts_with_position": 3265,
  "no_position": 0,
- "bytes": 3057678,
+ "bytes": 3057677,
  "boxes": "skytruth/feed_6"
 }

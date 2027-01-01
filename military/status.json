@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 18:57 UTC",
+ "run": "2027-01-01 18:54 UTC",
  "parts": {
   "news": true,
   "alliances": true,
@@ -8,7 +8,7 @@
   "sites": true,
   "units": true,
   "minefields": true,
-  "osm_military": true,
+  "osm_military": false,
   "mirta": true,
   "ucdp": true
  }
