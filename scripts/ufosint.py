@@ -29,10 +29,13 @@ but does not merge them). Rows with no position are in the pieces and counted
 in the build list; they cannot be drawn. One column is left out:
 witness_names, the names of private people.
 
-Positions that contradict the record's own place name ("SANDOWN, US" on the
-Isle of Wight) are corrected from ufosint/corrections.json when the tiles are
-made: a sighting is drawn at the town it names, or not drawn when that town
-cannot be told apart. The pieces keep UFOSINT's own coordinates. The list holds
+Positions are corrected from ufosint/corrections.json when the tiles are made.
+The list comes from uap-src/locate.py in the maps repo, which compares each
+record's position with the town, state and country it names. It moves reports
+set in the wrong place, places reports that came without a position, and marks
+reports whose town name exists in several places: those are drawn at the
+likeliest one with unsure = 1, or not drawn when none is likely. Reports that
+name only a country, and nuclear tests, are not drawn. The pieces keep UFOSINT's own coordinates. The list holds
 for one release only, since UFOSINT renumbers its ids each release. To undo it,
 delete the file and run with UFOSINT_FROM_PIECES=1, which remakes the tiles
 from the pieces already here without downloading anything.
@@ -145,19 +148,19 @@ def plain(v):
 
 
 def corrections(tag):
-    """(moved, off) for this release, or nothing when the list is for another."""
+    """(moved, off, unsure) for this release, or nothing when the list is for another."""
     f = json.loads(FIXES.read_text()) if FIXES.exists() else {}
     if f.get("release") != tag:
-        return {}, set()
-    return {int(k): v for k, v in f["moved"].items()}, set(f["off"])
+        return {}, set(), {}
+    return {int(k): v for k, v in f["moved"].items()}, set(f["off"]), {int(k): v for k, v in f.get("unsure", {}).items()}
 
 
 def add_spot(r, spots, lat_c, lng_c, fixes):
     """Puts one sighting in its spot. Returns (placed, named): whether it is
     drawn, and whether its place comes from the name of the town."""
-    moved, off = fixes
+    moved, off, unsure = fixes
     sid = r.get("id")
-    y, x = moved.get(sid) or (r.get(lat_c), r.get(lng_c))
+    y, x = (unsure[sid] or (None, None)) if sid in unsure else moved.get(sid) or (r.get(lat_c), r.get(lng_c))
     try:
         x, y = float(x), float(y)
     except (TypeError, ValueError):
@@ -166,9 +169,9 @@ def add_spot(r, spots, lat_c, lng_c, fixes):
         return False, False
     m = re.match(r"(-?\d{1,4})\b", str(r.get("date_event") or ""))
     yr = int(m.group(1)) if m else UNDATED
-    geo = bool(r.get("location_geocode_src")) or sid in moved
+    geo = 2 if sid in unsure else int(bool(r.get("location_geocode_src")) or sid in moved)
     spots.setdefault((round(x, 5), round(y, 5), yr, geo), []).append(sid)
-    return True, geo
+    return True, bool(geo)
 
 
 def tiles(work, spots):
@@ -179,6 +182,8 @@ def tiles(work, spots):
             props = {"y": yr, "n": len(ids), "ids": ",".join(str(i) for i in ids)}
             if geo:
                 props["x_precision"] = "locality"
+            if geo == 2:
+                props["unsure"] = 1
             fo.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [x, y]},
                                  "properties": props}, separators=(",", ":")) + "\n")
     tools()
@@ -254,12 +259,12 @@ def from_pieces():
     move_tiles(parts)
     info = info | counts(len(keys), placed, named, spots, fixes) | {"parts": parts}
     STAMP.write_text(json.dumps(info, indent=1))
-    print(f"ufosint: {placed:,} drawn, {len(fixes[0]):,} of them at a corrected place, and {len(fixes[1]):,} set in the wrong country left off")
+    print(f"ufosint: {placed:,} drawn, {len(fixes[0]):,} of them at a corrected place, and {len(fixes[1]):,} left off")
 
 
 def counts(total, placed, named, spots, fixes):
     return {"alerts_with_position": placed, "no_position": total - placed, "placed_from_place_name": named, "spots": len(spots),
-            "corrected_positions": len(fixes[0]), "not_drawn_wrong_country": len(fixes[1]),
+            "corrected_positions": len(fixes[0]), "not_drawn": len(fixes[1]), "town_uncertain": len(fixes[2]),
             "undated_with_position": sum(len(v) for k, v in spots.items() if k[2] == UNDATED)}
 
 
