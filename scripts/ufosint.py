@@ -29,6 +29,14 @@ but does not merge them). Rows with no position are in the pieces and counted
 in the build list; they cannot be drawn. One column is left out:
 witness_names, the names of private people.
 
+Positions that contradict the record's own place name ("SANDOWN, US" on the
+Isle of Wight) are corrected from ufosint/corrections.json when the tiles are
+made: a sighting is drawn at the town it names, or not drawn when that town
+cannot be told apart. The pieces keep UFOSINT's own coordinates. The list holds
+for one release only, since UFOSINT renumbers its ids each release. To undo it,
+delete the file and run with UFOSINT_FROM_PIECES=1, which remakes the tiles
+from the pieces already here without downloading anything.
+
 Rebuilt only when UFOSINT publishes a new release (or with UFOSINT_REBUILD=1).
 """
 import gzip, json, math, os, pathlib, re, shutil, sqlite3, subprocess, sys, tempfile, time, urllib.request
@@ -39,6 +47,7 @@ ROW = "ufo_sightings"
 OUT = pathlib.Path(f"tiles/{ROW}.pmtiles")
 STAMP = OUT.with_suffix(".build.json")
 PIECES = pathlib.Path("ufosint/pieces")
+FIXES = pathlib.Path("ufosint/corrections.json")
 SHARDS = 256
 MAXZOOM = 10
 LIMIT = 95 * 1024 * 1024
@@ -135,7 +144,128 @@ def plain(v):
     return v
 
 
+def corrections(tag):
+    """(moved, off) for this release, or nothing when the list is for another."""
+    f = json.loads(FIXES.read_text()) if FIXES.exists() else {}
+    if f.get("release") != tag:
+        return {}, set()
+    return {int(k): v for k, v in f["moved"].items()}, set(f["off"])
+
+
+def add_spot(r, spots, lat_c, lng_c, fixes):
+    """Puts one sighting in its spot. Returns (placed, named): whether it is
+    drawn, and whether its place comes from the name of the town."""
+    moved, off = fixes
+    sid = r.get("id")
+    y, x = moved.get(sid) or (r.get(lat_c), r.get(lng_c))
+    try:
+        x, y = float(x), float(y)
+    except (TypeError, ValueError):
+        return False, False
+    if sid in off or not (-180 <= x <= 180 and -90 <= y <= 90):
+        return False, False
+    m = re.match(r"(-?\d{1,4})\b", str(r.get("date_event") or ""))
+    yr = int(m.group(1)) if m else UNDATED
+    geo = bool(r.get("location_geocode_src")) or sid in moved
+    spots.setdefault((round(x, 5), round(y, 5), yr, geo), []).append(sid)
+    return True, geo
+
+
+def tiles(work, spots):
+    """Makes the tile files in the work folder and returns the list of them."""
+    lines = work / "points.geojsonl"
+    with open(lines, "w", encoding="utf-8") as fo:
+        for (x, y, yr, geo), ids in spots.items():
+            props = {"y": yr, "n": len(ids), "ids": ",".join(str(i) for i in ids)}
+            if geo:
+                props["x_precision"] = "locality"
+            fo.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [x, y]},
+                                 "properties": props}, separators=(",", ":")) + "\n")
+    tools()
+    parts = []
+    # The wide views: sightings summed by square and year.
+    for lo, hi, cell in BANDS:
+        sq = {}
+        for (x, y, yr, geo), ids in spots.items():
+            k = (math.floor(x / cell), math.floor(y / cell), yr)
+            a = sq.setdefault(k, [0, 0.0, 0.0, 0])
+            n = len(ids)
+            a[0] += n; a[1] += x * n; a[2] += y * n; a[3] += n if geo else 0
+        band = work / f"band{lo}.geojsonl"
+        with open(band, "w", encoding="utf-8") as fo:
+            for (gx, gy, yr), (n, sx, sy, named_n) in sq.items():
+                props = {"y": yr, "n": n, "sq": 1}
+                if named_n:
+                    props["placed_from_place_name"] = named_n
+                fo.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(sx / n, 5), round(sy / n, 5)]},
+                                     "properties": props}, separators=(",", ":")) + "\n")
+        name = OUT.name if lo == 0 else f"{ROW}_z{lo}.pmtiles"
+        p = work / name
+        sh("tippecanoe", "-o", str(p), "--force", "-q", f"-Z{lo}", f"-z{hi}", "-r1", "-l", ROW, "--name", ROW,
+           "--no-feature-limit", "--no-tile-size-limit", str(band))
+        print(f"  zooms {lo}-{hi}: {len(sq):,} squares, {p.stat().st_size / 1e6:.1f} MB", flush=True)
+        parts.append({"file": name, "from": lo, "to": hi, "bytes": p.stat().st_size, "_path": p})
+    # Close in: every spot, with its ids, as before.
+    one = work / f"{ROW}_z{DETAIL_FROM}.pmtiles"
+    sh("tippecanoe", "-o", str(one), "--force", "-q", f"-Z{DETAIL_FROM}", f"-z{MAXZOOM}", "-r1", "-l", ROW, "--name", ROW,
+       "--no-feature-limit", "--no-tile-size-limit", "--preserve-input-order", str(lines))
+    if one.stat().st_size <= LIMIT:
+        parts.append({"file": one.name, "from": DETAIL_FROM, "to": MAXZOOM, "bytes": one.stat().st_size, "_path": one})
+    else:
+        print(f"  one file is {one.stat().st_size / 1e6:.0f} MB; one file per zoom instead", flush=True)
+        one.unlink()
+        for z in range(DETAIL_FROM, MAXZOOM + 1):
+            name = f"{ROW}_z{z}.pmtiles"
+            p = work / name
+            sh("tippecanoe", "-o", str(p), "--force", "-q", f"-Z{z}", f"-z{z}", "-r1", "-l", ROW, "--name", ROW,
+               "--no-feature-limit", "--no-tile-size-limit", "--preserve-input-order", str(lines))
+            size = p.stat().st_size
+            print(f"  zoom {z}: {size / 1e6:.1f} MB", flush=True)
+            if size > LIMIT:
+                sys.exit(f"ufosint: zoom {z} alone is over GitHub's limit; the last copy stays")
+            parts.append({"file": name, "from": z, "to": z, "bytes": size, "_path": p})
+    return parts
+
+
+def move_tiles(parts):
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    for old_part in OUT.parent.glob(f"{ROW}_z*.pmtiles"):
+        old_part.unlink()
+    for p in parts:
+        shutil.move(str(p.pop("_path")), str(OUT.parent / p["file"]))
+
+
+def from_pieces():
+    """The tiles again from the pieces already here, without a download."""
+    info = json.loads(STAMP.read_text())
+    fixes = corrections(info["release"])
+    keys = [(r["id"], r.get("date_event"), r.get("lat", r.get("location_latitude")), r.get("lng", r.get("location_longitude")), r.get("location_geocode_src"))
+            for f in sorted(PIECES.glob("*.json.gz")) for r in (o["properties"] for o in json.load(gzip.open(f)).values())]
+    keys.sort(key=lambda k: k[0])
+    if len(keys) != info["rows"]:
+        sys.exit(f"ufosint: {len(keys):,} records in the pieces and {info['rows']:,} in the build list; the last copy stays")
+    spots, placed, named = {}, 0, 0
+    for i, d, la, lo, g in keys:
+        p, n = add_spot({"id": i, "date_event": d, "lat": la, "lng": lo, "location_geocode_src": g}, spots, "lat", "lng", fixes)
+        placed += p
+        named += n
+    work = pathlib.Path(tempfile.mkdtemp())
+    parts = tiles(work, spots)
+    move_tiles(parts)
+    info = info | counts(len(keys), placed, named, spots, fixes) | {"parts": parts}
+    STAMP.write_text(json.dumps(info, indent=1))
+    print(f"ufosint: {placed:,} drawn, {len(fixes[0]):,} of them at a corrected place, and {len(fixes[1]):,} set in the wrong country left off")
+
+
+def counts(total, placed, named, spots, fixes):
+    return {"alerts_with_position": placed, "no_position": total - placed, "placed_from_place_name": named, "spots": len(spots),
+            "corrected_positions": len(fixes[0]), "not_drawn_wrong_country": len(fixes[1]),
+            "undated_with_position": sum(len(v) for k, v in spots.items() if k[2] == UNDATED)}
+
+
 def main():
+    if os.environ.get("UFOSINT_FROM_PIECES"):
+        return from_pieces()
     tag = latest_tag()
     try:
         old = json.loads(STAMP.read_text()) if STAMP.exists() else {}
@@ -209,47 +339,29 @@ def main():
         first[hh] = False
         gz.write(json.dumps(str(key)).encode() + b":" + json.dumps({"properties": rec}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
 
-    lines = work / "points.geojsonl"
+    fixes = corrections(tag)
     total = placed = named = 0
     by_source = {}
     spots = {}
-    with open(lines, "w", encoding="utf-8") as fo:
-        for row in cur:
-            r = {k: plain(v) for k, v in zip(names, row) if v is not None and v != ""}
-            sid = r.get("id")
-            total += 1
-            if sid in dups:
-                r["possible_duplicates (UFOSINT ids)"] = ", ".join(str(x) for x in sorted(dups[sid]))
-            src = r.get("source_database") or ""
-            by_source[src] = by_source.get(src, 0) + 1
-            when = r.get("date_event") or r.get("date_event_raw") or "undated"
-            where = r.get("location_raw_text") or ", ".join(str(r[k]) for k in ("location_city", "location_state", "location_country") if r.get(k)) or "place not given"
-            title = f"{when} · {where}"
-            r["title"] = title
-            put(sid, r)
-            y, x = r.get(lat_c), r.get(lng_c)
-            try:
-                x, y = float(x), float(y)
-            except (TypeError, ValueError):
-                continue
-            if not (-180 <= x <= 180 and -90 <= y <= 90):
-                continue
-            m = re.match(r"(-?\d{1,4})\b", str(r.get("date_event") or ""))
-            yr = int(m.group(1)) if m else UNDATED
-            geo = bool(r.get("location_geocode_src"))
-            if geo:
-                named += 1
-            spots.setdefault((round(x, 5), round(y, 5), yr, geo), []).append(sid)
-            placed += 1
-            if total % 100000 == 0:
-                print(f"    {total:,} read, {placed:,} placed", flush=True)
-        years = [k[2] for k in spots if k[2] != UNDATED]
-        for (x, y, yr, geo), ids in spots.items():
-            props = {"y": yr, "n": len(ids), "ids": ",".join(str(i) for i in ids)}
-            if geo:
-                props["x_precision"] = "locality"
-            fo.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [x, y]},
-                                 "properties": props}, separators=(",", ":")) + "\n")
+    for row in cur:
+        r = {k: plain(v) for k, v in zip(names, row) if v is not None and v != ""}
+        sid = r.get("id")
+        total += 1
+        if sid in dups:
+            r["possible_duplicates (UFOSINT ids)"] = ", ".join(str(x) for x in sorted(dups[sid]))
+        src = r.get("source_database") or ""
+        by_source[src] = by_source.get(src, 0) + 1
+        when = r.get("date_event") or r.get("date_event_raw") or "undated"
+        where = r.get("location_raw_text") or ", ".join(str(r[k]) for k in ("location_city", "location_state", "location_country") if r.get(k)) or "place not given"
+        title = f"{when} · {where}"
+        r["title"] = title
+        put(sid, r)
+        p, geo = add_spot(r, spots, lat_c, lng_c, fixes)
+        placed += p
+        named += geo
+        if total % 100000 == 0:
+            print(f"    {total:,} read, {placed:,} placed", flush=True)
+    years = [k[2] for k in spots if k[2] != UNDATED]
     con.close()
     db.unlink()
     for fo, gz in streams.values():
@@ -260,49 +372,7 @@ def main():
         sys.exit("ufosint: no sighting had a position; the last copy stays")
     print(f"ufosint: {total:,} sightings, {placed:,} with a position ({named:,} of them placed by UFOSINT from the place name)", flush=True)
 
-    tools()
-    parts = []
-    # The wide views: sightings summed by square and year.
-    for lo, hi, cell in BANDS:
-        sq = {}
-        for (x, y, yr, geo), ids in spots.items():
-            k = (math.floor(x / cell), math.floor(y / cell), yr)
-            a = sq.setdefault(k, [0, 0.0, 0.0, 0])
-            n = len(ids)
-            a[0] += n; a[1] += x * n; a[2] += y * n; a[3] += n if geo else 0
-        band = work / f"band{lo}.geojsonl"
-        with open(band, "w", encoding="utf-8") as fo:
-            for (gx, gy, yr), (n, sx, sy, named_n) in sq.items():
-                props = {"y": yr, "n": n, "sq": 1}
-                if named_n:
-                    props["placed_from_place_name"] = named_n
-                fo.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(sx / n, 5), round(sy / n, 5)]},
-                                     "properties": props}, separators=(",", ":")) + "\n")
-        name = OUT.name if lo == 0 else f"{ROW}_z{lo}.pmtiles"
-        p = work / name
-        sh("tippecanoe", "-o", str(p), "--force", "-q", f"-Z{lo}", f"-z{hi}", "-r1", "-l", ROW, "--name", ROW,
-           "--no-feature-limit", "--no-tile-size-limit", str(band))
-        print(f"  zooms {lo}-{hi}: {len(sq):,} squares, {p.stat().st_size / 1e6:.1f} MB", flush=True)
-        parts.append({"file": name, "from": lo, "to": hi, "bytes": p.stat().st_size, "_path": p})
-    # Close in: every spot, with its ids, as before.
-    one = work / f"{ROW}_z{DETAIL_FROM}.pmtiles"
-    sh("tippecanoe", "-o", str(one), "--force", "-q", f"-Z{DETAIL_FROM}", f"-z{MAXZOOM}", "-r1", "-l", ROW, "--name", ROW,
-       "--no-feature-limit", "--no-tile-size-limit", "--preserve-input-order", str(lines))
-    if one.stat().st_size <= LIMIT:
-        parts.append({"file": one.name, "from": DETAIL_FROM, "to": MAXZOOM, "bytes": one.stat().st_size, "_path": one})
-    else:
-        print(f"  one file is {one.stat().st_size / 1e6:.0f} MB; one file per zoom instead", flush=True)
-        one.unlink()
-        for z in range(DETAIL_FROM, MAXZOOM + 1):
-            name = f"{ROW}_z{z}.pmtiles"
-            p = work / name
-            sh("tippecanoe", "-o", str(p), "--force", "-q", f"-Z{z}", f"-z{z}", "-r1", "-l", ROW, "--name", ROW,
-               "--no-feature-limit", "--no-tile-size-limit", "--preserve-input-order", str(lines))
-            size = p.stat().st_size
-            print(f"  zoom {z}: {size / 1e6:.1f} MB", flush=True)
-            if size > LIMIT:
-                sys.exit(f"ufosint: zoom {z} alone is over GitHub's limit; the last copy stays")
-            parts.append({"file": name, "from": z, "to": z, "bytes": size, "_path": p})
+    parts = tiles(work, spots)
 
     # The pieces: replaced whole, since UFOSINT renumbers its ids each release,
     # and only now that the tiles have been made.
@@ -310,17 +380,12 @@ def main():
         shutil.rmtree(PIECES)
     PIECES.parent.mkdir(parents=True, exist_ok=True)
     shutil.move(str(staged), str(PIECES))
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    for old_part in OUT.parent.glob(f"{ROW}_z*.pmtiles"):
-        old_part.unlink()
-    for p in parts:
-        shutil.move(str(p.pop("_path")), str(OUT.parent / p["file"]))
-    info = {"release": tag, "rows": total, "alerts_with_position": placed, "no_position": total - placed,
-            "placed_from_place_name": named, "by_source_database": by_source,
-            "points_merged": "only sightings at the same spot in the same year", "spots": len(spots), "format": FORMAT,
+    move_tiles(parts)
+    info = {"release": tag, "rows": total, "by_source_database": by_source,
+            "points_merged": "only sightings at the same spot in the same year", "format": FORMAT,
             "years": [min(years), max(years)] if years else None,
-            "undated_with_position": sum(len(v) for k, v in spots.items() if k[2] == UNDATED),
             "left_out_columns": sorted(LEFT_OUT), "source": DB_URL}
+    info |= counts(total, placed, named, spots, fixes)
     info["parts"] = parts
     info["squares"] = [{"zooms": [lo, hi], "degrees": cell} for lo, hi, cell in BANDS]
     info["detail_from"] = DETAIL_FROM
