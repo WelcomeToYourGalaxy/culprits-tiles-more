@@ -1,13 +1,13 @@
 {
- "read": "2026-12-31",
+ "read": "2027-01-01",
  "people": 8207,
- "searched": 6246,
- "finished": null,
+ "searched": 8207,
+ "finished": "2027-01-01",
  "matched by name and birth date": {
-  "no category read": 1146,
-  "I": 237,
-  "K": 3,
-  "TS": 4
+  "no category read": 1361,
+  "I": 295,
+  "K": 4,
+  "TS": 6
  },
  "drawn": 119,
  "searches whose results gave no birth date": [
