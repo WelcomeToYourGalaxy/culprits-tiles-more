@@ -1,9 +1,9 @@
 {
  "release": "v0.17.0",
  "rows": 702572,
- "alerts_with_position": 488678,
- "no_position": 213894,
- "placed_from_place_name": 195010,
+ "alerts_with_position": 575466,
+ "no_position": 127106,
+ "placed_from_place_name": 288334,
  "by_source_database": {
   "UFOCAT": 320412,
   "UPDB": 296956,
@@ -11,13 +11,13 @@
   "Capella": 30453
  },
  "points_merged": "only sightings at the same spot in the same year",
- "spots": 226533,
+ "spots": 304637,
  "format": 3,
  "years": [
   19,
   2023
  ],
- "undated_with_position": 1151,
+ "undated_with_position": 1665,
  "left_out_columns": [
   "witness_names"
  ],
@@ -27,25 +27,25 @@
    "file": "ufo_sightings.pmtiles",
    "from": 0,
    "to": 1,
-   "bytes": 505043
+   "bytes": 532205
   },
   {
    "file": "ufo_sightings_z2.pmtiles",
    "from": 2,
    "to": 3,
-   "bytes": 1228997
+   "bytes": 1405632
   },
   {
    "file": "ufo_sightings_z4.pmtiles",
    "from": 4,
    "to": 5,
-   "bytes": 1904747
+   "bytes": 2308556
   },
   {
    "file": "ufo_sightings_z6.pmtiles",
    "from": 6,
    "to": 10,
-   "bytes": 23643258
+   "bytes": 29381891
   }
  ],
  "squares": [
@@ -72,6 +72,8 @@
   }
  ],
  "detail_from": 6,
- "corrected_positions": 4217,
- "not_drawn_wrong_country": 5167
+ "corrected_positions": 126639,
+ "not_drawn_wrong_country": 5167,
+ "not_drawn": 8643,
+ "town_uncertain": 28512
 }
