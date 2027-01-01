@@ -41,8 +41,9 @@ delete the file and run with UFOSINT_FROM_PIECES=1, which remakes the tiles
 from the pieces already here without downloading anything.
 
 Rebuilt only when UFOSINT publishes a new release (or with UFOSINT_REBUILD=1).
+The tiles alone are made again when corrections.json has changed since.
 """
-import gzip, json, math, os, pathlib, re, shutil, sqlite3, subprocess, sys, tempfile, time, urllib.request
+import gzip, hashlib, json, math, os, pathlib, re, shutil, sqlite3, subprocess, sys, tempfile, time, urllib.request
 
 REPO = "https://github.com/UFOSINT/ufosint-explorer"
 DB_URL = f"{REPO}/releases/latest/download/ufo_public.db"
@@ -155,6 +156,11 @@ def corrections(tag):
     return {int(k): v for k, v in f["moved"].items()}, set(f["off"]), {int(k): v for k, v in f.get("unsure", {}).items()}
 
 
+def fixes_mark():
+    """Tells one version of the corrections from the next."""
+    return hashlib.sha256(FIXES.read_bytes()).hexdigest()[:16] if FIXES.exists() else ""
+
+
 def add_spot(r, spots, lat_c, lng_c, fixes):
     """Puts one sighting in its spot. Returns (placed, named): whether it is
     drawn, and whether its place comes from the name of the town."""
@@ -265,7 +271,7 @@ def from_pieces():
 def counts(total, placed, named, spots, fixes):
     return {"alerts_with_position": placed, "no_position": total - placed, "placed_from_place_name": named, "spots": len(spots),
             "corrected_positions": len(fixes[0]), "not_drawn": len(fixes[1]), "town_uncertain": len(fixes[2]),
-            "undated_with_position": sum(len(v) for k, v in spots.items() if k[2] == UNDATED)}
+            "corrections": fixes_mark(), "undated_with_position": sum(len(v) for k, v in spots.items() if k[2] == UNDATED)}
 
 
 def main():
@@ -277,6 +283,9 @@ def main():
     except Exception:  # noqa: BLE001
         old = {}
     if tag and old.get("release") == tag and old.get("format") == FORMAT and not os.environ.get("UFOSINT_REBUILD"):
+        if old.get("corrections") != fixes_mark():
+            print("ufosint: the corrections changed since the tiles were made; drawing them again", flush=True)
+            return from_pieces()
         print(f"ufosint: release {tag} already copied; nothing to do")
         return
     work = pathlib.Path(tempfile.mkdtemp())
