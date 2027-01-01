@@ -766,6 +766,10 @@ def tidy(name, feats, mt, report):
         if name == "frontline_cases":
             m = re.match(r"https?://[^/]+/([a-z]{2})/", str(p.get("url") or ""))
             lang = m.group(1) if m else "en"
+            # Most of the Arabic, Russian and Turkish pages carry their titles and
+            # text in English: words in the Latin alphabet there are left as they are.
+            if lang in ("ar", "ru", "fa") and not re.search(r"[\u0400-\u04ff\u0600-\u06ff]", str(p.get("title") or "")):
+                lang = "en"
         for k, v in p.items():
             if v is None or v == "":
                 new[k] = v
